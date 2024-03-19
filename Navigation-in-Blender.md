@@ -1,0 +1,20 @@
+1. Orbit
+    1. Middle Click
+2. Pan
+    1. Shift + Middle Mouse
+3. Zoom
+    1. Scroll Wheel, Ctrl + Middle Click
+4. Adding an Object
+    1. Shift + A
+5. Grab
+    1. G
+    2. G + (X, Y, or Z)
+    3. G + Middle Click
+6. Cancel Grab
+    1. Right Click, Esc
+7. Confirm Grab
+    1. Left Click
+8. Properties
+    1. N
+9. Scale
+    1. S
