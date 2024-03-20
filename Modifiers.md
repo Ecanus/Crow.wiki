@@ -1,0 +1,3 @@
+Subdivision Surface
+Solidify
+Shrink Wrap
