@@ -16,6 +16,11 @@ Snapping
 
 Alt + LMB (Edge Select)
 
+Parenting (Ctrl + P)
+Select Child, then Select Parent
+
+Search Bar (F3)
+
 Ctrl + Plus (+)
 
 Hide (H)
