@@ -1,3 +1,7 @@
+# Apply Menu 
+
+Select Object(s) > Ctrl A
+
 # Link/Transfer Data Menu
 
 Select Object(s) > Ctrl L
@@ -9,7 +13,3 @@ Select Object > RMB
 ## Set Origin 
 
 In Object Menu > Go to "Set Origin" > Choose "Origin to Geometry"
-
-# Apply Menu 
-
-Select Object(s) > Ctrl A
