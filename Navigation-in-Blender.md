@@ -40,3 +40,7 @@ Vertex Select (1)
 Edge Select (2)
 
 Face Select (3)
+
+# Location
+
+Reset Location (Alt G)
