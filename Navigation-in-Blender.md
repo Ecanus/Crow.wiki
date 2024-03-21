@@ -1,11 +1,11 @@
 1. Orbit
     1. Middle Click
 2. Pan
-    1. Shift + Middle Mouse
+    1. (Shift Middle Mouse Button)
 3. Zoom
-    1. Scroll Wheel, Ctrl + Middle Click
+    1. (Scroll Wheel), (Ctrl Middle Click)
 4. Adding an Object
-    1. Shift + A
+    1. (Shift A)
 5. Grab
     1. G
     2. G + (X, Y, or Z)
@@ -26,10 +26,13 @@ Box Deselect (B + Middle Click Drag Release)
 9. Scale
     1. S
 
-Move 3D Cursor (Shift + RMB)
+Move 3D Cursor (Shift RMB)
 
-Bevel (Ctrl + B)
+Bevel (Ctrl B)
 Add Bevel Edge Loop (Scroll Wheel or Numpad +/-)
+
+Create Loop Cut (Ctrl R)
+
 # Select Mode
 Vertex Select (1)
 
