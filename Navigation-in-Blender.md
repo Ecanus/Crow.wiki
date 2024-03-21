@@ -14,6 +14,8 @@
     1. Right Click, Esc
 7. Confirm Grab
     1. Left Click
+
+
 8. Properties
     1. N
 
@@ -26,6 +28,8 @@ Box Deselect (B + Middle Click Drag Release)
 
 Move 3D Cursor (Shift + RMB)
 
+Bevel (Ctrl + B)
+Add Bevel Edge Loop (Scroll Wheel or Numpad +/-)
 # Select Mode
 Vertex Select (1)
 
