@@ -28,5 +28,7 @@ Move 3D Cursor (Shift + RMB)
 
 # Select Mode
 Vertex Select (1)
+
 Edge Select (2)
+
 Face Select (3)
