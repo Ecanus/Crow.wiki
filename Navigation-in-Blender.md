@@ -16,5 +16,9 @@
     1. Left Click
 8. Properties
     1. N
+
+Box Select (B)
+
+Box Deselect (B + Middle Click Drag Release)
 9. Scale
     1. S
