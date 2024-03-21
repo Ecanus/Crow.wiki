@@ -20,5 +20,8 @@
 Box Select (B)
 
 Box Deselect (B + Middle Click Drag Release)
+
 9. Scale
     1. S
+
+Move 3D Cursor (Shift + RMB)
