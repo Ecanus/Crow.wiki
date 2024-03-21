@@ -32,6 +32,7 @@ Bevel (Ctrl B)
 Add Bevel Edge Loop (Scroll Wheel or Numpad +/-)
 
 Create Loop Cut (Ctrl R)
+Add Loop Cuts (Scroll Wheel, Page Up/Page Down)
 
 # Select Mode
 Vertex Select (1)
