@@ -15,6 +15,9 @@
 7. Confirm Grab
     1. Left Click
 
+Set Origin
+Select Object (LMB) > Open Object Menu (RMB) > Go to Set Origin > Choose "Origin to Geometry"
+
 
 8. Properties
     1. N
