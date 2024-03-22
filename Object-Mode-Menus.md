@@ -1,14 +1,10 @@
-# Apply Menu 
+# Apply Menu (Ctrl A)
 
-Select Object(s) > Ctrl A
+# Insert Keyframe Menu (I)
 
-# Link/Transfer Data Menu
+# Link/Transfer Data Menu (Ctrl L)
 
-Select Object(s) > Ctrl L
-
-# Object Menu
-
-Select Object > RMB
+# Object Menu (RMB)
 
 ## Set Origin 
 
