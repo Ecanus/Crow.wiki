@@ -22,6 +22,9 @@ Snapping Mode (G B)
 
 Orbit in Snapping Mode (Alt Middle Click)
 
+# Inset
+
+Inset (I)
 
 8. Properties
     1. N
