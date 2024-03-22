@@ -6,14 +6,21 @@
     1. (Scroll Wheel), (Ctrl Middle Click)
 4. Adding an Object
     1. (Shift A)
-5. Grab
-    1. G
-    2. G + (X, Y, or Z)
-    3. G + Middle Click
-6. Cancel Grab
-    1. Right Click, Esc
-7. Confirm Grab
-    1. Left Click
+
+# Grab
+Grab (G)
+
+Grab Along Axis (G X, G Y, G Z, G Middle Click)
+
+Cancel Grab (RMB, Esc)
+
+Confirm Grab (LMB)
+
+## Snapping Mode 
+
+Snapping Mode (G B)
+
+Orbit in Snapping Mode (Alt Middle Click)
 
 
 8. Properties
