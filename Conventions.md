@@ -1,5 +1,5 @@
 ## Keyboard
-_G_: Lowercase g (same for all other letters)
+_G_: Lowercase g; Same for all other letters
 
 _Shift_, _Ctrl_, _Alt_: Modifier keys
 
