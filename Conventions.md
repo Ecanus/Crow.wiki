@@ -1,13 +1,13 @@
 ## Keyboard
-_G_ refers to lowercase 'g'
+_G_: Lowercase g (and same for all letters)
 
-_Shift_, _Ctrl_, _Alt_ are all modifier keys
+_Shift_, _Ctrl_, _Alt_: Modifier keys
 
 ## Mouse
-_LMB_ refers to Left Mouse Button
+_LMB_: Left Mouse Button
 
-_RMB_ refers to Right Mouse Button
+_RMB_: Right Mouse Button
 
-_MMB_ refers to Middle Mouse Button
+_MMB_: Middle Mouse Button
 
-_Wheel_, _WheelUp_, _WheelDown_ refer to scrolling the Middle Mouse Wheel
+_Wheel_, _WheelUp_, _WheelDown_: Scrolling the Middle Mouse Wheel
