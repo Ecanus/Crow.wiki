@@ -1,5 +1,7 @@
 # The 3D View
 # The Outliner
+The Outliner is a hierarchical view of the current scene in Blender. It allows selection of objects in the scene, as well as categorizing objects into Collections.
+ 
 ## Collections
 
 ### New Collection
