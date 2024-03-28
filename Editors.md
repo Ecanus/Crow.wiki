@@ -18,3 +18,7 @@ Either by clicking and dragging the Object item in the Outline into the desired 
 Or, by selecting the Object in the 3D Viewport and then pressing M to open the Move to Collection menu and choosing the desired Collection from that menu.
 
 # The Properties
+This editor exposes the properties of the current Active Object. Properties are categorized by tabs found in the lefthand border of the Properties Editor.
+
+## Render Properties
+## Output Properties
