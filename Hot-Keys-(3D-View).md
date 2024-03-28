@@ -64,6 +64,7 @@ List of Hotkeys that work only in Object Mode.
 
 * Apply Menu: **[Ctrl, A]**
 * Insert Keyframe Menu: **[I]**
+* Object Menu: **[RMB]**
 * Set Parent Menu: **[Ctrl, P]**
   * _Note that the Parent set will be the Active Object, i.e. the last selected object._
 
