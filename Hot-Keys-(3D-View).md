@@ -47,12 +47,18 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 ## Transform
 
 * Grab: **[G]**
-* Grab Along Axis: **[G, X], [G, Y], [G, Z], [G, MMB]**
-* Confirm Grab: **[LMB]**
-* Cancel Grab: **[RMB], [Esc]**
-* Orientation: **[,]**
+  * Grab Along Axis: **[G, X], [G, Y], [G, Z], [G, MMB]**
+  * Confirm Grab: **[LMB]**
+  * Cancel Grab: **[RMB], [Esc]**
+* Transform Axis Orientation: **[,]**
+* Rotate: **[R]**
+  * Scale along Axis: **[R, X], [R, Y], [R, Z]**
+  * Confirm Grab: **[LMB]**
+  * Cancel Grab: **[RMB], [Esc]**
 * Scale: **[S]**
-
+  * Scale along Axis: **[S, X], [S, Y], [S, Z]**
+  * Confirm Grab: **[LMB]**
+  * Cancel Grab: **[RMB], [Esc]**
 ***
 
 # Object Mode
