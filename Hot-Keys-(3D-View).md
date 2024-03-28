@@ -1,6 +1,8 @@
 Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D Editor View. Note that while these hotkeys work in 3D View, in other views they may not function at all, or may function in different ways.
 
-# 3D Cursor
+# General 
+
+## 3D Cursor
 
 * Move Cursor: **[Shift, RMB]**
 * Snap: **[Shift, S]**
@@ -9,28 +11,49 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 
 * Show Adjust Last Operation Panel: **[F9]**
 
-# Edit Mode
+## Duplicate
 
-* Bevel: **[Ctrl, B]**
-  * Add Bevel Edge Loop: **[Wheel], [Numpad+ or Numpad-]**
-* Inset: **[I]**
-* Loop Cut: **[Ctrl, R]**
-  * Add Loop Cuts: **[Wheel], [Page Up or Page Down]**
-
-## Select Type
-* Vertex Select: **[1]**
-* Edge Select: **[2]**
-* Face Select: **[3]**
-
-# Menus
+* Duplicate: **[Shift, D]**
+* Duplicate Linked: **[Alt, D]**
+* Confirm Duplicate: **[LMB]**
+* Move Along Axis: **[X], [Y], [Z]**
+## Menus
 
 * Add Menu: **[Shift, A]**
 * Properties Menu: **[N]**
 
-# Navigation
+## Navigation
+
 * Orbit: **[MMB]**
 * Pan: **[Shift, MMB]**
 * Zoom: **[Wheel], [Ctrl, MMB]**
+
+## Selecting
+
+* Box Select: **[B, LMB]**
+* Box Deselect: **[B, MMB]**
+
+## Show/Hide
+
+* Hide Selected: **[H]**
+* Hide Unselected: **[Shift, H]**
+* Show: **[Alt, H]**
+
+## Snapping
+
+* Snapping Mode: **[G, B]**
+* Orbit In Snapping Mode: **[Alt, MMB]**
+
+## Transform
+
+* Grab: **[G]**
+* Grab Along Axis: **[G, X], [G, Y], [G, Z], [G, MMB]**
+* Confirm Grab: **[LMB]**
+* Cancel Grab: **[RMB], [Esc]**
+* Orientation: **[,]**
+* Scale: **[S]**
+
+***
 
 # Object Mode
 List of Hotkeys that work only in Object Mode.
@@ -50,30 +73,27 @@ List of Hotkeys that work only in Object Mode.
 * Reset Rotation: **[Alt, R]**
 * Reset Scale: **[Alt, S]**
 
-# Selecting
+***
 
-* Box Select: **[B, LMB]**
-* Box Deselect: **[B, MMB]**
 
-# Show/Hide
+# Edit Mode
 
-* Hide Selected: **[H]**
-* Hide Unselected: **[Shift, H]**
-* Show: **[Alt, H]**
+* Bevel: **[Ctrl, B]**
+  * Add Bevel Edge Loop: **[Wheel], [Numpad+ or Numpad-]**
+* Inset: **[I]**
+* Loop Cut: **[Ctrl, R]**
+  * Add Loop Cuts: **[Wheel], [Page Up or Page Down]**
 
-# Snapping
+## Select Type
+* Vertex Select: **[1]**
+* Edge Select: **[2]**
+* Face Select: **[3]**
 
-* Snapping Mode: **[G, B]**
-* Orbit In Snapping Mode: **[Alt, MMB]**
+## Edit Mode Menus
 
-# Transform
+* Separate Menu: **[P]**
 
-* Grab: **[G]**
-* Grab Along Axis: **[G, X], [G, Y], [G, Z], [G, MMB]**
-* Confirm Grab: **[LMB]**
-* Cancel Grab: **[RMB], [Esc]**
-* Orientation: **[,]**
-* Scale: **[S]**
+***
 
 # Location
 
