@@ -22,6 +22,13 @@ Below is a list of hotkeys for commonly used operations in Blender in the 3D Edi
 * Snapping Mode: **[G, B]**
 * Orbit In Snapping Mode: **[Alt, MMB]**
 
+# Edit Mode
+
+* Bevel: **[Ctrl, B]**
+* Add Bevel Edge Loop: [Wheel], [Numpad+ or Numpad-]
+
+* Inset: **[I]**
+
 4. Adding an Object
     1. (Shift A)
 
@@ -29,21 +36,13 @@ Below is a list of hotkeys for commonly used operations in Blender in the 3D Edi
 
 * Properties Menu: [N]
 
-# Inset
+# Selecting
 
-Inset (I)
-
-Box Select (B)
-
-Box Deselect (B + Middle Click Drag Release)
+* Box Select: **[B, LMB]**
+* Box Deselect: **[B, MMB]**
 
 9. Scale
     1. S
-
-Move 3D Cursor (Shift RMB)
-
-Bevel (Ctrl B)
-Add Bevel Edge Loop (Scroll Wheel or Numpad +/-)
 
 Create Loop Cut (Ctrl R)
 Add Loop Cuts (Scroll Wheel, Page Up/Page Down)
