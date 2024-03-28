@@ -39,6 +39,10 @@ List of Hotkeys that work only in Object Mode.
 
 * Apply Menu: **[Ctrl, A]**
 
+## Keyframe
+
+* Insert Keyframe Menu: **[I]**
+
 ## Parenting
 
 * Set Parent Menu: **[Ctrl, P]**
