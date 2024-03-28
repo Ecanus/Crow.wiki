@@ -68,6 +68,7 @@ List of Hotkeys that work only in Object Mode.
   * _Note that the Parent set will be the Active Object, i.e. the last selected object._
 
 ## Reset
+Used to reset the values for all selected objects. For Location and Rotation, the values of X, Y, Z are all set to 0. For Scale, the values of X, Y, Z are all set to 1.
 
 * Reset Location: **[Alt, G]**
 * Reset Rotation: **[Alt, R]**
