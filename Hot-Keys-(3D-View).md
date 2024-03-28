@@ -5,11 +5,17 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 * Move Cursor: **[Shift, RMB]**
 * Snap: **[Shift, S]**
 
+# Adjust Last Operation
+
+* Show Adjust Last Operation Panel: **[F9]**
+
 # Edit Mode
 
 * Bevel: **[Ctrl, B]**
-* Add Bevel Edge Loop: **[Wheel], [Numpad+ or Numpad-]**
+  * Add Bevel Edge Loop: **[Wheel], [Numpad+ or Numpad-]**
 * Inset: **[I]**
+* Loop Cut: **[Ctrl, R]**
+  * Add Loop Cuts: **[Wheel], [Page Up or Page Down]**
 
 ## Select Type
 * Vertex Select: **[1]**
@@ -18,6 +24,7 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 
 # Menus
 
+* Add Menu: **[Shift, A]**
 * Properties Menu: **[N]**
 
 # Navigation
@@ -29,17 +36,9 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 
 ## Reset
 
-* Reset Location: [Alt, G]
-* Reset Rotation: [Alt, R]
-* Reset Scale: [Alt, S]
-
-## Snapping
-
-* Snapping Mode: **[G, B]**
-* Orbit In Snapping Mode: **[Alt, MMB]**
-
-4. Adding an Object
-    1. (Shift A)
+* Reset Location: **[Alt, G]**
+* Reset Rotation: **[Alt, R]**
+* Reset Scale: **[Alt, S]**
 
 # Selecting
 
@@ -52,16 +51,19 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 * Hide Unselected: **[Shift, H]**
 * Show: **[Alt, H]**
 
+# Snapping
+
+* Snapping Mode: **[G, B]**
+* Orbit In Snapping Mode: **[Alt, MMB]**
+
 # Transform
 
 * Grab: **[G]**
 * Grab Along Axis: **[G, X], [G, Y], [G, Z], [G, MMB]**
 * Confirm Grab: **[LMB]**
 * Cancel Grab: **[RMB], [Esc]**
+* Orientation: **[,]**
 * Scale: **[S]**
-
-Create Loop Cut (Ctrl R)
-Add Loop Cuts (Scroll Wheel, Page Up/Page Down)
 
 # Location
 
@@ -83,3 +85,6 @@ Select Child, then Select Parent
 Search Bar (F3)
 
 Ctrl + Plus (+)
+
+4. Adding an Object
+    1. (Shift A)
