@@ -35,16 +35,12 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 # Object Mode
 List of Hotkeys that work only in Object Mode.
 
-## Apply
+* Join: **[Ctrl, J]**
+
+## Object Mode Menus
 
 * Apply Menu: **[Ctrl, A]**
-
-## Keyframe
-
 * Insert Keyframe Menu: **[I]**
-
-## Parenting
-
 * Set Parent Menu: **[Ctrl, P]**
   * _Note that the Parent set will be the Active Object, i.e. the last selected object._
 
