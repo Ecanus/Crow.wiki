@@ -12,6 +12,8 @@ The position of the 3D Cursor can be changed in a number of ways:
 
 # The Outliner
 The Outliner is a hierarchical view of the current scene in Blender. It allows selection of objects in the scene, as well as allowing the categorization of objects into sets known as Collections.
+
+Objects (marked in Orange) in the Outliner can be expanded to reveal the corresponding Object Data (marked in Green). Object Data can be modified in the Object Data Properties tab found within the Properties editor. 
  
 ## Collections
 
@@ -30,3 +32,12 @@ This editor exposes the properties of the current Active Object. Properties are 
 
 ## Render Properties
 ## Output Properties
+## View Layer Properties
+## Scene Properties
+## World Properties
+## Collection Properties
+## Object Properties
+## Physics Properties
+## Object Constraint Properties
+## Object Data Properties
+## Texture Properties
