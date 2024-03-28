@@ -33,6 +33,16 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 * Zoom: **[Wheel], [Ctrl, MMB]**
 
 # Object Mode
+List of Hotkeys that work only in Object Mode.
+
+## Apply
+
+* Apply Menu: **[Ctrl, A]**
+
+## Parenting
+
+* Set Parent Menu: **[Ctrl, P]**
+  * _Note that the Parent set will be the Active Object, i.e. the last selected object._
 
 ## Reset
 
