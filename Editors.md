@@ -2,6 +2,12 @@
 ## Selection
 The object with the brightest outline in the 3D View, and brightest selection in the Outliner, is known as the Active Object. The Active Object is the only object that has its values exposed in the Properties Editor. There can only be one Active Object at a time.
 
+## The 3D Cursor
+The 3D Cursor is a point in space indicating where new objects will be added in the 3D View. The 3D cursor can also be used a pivot point while transforming objects.
+
+* Move 3D Cursor: **[Shift, RMB]**
+* Using the Cursor Tool
+
 # The Outliner
 The Outliner is a hierarchical view of the current scene in Blender. It allows selection of objects in the scene, as well as allowing the categorization of objects into sets known as Collections.
  
