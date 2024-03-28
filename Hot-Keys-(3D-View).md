@@ -1,15 +1,26 @@
 Below is a list of hotkeys for commonly used operations in Blender in the 3D Editor View. Note that while these hotkeys work in 3D View, in other views they may not function at all, or may function in different ways.
 
-## 3D Cursor
+# 3D Cursor
 
 * Move Cursor: **[Shift, RMB]**
 * Snap: **[Shift, S]**
 
-## Navigation
+# Navigation
 * Orbit: **[MMB]**
 * Pan: **[Shift, MMB]**
-* Zoom: **[Scroll Wheel], [Ctrl, MMB]**
+* Zoom: **[Wheel], [Ctrl, MMB]**
 
+# Object Transform
+
+* Grab: **[G]**
+* Grab Along Axis: **[G, X], [G, Y], [G, Z], [G, MMB]**
+* Confirm Grab: **[LMB]**
+* Cancel Grab: **[RMB], [Esc]**
+
+## Snapping
+
+* Snapping Mode: **[G, B]**
+* Orbit In Snapping Mode: **[Alt, MMB]**
 
 4. Adding an Object
     1. (Shift A)
@@ -18,27 +29,9 @@ Below is a list of hotkeys for commonly used operations in Blender in the 3D Edi
 
 * Properties Menu: [N]
 
-# Grab
-Grab (G)
-
-Grab Along Axis (G X, G Y, G Z, G Middle Click)
-
-Cancel Grab (RMB, Esc)
-
-Confirm Grab (LMB)
-
-## Snapping Mode 
-
-Snapping Mode (G B)
-
-Orbit in Snapping Mode (Alt Middle Click)
-
 # Inset
 
 Inset (I)
-
-8. Properties
-    1. N
 
 Box Select (B)
 
