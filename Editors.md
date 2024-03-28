@@ -8,7 +8,7 @@ The 3D Cursor is a point in space indicating where new objects will be added in 
 The position of the 3D Cursor can be changed in a number of ways:
 
 * **[Shift, RMB]**
-* Selecting the Cursor Tool and then, [LMB]
+* Selecting the Cursor Tool and then **[LMB]**
 
 # The Outliner
 The Outliner is a hierarchical view of the current scene in Blender. It allows selection of objects in the scene, as well as allowing the categorization of objects into sets known as Collections.
