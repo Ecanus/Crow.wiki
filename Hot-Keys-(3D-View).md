@@ -5,12 +5,12 @@ Below is a list of hotkeys for commonly used operations in Blender in the 3D Edi
 * Move Cursor: **[Shift, RMB]**
 * Snap: **[Shift, S]**
 
-1. Orbit
-    1. Middle Click
-2. Pan
-    1. (Shift Middle Mouse Button)
-3. Zoom
-    1. (Scroll Wheel), (Ctrl Middle Click)
+## Navigation
+* Orbit: **[MMB]**
+* Pan: **[Shift, MMB]**
+* Zoom: **[Scroll Wheel], [Ctrl, MMB]**
+
+
 4. Adding an Object
     1. (Shift A)
 
