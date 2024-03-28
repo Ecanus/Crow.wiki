@@ -11,26 +11,27 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 * Add Bevel Edge Loop: **[Wheel], [Numpad+ or Numpad-]**
 * Inset: **[I]**
 
-## Select Mode
-* Vertex Select: 1
-* Edge Select: 2
-* Face Select: 3
+## Select Type
+* Vertex Select: **[1]**
+* Edge Select: **[2]**
+* Face Select: **[3]**
 
 # Menus
 
-* Properties Menu: [N]
+* Properties Menu: **[N]**
 
 # Navigation
 * Orbit: **[MMB]**
 * Pan: **[Shift, MMB]**
 * Zoom: **[Wheel], [Ctrl, MMB]**
 
-# Object Transform
+# Object Mode
 
-* Grab: **[G]**
-* Grab Along Axis: **[G, X], [G, Y], [G, Z], [G, MMB]**
-* Confirm Grab: **[LMB]**
-* Cancel Grab: **[RMB], [Esc]**
+## Reset
+
+* Reset Location: [Alt, G]
+* Reset Rotation: [Alt, R]
+* Reset Scale: [Alt, S]
 
 ## Snapping
 
@@ -45,30 +46,34 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 * Box Select: **[B, LMB]**
 * Box Deselect: **[B, MMB]**
 
-9. Scale
-    1. S
+# Show/Hide
+
+* Hide Selected: **[H]**
+* Hide Unselected: **[Shift, H]**
+* Show: **[Alt, H]**
+
+# Transform
+
+* Grab: **[G]**
+* Grab Along Axis: **[G, X], [G, Y], [G, Z], [G, MMB]**
+* Confirm Grab: **[LMB]**
+* Cancel Grab: **[RMB], [Esc]**
+* Scale: **[S]**
 
 Create Loop Cut (Ctrl R)
 Add Loop Cuts (Scroll Wheel, Page Up/Page Down)
 
 # Location
 
-Reset Location (Alt G)
 Right Click + "Shade Smooth"
 
 Subdivision Surface Modifier
-
-Object Mode
-
-Edit Mode
 
 X-Ray View
 
 Proportional Editing
 
 Solidify Modifier
-
-Snapping
 
 Alt + LMB (Edge Select)
 
@@ -78,7 +83,3 @@ Select Child, then Select Parent
 Search Bar (F3)
 
 Ctrl + Plus (+)
-
-Hide (H)
-
-Reveal (Alt + H)
