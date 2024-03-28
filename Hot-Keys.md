@@ -1,4 +1,7 @@
-**TO BE DELETED**
+## 3D Cursor
+
+* Move Cursor: **[Shift, RMB]**
+* Snap: **[Shift, S]**
 
 Right Click + "Shade Smooth"
 
