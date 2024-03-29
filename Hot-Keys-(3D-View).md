@@ -4,11 +4,11 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 
 ## 3D Cursor
 
+* Local View: **[/]**
 * Move Cursor: **[Shift, RMB]**
+* Proportional Editing: **[O]**
+* Search Bar: **[F3]**
 * Snap: **[Shift, S]**
-
-# Adjust Last Operation
-
 * Show Adjust Last Operation Panel: **[F9]**
 
 ## Duplicate
@@ -17,10 +17,6 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 * Duplicate Linked: **[Alt, D]**
 * Confirm Duplicate: **[LMB]**
 * Move Along Axis: **[X], [Y], [Z]**
-
-## Local View
-
-* Toggle Local View: **[/]**
 
 ## Menus
 
@@ -114,22 +110,21 @@ Used to reset the values for all selected objects. For Location and Rotation, th
 
 * Separate Menu: **[P]**
 * Context Menu: [RMB]
-The nature of the menu depends on the current Select Mode value. So Select Mode of Vertex corresponds to the Vertex Menu, Select Mode of Edge corresponds to the Edge Menu, and Select Mode of Face corresponds to the Face Menu.
-  * Vertex Menu: [RMB]
-  * Edge Menu: [RMB]
-  * Face Menu: [RMB]
 
+  The nature of the menu depends on the current Select Mode value.
+  * Vertex Select Mode -> Vertex Menu: **[RMB]**
+  * Edge Select Mode -> Edge Menu: **[RMB]**
+  * Face Select Mode -> Face Menu: **[RMB]**
+* Extrude Menu: [Alt, E]
+  * _Note: Must have multiple selections first._
+* Normals Menu: **[Alt, N]**
 ***
 
 # Location
 
-Right Click + "Shade Smooth"
-
 Subdivision Surface Modifier
 
 X-Ray View
-
-Proportional Editing
 
 Solidify Modifier
 
@@ -138,9 +133,4 @@ Alt + LMB (Edge Select)
 Parenting (Ctrl + P)
 Select Child, then Select Parent
 
-Search Bar (F3)
-
 Ctrl + Plus (+)
-
-4. Adding an Object
-    1. (Shift A)
