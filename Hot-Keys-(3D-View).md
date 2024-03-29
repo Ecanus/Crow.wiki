@@ -97,7 +97,9 @@ Used to reset the values for all selected objects. For Location and Rotation, th
 
 * Bevel: **[Ctrl, B]**
   * Add Bevel Edge Loop: **[Wheel], [Numpad+ or Numpad-]**
+* Extrude: **[E]**
 * Inset: **[I]**
+* Knife: **[K]**
 * Loop Cut: **[Ctrl, R]**
   * Add Loop Cuts: **[Wheel], [Page Up or Page Down]**
 
