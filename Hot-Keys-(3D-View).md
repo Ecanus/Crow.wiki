@@ -8,7 +8,6 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 * Move Cursor: **[Shift, RMB]**
 * Proportional Editing: **[O]**
 * Search Bar: **[F3]**
-* Snap: **[Shift, S]**
 * Show Adjust Last Operation Panel: **[F9]**
 
 ## Duplicate
@@ -22,6 +21,7 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 
 * Add Menu: **[Shift, A]**
 * Properties Menu: **[N]**
+* Snap Menu: **[Shift, S]**
 
 ## Navigation
 
