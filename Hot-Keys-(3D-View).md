@@ -80,6 +80,9 @@ List of Hotkeys that work only in Object Mode.
 
 * Apply Menu: **[Ctrl, A]**
 * Insert Keyframe Menu: **[I]**
+* Collection Menu
+  * Move to Collection: **[M]**
+  * Link to Collection: **[Shift, M]**
 * Object Menu: **[RMB]**
 * Set Parent Menu: **[Ctrl, P]**
   * _Note that the Parent set will be the Active Object, i.e. the last selected object._
@@ -110,6 +113,11 @@ Used to reset the values for all selected objects. For Location and Rotation, th
 ## Edit Mode Menus
 
 * Separate Menu: **[P]**
+* Context Menu: [RMB]
+The nature of the menu depends on the current Select Mode value. So Select Mode of Vertex corresponds to the Vertex Menu, Select Mode of Edge corresponds to the Edge Menu, and Select Mode of Face corresponds to the Face Menu.
+  * Vertex Menu: [RMB]
+  * Edge Menu: [RMB]
+  * Face Menu: [RMB]
 
 ***
 
