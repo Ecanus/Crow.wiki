@@ -3,6 +3,8 @@ Welcome to the **Crow** wiki, a personal database for outlining basic and advanc
 ## Getting Started
 [Conventions](https://github.com/Ecanus/Crow/wiki/Conventions)
 
+[3D View Hotkeys](https://github.com/Ecanus/Crow/wiki/Hot-Keys-(3D-View))
+
 ## External Links
 [Blender](https://www.blender.org/)
 
