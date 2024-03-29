@@ -17,6 +17,11 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 * Duplicate Linked: **[Alt, D]**
 * Confirm Duplicate: **[LMB]**
 * Move Along Axis: **[X], [Y], [Z]**
+
+## Local View
+
+* Toggle Local View: **[/]**
+
 ## Menus
 
 * Add Menu: **[Shift, A]**
