@@ -59,6 +59,11 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
   * Scale along Axis: **[S, X], [S, Y], [S, Z]**
   * Confirm Grab: **[LMB]**
   * Cancel Grab: **[RMB], [Esc]**
+
+## Viewport Shading
+
+* Wireframe: **[Shift, Z]**
+* Toggle X-Ray: **[Alt, Z]**
 ***
 
 # Object Mode
