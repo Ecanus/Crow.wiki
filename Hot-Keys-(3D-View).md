@@ -95,13 +95,19 @@ Used to reset the values for all selected objects. For Location and Rotation, th
 
 # Edit Mode
 
-* Bevel: **[Ctrl, B]**
-  * Add Bevel Edge Loop: **[Wheel], [Numpad+ or Numpad-]**
 * Extrude: **[E]**
 * Inset: **[I]**
 * Knife: **[K]**
 * Loop Cut: **[Ctrl, R]**
   * Add Loop Cuts: **[Wheel], [Page Up or Page Down]**
+* Select Edge Loop: **[Alt, LMB]**
+
+## Bevel
+
+* Bevel: **[Ctrl, B]**
+  * Add Bevel Edge Loop: **[Wheel], [Numpad+ or Numpad-]**
+  * Toggle Vertex Select: **[V]**
+* Bevel (Vertex Select): **[Shift, Ctrl, B]**
 
 ## Select Type
 * Vertex Select: **[1]**
