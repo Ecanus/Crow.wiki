@@ -2,6 +2,7 @@
 
 * _G_: Lowercase g; Same for all other letters
 * _Shift_, _Ctrl_, _Alt_: Modifier keys
+* _Spacebar_
 
 ## Mouse
 
