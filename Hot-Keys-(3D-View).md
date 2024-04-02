@@ -112,6 +112,7 @@ Used to reset the values for all selected objects. For Location and Rotation, th
 * New Vertex: **[Ctrl, RMB]**
 * New Edge/Face from Vertices: **[F]**
 * Fill: **[Alt, F]**
+* Recalculate Normals Outside: **[Shift, N]**
 * Select Edge Loop: **[Alt, LMB]**
 
 ## Bevel
@@ -138,6 +139,7 @@ Used to reset the values for all selected objects. For Location and Rotation, th
 * Extrude Menu: [Alt, E]
   * _Note: Must have multiple selections first._
 * Normals Menu: **[Alt, N]**
+
 ***
 
 # Location
