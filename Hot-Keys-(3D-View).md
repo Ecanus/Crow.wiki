@@ -6,6 +6,7 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 * Proportional Editing: **[O]**
 * Search Bar: **[F3]**
 * Show Adjust Last Operation Panel: **[F9]**
+* Toggle Quad View: **[Ctrl, Alt, Q]**
 * Toggle Maximize Area: **[Ctrl, Spacebar]**
 
 ## 3D Cursor
