@@ -13,6 +13,10 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 
 * Move Cursor: **[Shift, RMB]**
 
+## Camera/View
+
+* Align Active Camera to View: **[Ctrl, Alt, Numpad0]**
+
 ## Duplicate
 
 * Duplicate: **[Shift, D]**
