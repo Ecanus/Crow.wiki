@@ -2,13 +2,15 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 
 # General 
 
-## 3D Cursor
-
 * Local View: **[/]**
-* Move Cursor: **[Shift, RMB]**
 * Proportional Editing: **[O]**
 * Search Bar: **[F3]**
 * Show Adjust Last Operation Panel: **[F9]**
+* Toggle Maximize Area: **[Ctrl, Spacebar]**
+
+## 3D Cursor
+
+* Move Cursor: **[Shift, RMB]**
 
 ## Duplicate
 
@@ -22,6 +24,7 @@ Below is a list of hotkeys for commonly used operations in Blender 4.0 in the 3D
 * Add Menu: **[Shift, A]**
 * Properties Menu: **[N]**
 * Snap Menu: **[Shift, S]**
+* Toolbar: **[T]**
 
 ## Navigation
 
@@ -95,11 +98,15 @@ Used to reset the values for all selected objects. For Location and Rotation, th
 
 # Edit Mode
 
+* Connect Vertex Path: **[J]**
 * Extrude: **[E]**
 * Inset: **[I]**
 * Knife: **[K]**
 * Loop Cut: **[Ctrl, R]**
   * Add Loop Cuts: **[Wheel], [Page Up or Page Down]**
+* New Vertex: **[Ctrl, RMB]**
+* New Edge/Face from Vertices: **[F]**
+* Fill: **[Alt, F]**
 * Select Edge Loop: **[Alt, LMB]**
 
 ## Bevel
