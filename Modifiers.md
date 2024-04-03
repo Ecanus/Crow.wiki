@@ -1,7 +1,18 @@
-Subdivision Surface
+# Generate
+Array
+
+Bevel
+
+Mirror
+
+Remesh
 
 Solidify
 
+Subdivision Surface
+
+# Deform
+
 Shrink Wrap
 
-Deform > Simple Deform
+Simple Deform
