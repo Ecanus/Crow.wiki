@@ -17,7 +17,7 @@ Remesh
 
 ## Screw
 
-The Screw modifier takes a selected object, mesh or curve 
+The Screw modifier takes a selected object, mesh or curve and creates a helix-like structure according to given parameters.
 
 Solidify
 
