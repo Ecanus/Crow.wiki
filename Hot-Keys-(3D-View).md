@@ -104,6 +104,7 @@ Used to reset the values for all selected objects. For Location and Rotation, th
 # Edit Mode
 
 * Connect Vertex Path: **[J]**
+* Expand Selection: **[Ctrl, LMB]**
 * Extrude: **[E]**
 * Inset: **[I]**
 * Join: **[J]**
