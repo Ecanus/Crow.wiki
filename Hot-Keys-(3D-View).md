@@ -106,6 +106,7 @@ Used to reset the values for all selected objects. For Location and Rotation, th
 * Connect Vertex Path: **[J]**
 * Extrude: **[E]**
 * Inset: **[I]**
+* Join: **[J]**
 * Knife: **[K]**
 * Loop Cut: **[Ctrl, R]**
   * Add Loop Cuts: **[Wheel], [Page Up or Page Down]**
