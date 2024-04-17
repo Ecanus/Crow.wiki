@@ -142,6 +142,7 @@ Used to reset the values for all selected objects. For Location and Rotation, th
 * Extrude Menu: [Alt, E]
   * _Note: Must have multiple selections first._
 * Normals Menu: **[Alt, N]**
+* Select Similar Menu: **[Shift, G]**
 
 ***
 
