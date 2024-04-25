@@ -1,1 +1,0 @@
-A way to add effects to the final render.
