@@ -1,0 +1,1 @@
+Blender Add-Ons are secondary scripts that can be imported into a Blender sessions to modify, or provide, workflows for additional functionality.
