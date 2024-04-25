@@ -1,1 +1,0 @@
-Page for all things related to the Edit Mode in Blender.
