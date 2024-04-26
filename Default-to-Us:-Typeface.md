@@ -8,8 +8,18 @@ This scene is a visual accompaniment to the poem _Typeface_ -- a written piece a
 * Total Length (seconds): _48_
 
 # Assets
-The Typeface scene houses 11 assets, listed as following:
+The Typeface scene houses 10 assets, listed as following:
 
+* Book
+* Coaster
+* Desk
+* Desk Mat
+* Fountain Pen
+* Mechanical Pencil
+* Numpad
+* Room
+* Stool
+* Teacup
 
 # Script
 
