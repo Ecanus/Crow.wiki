@@ -2,10 +2,8 @@ Welcome to the Documentation landing page of Crow. Found here is information on 
 
 ***
 
-Add-Ons
+[Add-Ons](https://github.com/Ecanus/Crow/wiki/Documentation)
 
-## Hotkeys
-Hotkeys in Blender are combinations of keys that can execute functionality, saving time and streamlining workflows.
+[Hotkeys](https://github.com/Ecanus/Crow/wiki/Documentation)
 
-## Key Terms
-Key terms and concepts in 3D art are knowledge on Topology, Shaders, etc...
+[Terminology](https://github.com/Ecanus/Crow/wiki/Documentation)
