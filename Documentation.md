@@ -2,8 +2,8 @@ Welcome to the Documentation landing page of Crow. Found here is information on 
 
 ## Getting Started
 
-[Add-Ons](https://github.com/Ecanus/Crow/wiki/Documentation)
+[Add-Ons](https://github.com/Ecanus/Crow/wiki/Add%E2%80%90Ons)
 
-[Hotkeys](https://github.com/Ecanus/Crow/wiki/Documentation)
+[Hotkeys](https://github.com/Ecanus/Crow/wiki/Hotkeys)
 
-[Terminology](https://github.com/Ecanus/Crow/wiki/Documentation)
+[Terminology](https://github.com/Ecanus/Crow/wiki/Terminology)
