@@ -2,4 +2,4 @@ Welcome to the User Guides landing page of Crow. Found here are breakdowns on th
 
 ## Scenes
 
-[Typeface](https://github.com/Ecanus/Crow/wiki/Typeface)
+[Default to Us: Typeface](https://github.com/Ecanus/Crow/wiki/Typeface)
