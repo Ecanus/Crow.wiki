@@ -6,7 +6,7 @@ Welcome to the **Crow** wiki, a personal database for outlining basic and advanc
 
 [Style Guide](https://github.com/Ecanus/Crow/wiki/Style-Guide)
 
-[User Guides](https://github.com/Ecanus/Crow/wiki/Documentation)
+[User Guides](https://github.com/Ecanus/Crow/wiki/User-Guides)
 
 ## External Links
 [Blender](https://www.blender.org/)
