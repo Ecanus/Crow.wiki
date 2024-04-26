@@ -5,3 +5,6 @@ Blender Add-Ons are secondary scripts that can be imported into a Blender sessio
 
 ## Hotkeys
 Hotkeys in Blender are combinations of keys that can execute functionality, saving time and streamlining workflows.
+
+## Key Terms
+Key terms and concepts in 3D art are knowledge on Topology, etc...
