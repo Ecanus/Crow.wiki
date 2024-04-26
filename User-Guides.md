@@ -2,5 +2,6 @@ Welcome to the User Guides landing page of Crow. Found here are breakdowns on th
 
 ## Scenes
 
-[Default to Us: The Meadow](https://github.com/Ecanus/Crow/wiki/Default-to-Us:-Typeface)
+[Default to Us: The Meadow](https://github.com/Ecanus/Crow/wiki/Default-to-Us:-The-Meadow)
+
 [Default to Us: Typeface](https://github.com/Ecanus/Crow/wiki/Default-to-Us:-Typeface)
