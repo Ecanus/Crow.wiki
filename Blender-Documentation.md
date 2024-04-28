@@ -6,6 +6,6 @@ Welcome to the Documentation landing page of Crow. Found here is information on 
 
 [Hotkeys](https://github.com/Ecanus/Crow/wiki/Hotkeys)
 
-[Scene Specifications](https://github.com/Ecanus/Crow/wiki/Hotkeys)
+[Scene Specifications](https://github.com/Ecanus/Crow/wiki/Scene-Specifications)
 
 [Terminology](https://github.com/Ecanus/Crow/wiki/Terminology)
