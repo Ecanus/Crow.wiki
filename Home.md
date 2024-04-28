@@ -1,4 +1,6 @@
-Welcome to the **Crow** wiki, a personal database for outlining basic and advanced functionality in Blender, maintaining a consistent style guide in documentation, and experimenting with Python via Blender add-ons.
+Welcome to the **Crow** wiki, a personal database (and living documentation HUB) for outlining basic and advanced functionality in Blender, maintaining a consistent style guide in documentation, and experimenting with Python via Blender add-ons.
+
+
 
 ## Getting Started
 
