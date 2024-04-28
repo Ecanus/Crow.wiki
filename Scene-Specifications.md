@@ -1,4 +1,4 @@
-Welcome to the User Guides landing page of Crow. Found here are breakdowns on the projects created in Crow, outlining the technical specifications of each scene.
+Welcome to the Scene Specifications of scenes made in Blender. Found here are breakdowns on the projects created in Crow, outlining the technical specifications of each scene.
 
 ## Scenes
 
