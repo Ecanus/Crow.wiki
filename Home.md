@@ -8,7 +8,7 @@ To learn more, see the links below.
 
 ## Getting Started
 
-[Blender Documentation](https://github.com/Ecanus/Crow/wiki/Documentation)
+[Blender Documentation](https://github.com/Ecanus/Crow/wiki/Blender-Documentation)
 
 [Twine Documentation](https://github.com/Ecanus/Crow/wiki/Twine-Documentation)
 
