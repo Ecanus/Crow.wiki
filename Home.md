@@ -1,7 +1,9 @@
-Welcome to the **Crow** wiki, a personal database (and living documentation HUB) for outlining basic and advanced functionality in Blender, maintaining a consistent style guide in documentation, and experimenting with Python via Blender add-ons.
+Welcome to the **Crow** wiki, a living database for detailing personal projects made in Blender and Twine. This wiki doubles as a technical writing portfolio and the information included will cover topics such as:
 
-
-Pages will continue to expand throughout the development of this project.
+* A style guide
+* Custom design elements developed in Twine
+* Custom Blender add-ons developed in Python
+* Guides and specifications on scenes made in Blender
 
 ## Getting Started
 
