@@ -1,9 +1,10 @@
-Welcome to the **Crow** wiki, a living database for detailing personal projects made in Blender and Twine. This wiki doubles as a technical writing portfolio and the information included will cover topics such as:
+Welcome to the **Crow** wiki, a living database for detailing personal projects made in Blender and Twine. This wiki doubles as a technical writing portfolio and will include information on:
 
-* A style guide
 * Custom design elements developed in Twine
 * Custom Blender add-ons developed in Python
 * Guides and specifications on scenes made in Blender
+
+To learn more, please see the links below.
 
 ## Getting Started
 
