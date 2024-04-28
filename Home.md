@@ -4,7 +4,7 @@ Welcome to the **Crow** wiki, a living database for detailing personal projects 
 * Custom Blender add-ons developed in Python
 * Guides and specifications on scenes made in Blender
 
-To learn more, please see the links below.
+To learn more, see the links below.
 
 ## Getting Started
 
