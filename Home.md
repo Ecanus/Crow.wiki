@@ -8,11 +8,11 @@ To learn more, see the links below.
 
 ## Getting Started
 
-[Documentation](https://github.com/Ecanus/Crow/wiki/Documentation)
+[Blender Documentation](https://github.com/Ecanus/Crow/wiki/Documentation)
+
+[Twine Documentation](https://github.com/Ecanus/Crow/wiki/Documentation)
 
 [Style Guide](https://github.com/Ecanus/Crow/wiki/Style-Guide)
-
-[User Guides](https://github.com/Ecanus/Crow/wiki/User-Guides)
 
 ## External Links
 [Blender](https://www.blender.org/)
