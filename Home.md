@@ -10,7 +10,7 @@ To learn more, see the links below.
 
 [Blender Documentation](https://github.com/Ecanus/Crow/wiki/Documentation)
 
-[Twine Documentation](https://github.com/Ecanus/Crow/wiki/Documentation)
+[Twine Documentation](https://github.com/Ecanus/Crow/wiki/Twine-Documentation)
 
 [Style Guide](https://github.com/Ecanus/Crow/wiki/Style-Guide)
 
