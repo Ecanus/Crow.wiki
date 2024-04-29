@@ -1,4 +1,7 @@
-Welcome to the Documentation landing page of Crow. Found here is information on Add-Ons, Hotkeys and other means of navigating the Blender software. 
+## What is Blender?
+[Blender](https://www.blender.org/) is a free, open-source 3D creation application. 
+
+In Blender, users can create artworks such as 3D models for film and video games, 3D animations and VFX.  
 
 ## Getting Started
 
