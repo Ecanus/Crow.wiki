@@ -14,12 +14,6 @@ To learn more about either project see the following:
 
 * [Twine Documentation](https://github.com/Ecanus/Crow/wiki/Twine-Documentation)
 
-The Style Guide for the wiki can be found [here.](https://github.com/Ecanus/Crow/wiki/Style-Guide)
+* [Style Guide](https://github.com/Ecanus/Crow/wiki/Style-Guide)
 
-
-The list of software used is as follows:
-
-* [Blender](https://www.blender.org/) is a free, open-source 3D creation application.
-
-* [Twine](https://twinery.org/) is a free, open-source tool for text-based storytelling.
 
