@@ -10,9 +10,9 @@ To learn more see the following:
 
 ## Getting Started
 
-* [Speakeasy Documentation](https://github.com/Ecanus/Crow/wiki/Twine-Documentation)
+* [Speakeasy](https://github.com/Ecanus/Crow/wiki/Twine-Documentation)
 
-* [Default to Us Documentation](https://github.com/Ecanus/Crow/wiki/Blender-Documentation)
+* [Default to Us](https://github.com/Ecanus/Crow/wiki/Blender-Documentation)
 
 * [Style Guide](https://github.com/Ecanus/Crow/wiki/Style-Guide)
 
