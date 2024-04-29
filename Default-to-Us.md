@@ -1,3 +1,12 @@
+This document describes the design of Instagram posts for the project, _Default to Us_.
+
+## What is Default to Us?
+Default to Us is a freelance writing service. The services provided are:
+
+* Custom Wedding Vows
+* Wedding Vow Edits
+* Wedding Speech Edits
+
 ## What is Blender?
 [Blender](https://www.blender.org/) is a free, open-source 3D creation application. 
 
