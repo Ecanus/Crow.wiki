@@ -1,6 +1,12 @@
-Welcome to **Crow**, a living database for documenting personal projects made in Blender and Twine.
+Welcome to Crow - a living wiki for the design and documentation of current personal narrative projects.
 
-To learn more, see the links below:
+The personal narrative projects are:
+
+* **Speakeasy**, a web-based short story anthology.
+
+* **Default to Us**, a freelance writing service for custom wedding vows.
+
+To learn more about either project see the following:
 
 ## Getting Started
 
@@ -8,13 +14,12 @@ To learn more, see the links below:
 
 * [Twine Documentation](https://github.com/Ecanus/Crow/wiki/Twine-Documentation)
 
-* [Style Guide](https://github.com/Ecanus/Crow/wiki/Style-Guide)
+The Style Guide for the wiki can be found [here.](https://github.com/Ecanus/Crow/wiki/Style-Guide)
 
-## External Links
-* [Blender](https://www.blender.org/)
 
-* [Blender Manual](https://docs.blender.org/manual/en/latest/)
+The list of software used is as follows:
 
-* [Twine](https://twinery.org/)
+* [Blender](https://www.blender.org/) is a free, open-source 3D creation application.
 
-* [Twine Harlowe Manual](https://twine2.neocities.org/)
+* [Twine](https://twinery.org/) is a free, open-source tool for text-based storytelling.
+
