@@ -6,13 +6,13 @@ The personal narrative projects are:
 
 * **Default to Us**, a freelance writing service for custom wedding vows.
 
-To learn more about either project see the following:
+To learn more see the following:
 
 ## Getting Started
 
-* [Blender Documentation](https://github.com/Ecanus/Crow/wiki/Blender-Documentation)
+* [Speakeasy Documentation](https://github.com/Ecanus/Crow/wiki/Twine-Documentation)
 
-* [Twine Documentation](https://github.com/Ecanus/Crow/wiki/Twine-Documentation)
+* [Default to Us Documentation](https://github.com/Ecanus/Crow/wiki/Blender-Documentation)
 
 * [Style Guide](https://github.com/Ecanus/Crow/wiki/Style-Guide)
 
