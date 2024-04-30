@@ -1,1 +1,0 @@
-Hotkeys in Blender are combinations of keys that can execute functionality, saving time and streamlining workflows.
