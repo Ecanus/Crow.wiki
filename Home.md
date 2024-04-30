@@ -1,19 +1,15 @@
 Welcome to Crow - a living wiki for the design and documentation of current personal narrative projects.
 
-The personal narrative projects are:
+## Outline
 
-* **Speakeasy**, a web-based short story anthology.
+* Describe _Default to Us_
 
-* **Default to Us**, a freelance writing service for custom wedding vows.
+* Describe Scenes. List current Scenes in _Default to Us_
 
-To learn more see the following:
+* Outline Blender workflow for _Default to Us_
 
-## Getting Started
+* Describe Add-Ons in Blender. List current Add-Ons in _Default to Us_. List external links to Blender Add-Ons.
 
-* [Speakeasy](https://github.com/Ecanus/Crow/wiki/Twine-Documentation)
-
-* [Default to Us](https://github.com/Ecanus/Crow/wiki/Blender-Documentation)
-
-* [Style Guide](https://github.com/Ecanus/Crow/wiki/Style-Guide)
+* Describe Hotkeys in Blender. List current Hotkey pages. List external links to Blender hotkeys.
 
 
