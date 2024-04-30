@@ -1,41 +1,17 @@
-# Premise
-This scene is a visual accompaniment to the poem _Typeface_ -- a written piece about a world in which voices are represented as fonts.
+# Outline
 
-# Script
+* Outline document scope. State what the document covers. State what the document does not cover.
 
-> Here's a thought. What font would a voice be?
->
-> And not just the words, but the inner workings.
->
-> How every pause precedes a comma. Or how thoughts unspoken soak inside two lines curved; called parentheses.
->
-> Would boldface be for just the liars? I hope not. 
->
-> I hope, more than anything, that no two voices are anything alike. I hope for those that speak in undertones. And others still who fill the world with a silence that’s worth its weight in gold.
->
-> And when all is said and done—
->
-> I wonder what art we’d create,
-> what art we’d replace,
-> and what art we’d become
+* State the audience. State what prior knowledge the audience must have.
 
-# Details
+* Summarize key points touched on in the document.
 
-* Resolution: _1080 x 1920_
-* Total Length (frames): _1440_
-* Total Length (seconds): _48_
+* Add table of contents for the document.
 
-# Assets
-The Typeface scene houses 10 assets, listed as following:
+* Describe what a Default to Us scene is.
 
-* Book
-* Coaster
-* Desk
-* Desk Mat
-* Fountain Pen
-* Mechanical Pencil
-* Numpad
-* Room
-* Stool
-* Teacup
+  * Describe what this particular scene of Default to Us is. List the scene specifications.
 
+* Describe what an asset is. List each asset in the scene. 
+
+  * For each asset listed, explain how it was made in Blender.
