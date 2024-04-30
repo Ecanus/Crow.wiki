@@ -1,6 +1,6 @@
 Welcome to Crow - a living wiki for the design and documentation of current personal narrative projects.
 
-## Outline
+# Outline
 
 * Describe _Default to Us_.
 
