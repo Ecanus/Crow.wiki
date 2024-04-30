@@ -1,1 +1,0 @@
-The LocationRotationScale (LRS) Cache is a Blender add-on that can store multiple different LocationRotationScale snapshots of an angle, similar to a keyframe, into a stored cache that can be accessed at any time to quickly recall different object poses during composition or development of a scene.
