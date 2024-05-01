@@ -8,12 +8,26 @@
 
 ---
 
+## E
+
+### Edit Mode
+
+Placeholder text.
+
+### Editor
+
+An **editor** in Blender is a window that displays data corresponding to a particular subset of information. For example, the 3D Viewport editor displays 3D objects, and the Timeline editor displays keyframes used in animation.
+
+## H
+
 ### Hotkey
 
 A **hotkey** is a key, or combination of keys, that performs an action within certain software. The purpose of a hotkey is to make certain actions in a program easier, or faster, to perform. 
 
 In Blender, hotkeys perform different actions based on the editor that the mouse pointer is currently in.
 
-### Editor
+## O
 
-An **editor** in Blender is a window that displays data corresponding to a particular subset of information. For example, the 3D Viewport editor displays 3D objects, and the Timeline editor displays keyframes used in animation.
+### Object Mode
+
+Placeholder text.
