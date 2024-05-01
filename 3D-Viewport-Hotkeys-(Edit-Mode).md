@@ -10,4 +10,6 @@
 
 * Describe what the 3D Viewport is.
 
+* Describe what Edit Mode is.
+
 * List each relevant hotkey.
