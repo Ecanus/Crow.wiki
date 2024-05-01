@@ -1,6 +1,8 @@
 **_Default to Us_** is a freelance writing service for custom wedding vows, wedding vow reviews, and wedding speech reviews.
 
-To promote services, _Default to Us_ posts poems on social media. Posts are a combination of poetry and 3D animation, and last between 30-50 seconds. Within a post, an original poem is recited while an animated vignette plays. The original poem is written to a particular theme or topic. The animated vignette is made entirely in [Blender](https://www.blender.org/), a free, open-source 3D creation suite.
+To promote services, _Default to Us_ posts poems on social media. Posts are a combination of poetry and 3D animation, and last between 30-50 seconds. 
+
+Within a post, an original poem is recited while an animated vignette plays. The original poem is written to a particular theme or topic. The animated vignette is made entirely in [Blender](https://www.blender.org/), a free, open-source 3D creation suite.
 
 _Default to Us_ posts comprise of:
 
