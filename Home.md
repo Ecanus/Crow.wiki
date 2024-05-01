@@ -8,7 +8,15 @@ The narrative-based projects in Crow are:
 
 ## Default to Us
 
-**_Default to Us_** is a freelance writing service for custom wedding vows, wedding vow reviews, and wedding speech reviews. Custom wedding vows are written as short-form poems, with a maximum of 150 words. Wedding vow reviews and wedding speech reviews have no required format.
+**_Default to Us_** is a freelance writing service for:
+
+* Custom wedding vows
+
+* Wedding vow reviews
+
+* Wedding speech reviews. 
+
+Custom wedding vows are written as short-form poems, with a maximum of 150 words. Wedding vow reviews and wedding speech reviews have no required format.
 
 Promotion for _Default to Us_ uses a mixed-media approach of poems and 3D animation. Poems are published as Reels on Instagram and are recited within an animated scene that ranges between 30-50 seconds in length. All animated scenes are made entirely in [Blender](https://www.blender.org/), a free, open-source 3D creation suite.
 
