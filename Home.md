@@ -20,7 +20,13 @@ Custom wedding vows are written as short-form poems, with a maximum of 150 words
 
 Promotion for _Default to Us_ uses a mixed-media approach of poems and 3D animation. Poems are published as Reels on Instagram and are recited within an animated scene that ranges between 30-50 seconds in length. All animated scenes are made entirely in [Blender](https://www.blender.org/), a free, open-source 3D creation suite.
 
-To learn more about _Default to Us_ social media posts, click [here](https://github.com/Ecanus/Crow/wiki/Default-to-Us).
+To learn more about _Default to Us_, please see:
+
+* [Home Page](https://www.wedefault.com/)
+
+* [Instagram Page](https://www.instagram.com/wedefault/)
+
+* [Documentation](https://github.com/Ecanus/Crow/wiki/Default-to-Us)
  
 
 
