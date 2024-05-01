@@ -6,26 +6,27 @@ This document is aimed at the following audiences:
 
 * Readers familiar with Blender, or other 3D software
 
-* Readers familiar with common Blender shortcuts
+* Readers already familiar with common Blender shortcuts
 
-# Definitions
+## Table of contents
+* [3D Viewport Hotkeys (General)](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#3d-viewport-hotkeys-general)
 
-Some terms used within this document and related documents are:
+* [3D Viewport Hotkeys (Edit Mode)](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#3d-viewport-hotkeys-edit-mode)
 
-### Hotkey
+* [3D Viewport Hotkeys (Object Mode)](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#3d-viewport-hotkeys-object-mode)
 
-A **hotkey** is a key, or combination of keys, that performs an action within certain software. The purpose of a hotkey is to make certain actions in a program easier, or faster, to perform. 
+---
 
-In Blender, hotkeys perform different actions based on the editor that the mouse pointer is currently in.
+# List of hotkeys
 
-### Editor
+## 3D Viewport Hotkeys (General)
 
-An **editor** in Blender is a window that displays data corresponding to a particular subset of information. For example, the 3D Viewport editor displays 3D objects, and the Timeline editor displays keyframes used in animation.
+Hotkeys for 3D Viewport (General)
 
-# Additional info
+## 3D Viewport Hotkeys (Edit Mode)
 
-* [3D Viewport Hotkeys (General)](https://github.com/Ecanus/Crow/wiki/3D-Viewport-Hotkeys-(General))
+Hotkeys for 3D Viewport (Edit Mode)
 
-* [3D Viewport Hotkeys (Edit Mode)](https://github.com/Ecanus/Crow/wiki/3D-Viewport-Hotkeys-(Edit-Mode))
+## 3D Viewport Hotkeys (Object Mode)
 
-* [3D Viewport Hotkeys (Object Mode)](https://github.com/Ecanus/Crow/wiki/3D-Viewport-Hotkeys-(Object-Mode))
+Hotkeys for 3D Viewport (Object Mode)
