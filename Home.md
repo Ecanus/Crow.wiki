@@ -18,7 +18,7 @@ The narrative-based projects covered in Crow are:
 
 Custom wedding vows are written as short-form poems, with a maximum of 150 words. Wedding vow reviews and wedding speech reviews have no required format.
 
-Promotion for _Default to Us_ uses a mixed-media approach of poems and 3D animation. Poems are published as Reels on Instagram and are recited within an animated scene that ranges between 30-50 seconds in length. All animated scenes are made entirely in [Blender](https://www.blender.org/), a free, open-source 3D creation suite.
+Promotion for _Default to Us_ uses a mixed-media approach of poems and 3D animation. Poems are published as Reels on Instagram and are recited within an animated vignette that ranges between 30-50 seconds in length. All animated vignettes are made entirely in [Blender](https://www.blender.org/), a free, open-source 3D creation suite.
 
 To learn more about _Default to Us_, please see:
 
