@@ -24,7 +24,7 @@ To learn more about scenes in _Default to Us_:
 
 * [Scene - Typeface](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-The-Meadow)
 
-To learn more about the workflow of creating _Default to Us_ posts:
+To learn more about the tools for creating _Default to Us_ posts:
 
 * [Hotkeys](https://github.com/Ecanus/Crow/wiki/Hotkeys)
 
