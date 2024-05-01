@@ -1,15 +1,19 @@
-Welcome to Crow - a living wiki for the design and documentation of current personal narrative projects.
+Welcome to **Crow**, a living wiki covering the design and documentation of ongoing narrative-based projects.
 
-# Outline
+A **narrative-based project** is a service, long-form story, or self-directed learning opportunity. Narrative-based projects incorporate multiple forms of storytelling, such as poetry, 3D animation, or web-based media, but focus on one primary form of storytelling at a time.
 
-* Describe _Default to Us_.
+The narrative-based projects in Crow are:
 
-* Describe Scenes. List current Scenes in _Default to Us_
+* Default to Us
 
-* Outline Blender workflow for _Default to Us_. List external links about Blender.
+## Default to Us
 
-* Describe Add-Ons in Blender. List current Add-Ons in _Default to Us_. List external links to Blender Add-Ons.
+**_Default to Us_** is a freelance writing service for custom wedding vows, wedding vow reviews, and wedding speech reviews. Custom wedding vows are written as short-form poems, with a maximum of 150 words. Wedding vow reviews and wedding speech reviews have no required format.
 
-* Describe Hotkeys in Blender. List current Hotkey pages. List external links to Blender hotkeys.
+Promotion for _Default to Us_ uses a mixed-media approach of poems and 3D animation. Poems are published as Reels on Instagram and are recited within an animated scene that ranges between 30-50 seconds in length. All animated scenes are made entirely in [Blender](https://www.blender.org/), a free, open-source 3D creation suite.
+
+To learn more about _Default to Us_ social media posts, click [here](https://github.com/Ecanus/Crow/wiki/Default-to-Us).
+ 
+
 
 
