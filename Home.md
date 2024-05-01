@@ -2,7 +2,7 @@ Welcome to **Crow**, a living wiki covering the design and documentation of ongo
 
 A **narrative-based project** is a service, long-form story, or self-directed learning opportunity. Narrative-based projects incorporate multiple forms of storytelling, such as poetry, 3D animation, or web-based media, but focus on one primary form of storytelling at a time.
 
-The narrative-based projects in Crow are:
+The narrative-based projects covered in Crow are:
 
 * Default to Us
 
