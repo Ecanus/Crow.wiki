@@ -14,20 +14,20 @@ The **animated 3D vignette** is a small-scale 3D accompaniment to the poem. It c
 
 All _Default to Us_ posts end with the project logo.
 
-## Additional reading
+## Additional info
 
-To learn more about scenes in _Default to Us_, please see:
+To learn more about scenes in _Default to Us_:
 
 * [Scene - The Meadow](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-The-Meadow)
 
 * [Scene - Typeface](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-The-Meadow)
 
-To learn more about the workflow of creating _Default to Us_ posts, please see:
+To learn more about the workflow of creating _Default to Us_ posts:
 
 * [Hotkeys](https://github.com/Ecanus/Crow/wiki/Hotkeys)
 
 * [Location-Rotation-Scale Cache](https://github.com/Ecanus/Crow/wiki/Location%E2%80%90Rotation%E2%80%90Scale-Cache)
 
-To learn more about Blender, please see:
+To learn more about Blender:
 
 * [Blender Manual](https://docs.blender.org/manual/en/latest/index.html)
