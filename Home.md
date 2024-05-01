@@ -14,7 +14,7 @@ The narrative-based projects in Crow are:
 
 * Wedding vow reviews
 
-* Wedding speech reviews. 
+* Wedding speech reviews
 
 Custom wedding vows are written as short-form poems, with a maximum of 150 words. Wedding vow reviews and wedding speech reviews have no required format.
 
