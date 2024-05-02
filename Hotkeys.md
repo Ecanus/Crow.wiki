@@ -10,8 +10,6 @@ This document is aimed at the following audiences:
 
 * Readers familiar with [editors](https://github.com/Ecanus/Crow/wiki/Glossary#editor) in Blender.
 
-* Readers familiar with [scenes](https://github.com/Ecanus/Crow/wiki/Glossary#scene) in Blender.
-
 Object modes in Blender allow for editing different aspects of a 3D object.
 
 ## List of hotkeys
