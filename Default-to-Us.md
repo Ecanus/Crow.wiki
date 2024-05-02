@@ -11,11 +11,11 @@ This document is aimed at the following audiences:
 
 * [Default to Us](https://github.com/Ecanus/Crow/wiki/Default-to-Us/#default-to-us)
 
-  * [3D animated vignette](https://github.com/Ecanus/Crow/wiki/Default-to-Us/#animated-3d-vignette)
+  * [Original poem](https://github.com/Ecanus/Crow/wiki/Default-to-Us/#original-poem)
 
-* Additional Info
+  * [Animated 3D vignette](https://github.com/Ecanus/Crow/wiki/Default-to-Us/#animated-3d-vignette)
 
-* [Hotkeys](https://github.com/Ecanus/Crow/wiki/3D-Viewport-Hotkeys/#hotkeys)
+* [Additional info](https://github.com/Ecanus/Crow/wiki/Default-to-Us/#additional-info)
 
 # Default to Us
 **_Default to Us_** is a freelance writing service for custom wedding vows, wedding vow reviews, and wedding speech reviews.
@@ -30,13 +30,15 @@ _Default to Us_ posts comprise of:
 
 * An original, fully animated, 3D vignette
 
-The **original poem** is a mid-length poem based on a chosen theme. Original poems do not have required themes, and can be about love or anything else. The poem is generally shorter than the full length of the post. All posts have captions of the poem recital as part of the post.
+## Original poem
 
-The **animated 3D vignette** is a small-scale 3D accompaniment to the poem. It consists of two separate scenes that transition between each other during the vignette. All 3D assets in the vignette complement the theme of the original poem. 
+The **original poem** is a mid-length poem based on a chosen theme. Original poems do not have required themes, and can be about love or anything else. The poem is generally shorter than the full length of the post. All posts have captions of the poem recital as part of the post. 
 
-All _Default to Us_ posts end with the project logo.
 
 ## Animated 3D vignette
+
+The **animated 3D vignette** is a small-scale 3D accompaniment to the poem. It consists of two separate scenes that transition between each other during the vignette. All 3D assets in the vignette complement the theme of the original poem.
+
 For consistency, all _Default to Us_ animated vignettes follow the same design specifications:
 
 * Resolution: _1080 x 1920_
@@ -47,7 +49,7 @@ For consistency, all _Default to Us_ animated vignettes follow the same design s
 
 # Additional info
 
-To learn more about scenes in _Default to Us_:
+To learn more about the animated 3D vignettes:
 
 * [Scene - The Meadow](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-The-Meadow)
 
