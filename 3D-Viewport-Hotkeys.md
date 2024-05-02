@@ -60,6 +60,11 @@ The 3D Viewport editor displays, and allows for editing and manipulation of, 3D 
 
 * Move Cursor: **[Shift, RMB]**
 
+## Apply
+
+> Mode: Object Mode
+* Apply Menu: **[Ctrl, A]**
+
 ## Bevel
 
 > Mode: Edit Mode
@@ -73,6 +78,19 @@ The 3D Viewport editor displays, and allows for editing and manipulation of, 3D 
 > Mode: All Modes
 
 * Align Active Camera to View: **[Ctrl, Alt, Numpad0]**
+
+## Clear Transforms
+
+> Mode: Object Mode
+* Clear Location: **[Alt, G]**
+* Clear Rotation: **[Alt, R]**
+* Clear Scale: **[Alt, S]**
+
+## Collections
+
+> Mode: Object Mode
+* Move to Collection: **[M]**
+* Link to Collection: **[Shift, M]**
 
 ## Connect Vertex Path
 
@@ -104,6 +122,11 @@ The 3D Viewport editor displays, and allows for editing and manipulation of, 3D 
 > Mode: Edit Mode
 * Inset Faces: **[I]**
 
+## Keyframe
+
+> Mode: Object Mode
+* Insert Keyframe Menu: **[I]**
+
 ## Knife Topology Tool
 
 > Mode: Edit Mode
@@ -114,6 +137,11 @@ The 3D Viewport editor displays, and allows for editing and manipulation of, 3D 
 > Mode: Edit Mode
 * Loop Cut: **[Ctrl, R]**
   * Add Loop Cuts: **[Wheel], [Page Up or Page Down]**
+
+## Merge
+
+> Mode: Edit Mode
+* Merge Menu: **[M]**
 
 ## Navigation
 
@@ -147,6 +175,14 @@ The 3D Viewport editor displays, and allows for editing and manipulation of, 3D 
 
 > Mode: Edit Mode
 * Context Menu: [RMB]
+
+> Mode: Object Menu
+* Object Menu: **[RMB]**
+
+## Parenting
+
+> Mode: Object Mode
+Set Parent Menu: **[Ctrl, P]**
 
 ## Proportional Editing
 
