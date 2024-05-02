@@ -7,7 +7,7 @@ This document is aimed at the following audiences:
 * Readers familiar with _Default to Us_ social media posts.
 
 
-# Table of contents
+## Table of contents
 
 * [Default to Us](https://github.com/Ecanus/Crow/wiki/Default-to-Us/#default-to-us)
 
