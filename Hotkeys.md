@@ -13,21 +13,21 @@ This document is aimed at the following audiences:
 * Readers familiar with [scenes](https://github.com/Ecanus/Crow/wiki/Glossary#scene) in Blender.
 
 ## Table of contents
-* [3D Viewport Hotkeys (General)](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#3d-viewport-hotkeys-general)
-  * [3D Cursor](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#3d-cursor)
-  * [Camera/View](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#cameraview)
-  * [Duplicate](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#duplicate)
-  * [Menus](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#menus)
-  * [Navigation](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#navigation)
-  * [Selecting](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#selecting)
-  * [Show/Hide](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#showhide)
-  * [Snapping](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#snapping)
-  * [Transform](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#transform)
-  * [Viewport Shading](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#viewport-shading)
+* [3D Viewport Hotkeys (General)](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-viewport-hotkeys-general)
+  * [3D Cursor](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-cursor)
+  * [Camera/View](https://github.com/Ecanus/Crow/wiki/Hotkeys/#cameraview)
+  * [Duplicate](https://github.com/Ecanus/Crow/wiki/Hotkeys/#duplicate)
+  * [Menus](https://github.com/Ecanus/Crow/wiki/Hotkeys/#menus)
+  * [Navigation](https://github.com/Ecanus/Crow/wiki/Hotkeys/#navigation)
+  * [Selecting](https://github.com/Ecanus/Crow/wiki/Hotkeys/#selecting)
+  * [Show/Hide](https://github.com/Ecanus/Crow/wiki/Hotkeys/#showhide)
+  * [Snapping](https://github.com/Ecanus/Crow/wiki/Hotkeys/#snapping)
+  * [Transform](https://github.com/Ecanus/Crow/wiki/Hotkeys/#transform)
+  * [Viewport Shading](https://github.com/Ecanus/Crow/wiki/Hotkeys/#viewport-shading)
 
-* [3D Viewport Hotkeys (Edit Mode)](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#3d-viewport-hotkeys-edit-mode)
+* [3D Viewport Hotkeys (Edit Mode)](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-viewport-hotkeys-edit-mode)
 
-* [3D Viewport Hotkeys (Object Mode)](https://github.com/Ecanus/Crow/wiki/Hotkeys/_edit#3d-viewport-hotkeys-object-mode)
+* [3D Viewport Hotkeys (Object Mode)](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-viewport-hotkeys-object-mode)
 
 ---
 
