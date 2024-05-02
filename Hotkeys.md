@@ -10,8 +10,6 @@ This document is aimed at the following audiences:
 
 * Readers familiar with [editors](https://github.com/Ecanus/Crow/wiki/Glossary#editor) in Blender.
 
-Object modes in Blender allow for editing different aspects of a 3D object.
-
 ## List of hotkeys
 
-* 3D Viewport Hotkeys
+* [3D Viewport Hotkeys](https://github.com/Ecanus/Crow/wiki/3D-Viewport-Hotkeys)
