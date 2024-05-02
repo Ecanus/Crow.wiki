@@ -12,7 +12,7 @@ This document is aimed at the following audiences:
 
 * Readers familiar with [scenes](https://github.com/Ecanus/Crow/wiki/Glossary#scene) in Blender.
 
-# Table of contents
+## Table of contents
 
 * [The 3D Viewport editor](https://github.com/Ecanus/Crow/wiki/3D-Viewport-Hotkeys/#the-3d-viewport-editor)
 
