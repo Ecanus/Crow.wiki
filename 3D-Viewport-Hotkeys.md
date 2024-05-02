@@ -10,9 +10,13 @@ This document is aimed at the following audiences:
 
 * Readers familiar with [editors](https://github.com/Ecanus/Crow/wiki/Glossary#editor) in Blender.
 
-## Table of contents
+* Readers familiar with [scenes](https://github.com/Ecanus/Crow/wiki/Glossary#scene) in Blender.
 
-* [3D Viewport Hotkeys (General)](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-viewport-hotkeys-general)
+# Table of contents
+
+* The 3D Viewport editor
+
+* [Hotkeys](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-viewport-hotkeys-general)
   * [3D Cursor](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-cursor)
   * [Camera/View](https://github.com/Ecanus/Crow/wiki/Hotkeys/#cameraview)
   * [Duplicate](https://github.com/Ecanus/Crow/wiki/Hotkeys/#duplicate)
@@ -24,14 +28,11 @@ This document is aimed at the following audiences:
   * [Transform](https://github.com/Ecanus/Crow/wiki/Hotkeys/#transform)
   * [Viewport Shading](https://github.com/Ecanus/Crow/wiki/Hotkeys/#viewport-shading)
 
-* [3D Viewport Hotkeys (Edit Mode)](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-viewport-hotkeys-edit-mode)
+# The 3D Viewport editor
 
-* [3D Viewport Hotkeys (Object Mode)](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-viewport-hotkeys-object-mode)
+The 3D Viewport editor displays, and allows for editing and manipulation of, 3D objects in a scene. The 3D Viewport editor contains multiple different object modes. 
 
-## The 3D Viewport editor
-The 3D Viewport editor contains multiple different object modes. **Object modes** in Blender are predefined user interface layouts that enable editing different aspects of a 3D object.
-
-The list of available object modes is:
+**Object modes** in Blender are predefined user interface layouts that enable editing different aspects of a 3D object. The list of object modes is:
 
 * Object Mode
 
@@ -51,21 +52,23 @@ The list of available object modes is:
 
 * Draw Mode
 
-## 3D Viewport Hotkeys (General)
-
-The **3D Viewport editor** displays, and allows for editing and manipulation of, 3D objects in the scene. The list of possible
-
-Hotkeys listed in this category work in the 3D Viewport editor, regardless of the active selection mode. The hotkeys are as follows:
+# Hotkeys
 
 ### 3D Cursor
+
+> Mode: Object Mode, Edit Mode, Pose Mode
 
 * Move Cursor: **[Shift, RMB]**
 
 ### Camera/View
 
+> Mode: All Modes
+
 * Align Active Camera to View: **[Ctrl, Alt, Numpad0]**
 
 ### Duplicate
+
+> Mode: Object Mode, Edit Mode
 
 * Duplicate: **[Shift, D]**
 * Duplicate Linked: **[Alt, D]**
@@ -74,15 +77,21 @@ Hotkeys listed in this category work in the 3D Viewport editor, regardless of th
 
 ### Menus
 
-* Add Menu: **[Shift, A]**
+> Mode: All Modes
 * Properties Menu: **[N]**
 * Search Bar: **[F3]**
-* Show Adjust Last Operation Panel: **[F9]**
-* Snap Menu: **[Shift, S]**
 * Toolbar: **[T]**
+
+> Mode: Object Mode, Edit Mode
+* Add Menu: **[Shift, A]**
+* Show Adjust Last Operation Panel: **[F9]**
+
+> Mode: Object Mode, Edit Mode, Pose Mode
+* Snap Menu: **[Shift, S]**
 
 ### Navigation
 
+> Mode: All Modes
 * Local View: **[/]**
 * Orbit: **[MMB]**
 * Pan: **[Shift, MMB]**
@@ -92,26 +101,31 @@ Hotkeys listed in this category work in the 3D Viewport editor, regardless of th
 
 ### Selecting
 
+> Mode: All Modes
 * Box Select: **[B, LMB]**
 * Box Deselect: **[B, MMB]**
 
 ### Show/Hide
 
+> Mode: All Modes
 * Hide Selected: **[H]**
 * Hide Unselected: **[Shift, H]**
 * Show: **[Alt, H]**
 
 ### Snapping
 
-* Snapping Mode: **[G, B]**
-* Orbit In Snapping Mode: **[Alt, MMB]**
+> Modes: Object Mode, Edit Mode, Pose Mode
+* Snapping Menu: **[Shift, Ctrl, Tab]**
 
 ### Transform
 
+> Modes: Object Mode, Edit Mode, Pose Mode
 * Grab: **[G]**
   * Grab Along Axis: **[G, X], [G, Y], [G, Z], [G, MMB]**
   * Confirm Grab: **[LMB]**
   * Cancel Grab: **[RMB], [Esc]**
+  * Snapping Mode: **[G, B]**
+  * Orbit In Snapping Mode: **[Alt, MMB]**
 * Transform Axis Orientation: **[,]**
 * Rotate: **[R]**
   * Rotate along Axis: **[R, X], [R, Y], [R, Z]**
@@ -125,6 +139,7 @@ Hotkeys listed in this category work in the 3D Viewport editor, regardless of th
 
 ### Viewport Shading
 
+> Mode: All Modes
 * Toggle Wireframe: **[Shift, Z]**
 * Toggle X-Ray: **[Alt, Z]**
 
