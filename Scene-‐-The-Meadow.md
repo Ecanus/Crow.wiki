@@ -1,6 +1,6 @@
 # Scope
 
-This document covers the design and development of all 3D assets used in the scene _The Meadow_, for social media posts of _Default to Us_. This document is not a tutorial, and assumes basic competence in Blender.
+This document covers the design and development of all 3D assets used in the scene _The Meadow_ for _Default to Us_' for social media posts. This document is not a tutorial, and assumes basic competence in Blender.
 
 This document is aimed at the following audiences:
 
