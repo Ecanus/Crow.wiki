@@ -12,6 +12,8 @@ This document is aimed at the following audiences:
 
 * Readers familiar with [scenes](https://github.com/Ecanus/Crow/wiki/Glossary#scene) in Blender.
 
+Object modes in Blender allow for editing different aspects of a 3D object.
+
 ## Table of contents
 * [3D Viewport Hotkeys (General)](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-viewport-hotkeys-general)
   * [3D Cursor](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-cursor)
@@ -29,15 +31,13 @@ This document is aimed at the following audiences:
 
 * [3D Viewport Hotkeys (Object Mode)](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-viewport-hotkeys-object-mode)
 
----
-
 # List of hotkeys
 
 ## 3D Viewport Hotkeys (General)
 
-Hotkeys listed in this category work in the 3D Viewport editor, regardless of the active selection mode. The 3D Viewport editor displays, and allows for editing and manipulation of, 3D objects in the scene. 
+The **3D Viewport editor** displays, and allows for editing and manipulation of, 3D objects in the scene. The list of possible
 
-The hotkeys are as follows:
+Hotkeys listed in this category work in the 3D Viewport editor, regardless of the active selection mode. The hotkeys are as follows:
 
 ### 3D Cursor
 
@@ -112,7 +112,46 @@ The hotkeys are as follows:
 
 ## 3D Viewport Hotkeys (Edit Mode)
 
-Hotkeys for 3D Viewport (Edit Mode)
+* Connect Vertex Path: **[J]**
+* Expand Selection: **[Ctrl, LMB]**
+* Extrude: **[E]**
+* Inset: **[I]**
+* Join: **[J]**
+* Knife: **[K]**
+* Loop Cut: **[Ctrl, R]**
+  * Add Loop Cuts: **[Wheel], [Page Up or Page Down]**
+* New Vertex: **[Ctrl, RMB]**
+* New Edge/Face from Vertices: **[F]**
+* Fill: **[Alt, F]**
+* Recalculate Normals Outside: **[Shift, N]**
+* Select Edge Loop: **[Alt, LMB]**
+* Proportional Editing: **[O]**
+
+### Bevel
+
+* Bevel: **[Ctrl, B]**
+  * Add Bevel Edge Loop: **[Wheel], [Numpad+ or Numpad-]**
+  * Toggle Vertex Select: **[V]**
+* Bevel (Vertex Select): **[Shift, Ctrl, B]**
+
+### Select Type
+* Vertex Select: **[1]**
+* Edge Select: **[2]**
+* Face Select: **[3]**
+
+### Menus
+
+* Separate Menu: **[P]**
+* Context Menu: [RMB]
+
+  The nature of the menu depends on the current Select Mode value.
+  * Vertex Select Mode -> Vertex Menu: **[RMB]**
+  * Edge Select Mode -> Edge Menu: **[RMB]**
+  * Face Select Mode -> Face Menu: **[RMB]**
+* Extrude Menu: [Alt, E]
+  * _Note: Must have multiple selections first._
+* Normals Menu: **[Alt, N]**
+* Select Similar Menu: **[Shift, G]**
 
 ## 3D Viewport Hotkeys (Object Mode)
 
