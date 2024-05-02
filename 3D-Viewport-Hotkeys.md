@@ -14,9 +14,9 @@ This document is aimed at the following audiences:
 
 # Table of contents
 
-* The 3D Viewport editor
+* [The 3D Viewport editor](https://github.com/Ecanus/Crow/wiki/3D-Viewport-Hotkeys/#the-3d-viewport-editor)
 
-* [Hotkeys](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-viewport-hotkeys-general)
+* [Hotkeys](https://github.com/Ecanus/Crow/wiki/3D-Viewport-Hotkeys/#hotkeys)
   * [3D Cursor](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-cursor)
   * [Camera/View](https://github.com/Ecanus/Crow/wiki/Hotkeys/#cameraview)
   * [Duplicate](https://github.com/Ecanus/Crow/wiki/Hotkeys/#duplicate)
@@ -54,19 +54,32 @@ The 3D Viewport editor displays, and allows for editing and manipulation of, 3D 
 
 # Hotkeys
 
-### 3D Cursor
+## 3D Cursor
 
 > Mode: Object Mode, Edit Mode, Pose Mode
 
 * Move Cursor: **[Shift, RMB]**
 
-### Camera/View
+## Bevel
+
+> Mode: Edit Mode
+* Bevel: **[Ctrl, B]**
+  * Add Bevel Edge Loop: **[Wheel], [Numpad+ or Numpad-]**
+  * Toggle Vertex Select: **[V]**
+* Bevel (Vertex Select): **[Shift, Ctrl, B]**
+
+## Camera/View
 
 > Mode: All Modes
 
 * Align Active Camera to View: **[Ctrl, Alt, Numpad0]**
 
-### Duplicate
+## Connect Vertex Path
+
+> Mode: Edit Mode
+* Connect Vertex Path: **[J]**
+
+## Duplicate
 
 > Mode: Object Mode, Edit Mode
 
@@ -75,7 +88,53 @@ The 3D Viewport editor displays, and allows for editing and manipulation of, 3D 
 * Confirm Duplicate: **[LMB]**
 * Move Along Axis: **[X], [Y], [Z]**
 
-### Menus
+## Extrude
+
+> Mode: Edit Mode
+* Extrude: **[E]**
+* Extrude Menu: **[Alt, E]**
+
+## Fill
+
+> Mode: Edit Mode
+* New Edge/Face from Vertices: **[F]**
+
+## Inset Faces
+
+> Mode: Edit Mode
+* Inset Faces: **[I]**
+
+## Knife Topology Tool
+
+> Mode: Edit Mode
+* Knife Topology Tool: **[K]**
+
+## Loop Cut
+
+> Mode: Edit Mode
+* Loop Cut: **[Ctrl, R]**
+  * Add Loop Cuts: **[Wheel], [Page Up or Page Down]**
+
+## Navigation
+
+> Mode: All Modes
+* Local View: **[/]**
+* Orbit: **[MMB]**
+* Pan: **[Shift, MMB]**
+* Zoom: **[Wheel], [Ctrl, MMB]**
+* Toggle Maximize Area: **[Ctrl, Spacebar]**
+* Toggle Quad View: **[Ctrl, Alt, Q]**
+
+## Normals
+
+> Mode: Edit Mode
+* Recalculate Normals Outside: **[Shift, N]**
+* Recalculate Normals Inside: **[Shift, Ctrl, N]**
+
+> Mode: Edit Mode
+* Normals Menu: **[Alt, N]**
+
+## Other Menus
 
 > Mode: All Modes
 * Properties Menu: **[N]**
@@ -86,106 +145,76 @@ The 3D Viewport editor displays, and allows for editing and manipulation of, 3D 
 * Add Menu: **[Shift, A]**
 * Show Adjust Last Operation Panel: **[F9]**
 
-> Mode: Object Mode, Edit Mode, Pose Mode
-* Snap Menu: **[Shift, S]**
+> Mode: Edit Mode
+* Context Menu: [RMB]
 
-### Navigation
+## Proportional Editing
 
-> Mode: All Modes
-* Local View: **[/]**
-* Orbit: **[MMB]**
-* Pan: **[Shift, MMB]**
-* Zoom: **[Wheel], [Ctrl, MMB]**
-* Toggle Maximize Area: **[Ctrl, Spacebar]**
-* Toggle Quad View: **[Ctrl, Alt, Q]**
+> Mode: Edit Mode
+* Proportional Editing: **[O]**
 
-### Selecting
+## Selecting
 
 > Mode: All Modes
 * Box Select: **[B, LMB]**
 * Box Deselect: **[B, MMB]**
 
-### Show/Hide
+> Mode: Edit Mode
+* Vertex Select: **[1]**
+* Edge Select: **[2]**
+* Face Select: **[3]**
+
+> Mode: Edit Mode
+* Select Edge Loop: **[Alt, LMB]**
+
+> Mode: Edit Mode
+* Select Similar Menu: **[Shift, G]**
+
+## Separate
+
+> Mode: Edit Mode
+* Separate Menu: **[P]**
+
+## Show/Hide
 
 > Mode: All Modes
 * Hide Selected: **[H]**
 * Hide Unselected: **[Shift, H]**
 * Show: **[Alt, H]**
 
-### Snapping
+## Snapping
 
 > Modes: Object Mode, Edit Mode, Pose Mode
-* Snapping Menu: **[Shift, Ctrl, Tab]**
+* Snap With Menu: **[Shift, Ctrl, Tab]**
+* Snap To Menu: **[Shift, S]**
 
-### Transform
+## Transform
 
 > Modes: Object Mode, Edit Mode, Pose Mode
+* Transform Axis Orientation: **[,]**
 * Grab: **[G]**
   * Grab Along Axis: **[G, X], [G, Y], [G, Z], [G, MMB]**
   * Confirm Grab: **[LMB]**
   * Cancel Grab: **[RMB], [Esc]**
   * Snapping Mode: **[G, B]**
   * Orbit In Snapping Mode: **[Alt, MMB]**
-* Transform Axis Orientation: **[,]**
 * Rotate: **[R]**
   * Rotate along Axis: **[R, X], [R, Y], [R, Z]**
-  * Confirm Grab: **[LMB]**
-  * Cancel Grab: **[RMB], [Esc]**
+  * Confirm Rotate: **[LMB]**
+  * Cancel Rotate: **[RMB], [Esc]**
 * Scale: **[S]**
   * Scale along Axis: **[S, X], [S, Y], [S, Z]**
   * Scale along Normals: **[Alt, S]**
-  * Confirm Grab: **[LMB]**
-  * Cancel Grab: **[RMB], [Esc]**
+  * Confirm Scale: **[LMB]**
+  * Cancel Scale: **[RMB], [Esc]**
 
-### Viewport Shading
+## Vertex
+
+> Mode: Edit Mode
+* New Vertex: **[Ctrl, RMB]**
+
+## Viewport Shading
 
 > Mode: All Modes
 * Toggle Wireframe: **[Shift, Z]**
 * Toggle X-Ray: **[Alt, Z]**
-
-## 3D Viewport Hotkeys (Edit Mode)
-
-* Connect Vertex Path: **[J]**
-* Expand Selection: **[Ctrl, LMB]**
-* Extrude: **[E]**
-* Inset: **[I]**
-* Join: **[J]**
-* Knife: **[K]**
-* Loop Cut: **[Ctrl, R]**
-  * Add Loop Cuts: **[Wheel], [Page Up or Page Down]**
-* New Vertex: **[Ctrl, RMB]**
-* New Edge/Face from Vertices: **[F]**
-* Fill: **[Alt, F]**
-* Recalculate Normals Outside: **[Shift, N]**
-* Select Edge Loop: **[Alt, LMB]**
-* Proportional Editing: **[O]**
-
-### Bevel
-
-* Bevel: **[Ctrl, B]**
-  * Add Bevel Edge Loop: **[Wheel], [Numpad+ or Numpad-]**
-  * Toggle Vertex Select: **[V]**
-* Bevel (Vertex Select): **[Shift, Ctrl, B]**
-
-### Select Type
-* Vertex Select: **[1]**
-* Edge Select: **[2]**
-* Face Select: **[3]**
-
-### Menus
-
-* Separate Menu: **[P]**
-* Context Menu: [RMB]
-
-  The nature of the menu depends on the current Select Mode value.
-  * Vertex Select Mode -> Vertex Menu: **[RMB]**
-  * Edge Select Mode -> Edge Menu: **[RMB]**
-  * Face Select Mode -> Face Menu: **[RMB]**
-* Extrude Menu: [Alt, E]
-  * _Note: Must have multiple selections first._
-* Normals Menu: **[Alt, N]**
-* Select Similar Menu: **[Shift, G]**
-
-## 3D Viewport Hotkeys (Object Mode)
-
-Hotkeys for 3D Viewport (Object Mode)
