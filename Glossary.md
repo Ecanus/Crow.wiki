@@ -32,6 +32,10 @@ In Blender, hotkeys perform different actions based on the editor that the mouse
 
 Placeholder text.
 
+### Object Modes
+
+Placeholder text.
+
 ## S
 
 ### Scene
