@@ -17,15 +17,31 @@ This document is aimed at the following audiences:
 * [The 3D Viewport editor](https://github.com/Ecanus/Crow/wiki/3D-Viewport-Hotkeys/#the-3d-viewport-editor)
 
 * [Hotkeys](https://github.com/Ecanus/Crow/wiki/3D-Viewport-Hotkeys/#hotkeys)
-  * [3D Cursor](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-cursor)
-  * [Camera/View](https://github.com/Ecanus/Crow/wiki/Hotkeys/#cameraview)
+  * [3D cursor](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-cursor)
+  * [Apply](https://github.com/Ecanus/Crow/wiki/Hotkeys/#apply)
+  * [Bevel](https://github.com/Ecanus/Crow/wiki/Hotkeys/#bevel)
+  * [Camera](https://github.com/Ecanus/Crow/wiki/Hotkeys/#camera)
+  * [Clear transforms](https://github.com/Ecanus/Crow/wiki/Hotkeys/#clear-transforms)
+  * [Collections](https://github.com/Ecanus/Crow/wiki/Hotkeys/#collections)
   * [Duplicate](https://github.com/Ecanus/Crow/wiki/Hotkeys/#duplicate)
-  * [Menus](https://github.com/Ecanus/Crow/wiki/Hotkeys/#menus)
+  * [Extrude](https://github.com/Ecanus/Crow/wiki/Hotkeys/#extrude)
+  * [Fill](https://github.com/Ecanus/Crow/wiki/Hotkeys/#fill)
+  * [Inset faces](https://github.com/Ecanus/Crow/wiki/Hotkeys/#inset-faces)
+  * [Keyframe](https://github.com/Ecanus/Crow/wiki/Hotkeys/#keyframe)
+  * [Knife topology tool](https://github.com/Ecanus/Crow/wiki/Hotkeys/#knife-topology-tool)
+  * [Loop cut](https://github.com/Ecanus/Crow/wiki/Hotkeys/#loop-cut)
+  * [Merge](https://github.com/Ecanus/Crow/wiki/Hotkeys/#merge)
   * [Navigation](https://github.com/Ecanus/Crow/wiki/Hotkeys/#navigation)
+  * [Normals](https://github.com/Ecanus/Crow/wiki/Hotkeys/#normals)
+  * [Other menus](https://github.com/Ecanus/Crow/wiki/Hotkeys/#other-menus)
+  * [Parenting](https://github.com/Ecanus/Crow/wiki/Hotkeys/#parenting)
+  * [Proportional editing](https://github.com/Ecanus/Crow/wiki/Hotkeys/#proportional-editing)
   * [Selecting](https://github.com/Ecanus/Crow/wiki/Hotkeys/#selecting)
+  * [Separate](https://github.com/Ecanus/Crow/wiki/Hotkeys/#separate)
   * [Show/Hide](https://github.com/Ecanus/Crow/wiki/Hotkeys/#showhide)
   * [Snapping](https://github.com/Ecanus/Crow/wiki/Hotkeys/#snapping)
   * [Transform](https://github.com/Ecanus/Crow/wiki/Hotkeys/#transform)
+  * [Vertex](https://github.com/Ecanus/Crow/wiki/Hotkeys/#vertex)
   * [Viewport Shading](https://github.com/Ecanus/Crow/wiki/Hotkeys/#viewport-shading)
 
 # The 3D Viewport editor
@@ -92,11 +108,6 @@ The 3D Viewport editor displays, and allows for editing and manipulation of, 3D 
 * Move to Collection: **[M]**
 * Link to Collection: **[Shift, M]**
 
-## Connect Vertex Path
-
-> Mode: Edit Mode
-* Connect Vertex Path: **[J]**
-
 ## Duplicate
 
 > Mode: Object Mode, Edit Mode
@@ -147,9 +158,13 @@ The 3D Viewport editor displays, and allows for editing and manipulation of, 3D 
 
 > Mode: All Modes
 * Local View: **[/]**
+
+> Mode: All Modes
 * Orbit: **[MMB]**
 * Pan: **[Shift, MMB]**
 * Zoom: **[Wheel], [Ctrl, MMB]**
+
+> Mode: All Modes
 * Toggle Maximize Area: **[Ctrl, Spacebar]**
 * Toggle Quad View: **[Ctrl, Alt, Q]**
 
@@ -182,7 +197,7 @@ The 3D Viewport editor displays, and allows for editing and manipulation of, 3D 
 ## Parenting
 
 > Mode: Object Mode
-Set Parent Menu: **[Ctrl, P]**
+* Set Parent Menu: **[Ctrl, P]**
 
 ## Proportional Editing
 
@@ -228,18 +243,24 @@ Set Parent Menu: **[Ctrl, P]**
 
 > Modes: Object Mode, Edit Mode, Pose Mode
 * Transform Axis Orientation: **[,]**
+
+> Modes: Object Mode, Edit Mode, Pose Mode
 * Grab: **[G]**
-  * Grab Along Axis: **[G, X], [G, Y], [G, Z], [G, MMB]**
+  * Grab Along Axis: **[X], [Y], [Z], [MMB]**
   * Confirm Grab: **[LMB]**
   * Cancel Grab: **[RMB], [Esc]**
-  * Snapping Mode: **[G, B]**
+  * Snapping Mode: **[B]**
   * Orbit In Snapping Mode: **[Alt, MMB]**
+
+> Modes: Object Mode, Edit Mode, Pose Mode
 * Rotate: **[R]**
-  * Rotate along Axis: **[R, X], [R, Y], [R, Z]**
+  * Rotate along Axis: **[X], [Y], [Z]**
   * Confirm Rotate: **[LMB]**
   * Cancel Rotate: **[RMB], [Esc]**
+
+> Modes: Object Mode, Edit Mode, Pose Mode
 * Scale: **[S]**
-  * Scale along Axis: **[S, X], [S, Y], [S, Z]**
+  * Scale along Axis: **[X], [Y], [Z]**
   * Scale along Normals: **[Alt, S]**
   * Confirm Scale: **[LMB]**
   * Cancel Scale: **[RMB], [Esc]**
@@ -248,6 +269,9 @@ Set Parent Menu: **[Ctrl, P]**
 
 > Mode: Edit Mode
 * New Vertex: **[Ctrl, RMB]**
+
+> Mode: Edit Mode
+* Connect Vertex Path: **[J]**
 
 ## Viewport Shading
 
