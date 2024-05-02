@@ -16,7 +16,7 @@ This document is aimed at the following audiences:
 
 # The Meadow
 
-**_The Meadow_** is a scene used in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears in all animated vignettes as the transitionary scene housing the picture portal.
+**_The Meadow_** is a scene in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears in all animated vignettes as the transitionary scene housing the picture portal.
 
 An **asset** is an object, particle, or any other 2D/3D element in a Blender scene. _The Meadow_ contains 6 assets, listed as follows:
 
