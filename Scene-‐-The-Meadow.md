@@ -22,6 +22,8 @@ This document is aimed at the following audiences:
 
 **_The Meadow_** is a scene in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears in all animated vignettes as the transitionary scene that houses the picture portal.
 
+> Caption: Picture of The Meadow.
+
 # Assets
 
 An **asset** is an object, particle, or any other 2D/3D element in a Blender scene. 
