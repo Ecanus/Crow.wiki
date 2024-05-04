@@ -6,6 +6,8 @@ This document is aimed at the following audiences:
 
 * Readers familiar with [Blender](https://www.blender.org/), or other 3D software.
 
+* Readers familiar with Blender [modifiers](https://github.com/Ecanus/Crow/wiki/Glossary#modifiers).
+
 * Readers familiar with [Default to Us](https://github.com/Ecanus/Crow/wiki/Default-to-Us) social media posts.
 
 ## Table of contents
@@ -62,7 +64,8 @@ The Fujifilm-based camera is low-poly rendition of a compact camera. It is based
 
 ### Context Buttons
 
-> Caption: Picture of the Exposure Compensation Dial and the Exposure Compensation Dial Knurling.
+> Caption: Picture of Context Buttons.
+
 The **Context Buttons** asset is a small panel on the back face of the camera. It is roughly the same height as the LCD Monitor, and a quarter the width of the monitor.
 
 The Context Buttons asset is made from a cube primitive. It uses no modifiers, and contains one material.
@@ -75,17 +78,68 @@ The **Exposure Compensation Dial** asset is a cylindrical wheel on the top right
 
 The Exposure Compensation Dial contains a sub-element called the **Exposure Compensation Dial Knurling**. The [knurling](https://en.wikipedia.org/wiki/Knurling) is situated along the outermost rim of the Exposure Compensation Dial. 
 
-The Exposure Compensation Dial Knurling is made from a cube primitive. The cube is reshaped into a four-sided pyramid, with the base placed against the outermost rim of the Exposure Compensation Dial. The Exposure Compensation Dial Knurling uses two array modifiers to create several multiples of the four-sided pyramids around the dial. It contains one material.
+The Exposure Compensation Dial Knurling is made from a cube primitive. The cube is reshaped into a four-sided pyramid, with its base placed against the outermost rim of the Exposure Compensation Dial. The Exposure Compensation Dial Knurling uses two [Array](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) modifiers to create several multiples of the four-sided pyramids around the dial. It contains one material.
 
 ### Exposure Compensation Dial Notch
 
 > Caption: Picture of the Exposure Compensation Dial Notch.
 
-The **Exposure Compensation Dial Notch** asset is a small, box-shaped artifact adjacent to the Exposure Compensation Dial. It is made from a cube primitive. It uses no modifiers and contains two materials.
+The **Exposure Compensation Dial Notch** asset is a small, box-shaped artifact adjacent to the Exposure Compensation Dial. It is made from a cube primitive. It uses no modifiers and contains two materials. One material outer surface, and the other material for the inner section of the notch.
 
 ### FN Button
 
-The **FN Button** is a cylindrical button on the top right of the camera. It is made from a cylinder primitive. It uses no modifiers and contains one maerial.
+> Caption: Picture of the FN Button.
+
+The **FN Button** asset is a cylindrical button on the top right of the camera. It is made from a cylinder primitive. It uses no modifiers and contains one material.
 
 ### Hot Shoe
 
+> Caption: Picture of the camera Hot Shoe.
+
+The **Hot Shoe** asset is box-shaped slot on top of the camera. It is made from a cube primitive. It uses a [Solidify](https://github.com/Ecanus/Crow/wiki/Glossary#solidify-modifier) modifier and contains one material.
+
+The Hot Shoe consists of two sub-elements:
+
+1. Hot Shoe Rings
+2. Hot Shoe Inner
+
+The **Hot Shoe Rings** are four separate circular detailings. Each of the four circular detailings is made from a cylinder primitive. This asset uses no modifiers and contains one material.
+
+The **Hot Shoe Inner** is an elongated semi-circle shaped object. The Hot Shoe Inner is made from a cube primitive. It uses no modifiers and contains one material.
+
+### Indicator Lamp
+
+> Caption: Picture of the Indicator Lamp.
+
+The **Indicator Lamp** asset is a small, circular element on the back face of the camera. It is made from a cylinder primitive. It uses no modifiers and contains one material.
+
+### LCD Monitor
+
+> Caption: Picture of the LCD Monitor.
+
+The **LCD Monitor** asset is a large, rectangular element on the back face of the camera. It is made from a cube primitive. It uses no modifiers and contains two materials. One material for the outer border, and the other material for the screen.
+
+### Lens
+
+> Caption: Picture of the camera lens.
+
+The **Lens** asset is a cylindrical extrusion on the front face of the camera. It is made from a cylinder primitive. The Lens asset uses no modifiers and contains three materials:
+
+1. One material for the lens body.
+2. One material for the lens glass.
+3. One material for the inner lens elements.
+
+The Lens contains two further sub-elements:
+
+1. The Aperture Ring Knurling
+2. The Focus Ring Knurling
+
+Both the **Aperture Ring Knurling** and **Focus Ring Knurling** are elongated box-like elements. The Aperture Ring Knurling is situated on the handles of the camera's aperture ring. The Focus Ring Knurling is situated along the rim of the camera's focus ring.
+
+Both the Aperture Ring Knurling and Focus Ring Knurling are made from a cube-primitive. Both the Aperture Ring Knurling and Focus Ring Knurling use an Array Modifier to create several multiples of an elongated cube on surface of the aperture ring handles and focus ring rim, respectively. Both knurling assets contain one material.
+
+### Main Body
+
+> Caption: Picture of the camera Main Body.
+
+The **Main Body** asset is the largest sub-element of the Fujifilm-based camera. It is a box-like object made from a cube primitive.
