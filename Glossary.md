@@ -14,13 +14,13 @@
 
 Placeholder text.
 
-### Array Modifier
+### Array modifier
 
 Placeholder text.
 
 ## E
 
-### Edit Mode
+### Edit mode
 
 Placeholder text.
 
@@ -44,11 +44,11 @@ Placeholder text.
 
 ## O
 
-### Object Mode
+### Object mode
 
 Placeholder text.
 
-### Object Modes
+### Object modes
 
 Placeholder text.
 
@@ -58,6 +58,6 @@ Placeholder text.
 
 Placeholder text.
 
-### Solidify Modifier
+### Solidify modifier
 
 Placeholder text.
