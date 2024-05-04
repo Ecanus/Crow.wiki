@@ -62,6 +62,7 @@ The Fujifilm-based camera is low-poly rendition of a compact camera. It is based
 
 ### Context Buttons
 
+> Caption: Picture of the Exposure Compensation Dial and the Exposure Compensation Dial Knurling.
 The **Context Buttons** asset is a small panel on the back face of the camera. It is roughly the same height as the LCD Monitor, and a quarter the width of the monitor.
 
 The Context Buttons asset is made from a cube primitive. It uses no modifiers, and contains one material.
