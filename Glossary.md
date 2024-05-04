@@ -14,6 +14,10 @@
 
 Placeholder text.
 
+### Array Modifier
+
+Placeholder text.
+
 ## E
 
 ### Edit Mode
@@ -51,5 +55,9 @@ Placeholder text.
 ## S
 
 ### Scene
+
+Placeholder text.
+
+### Solidify Modifier
 
 Placeholder text.
