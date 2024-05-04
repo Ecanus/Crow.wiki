@@ -32,6 +32,12 @@ A **hotkey** is a key, or combination of keys, that performs an action within ce
 
 In Blender, hotkeys perform different actions based on the editor that the mouse pointer is currently in.
 
+## M
+
+### Modifiers
+
+Placeholder text.
+
 ## O
 
 ### Object Mode
