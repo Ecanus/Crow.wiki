@@ -197,7 +197,7 @@ The **Viewfinder Selector** asset is a circular element with an upper extrusion.
 
 > Caption: Picture of Clouds.
 
-The **Cloud** asset uses a [plane](https://github.com/Ecanus/Crow/wiki/Glossary#plane), with shader nodes to render and simulate cumulus clouds effects. It has no modifiers and contains one texture.
+The **Cloud** asset uses a [plane](https://github.com/Ecanus/Crow/wiki/Glossary#plane), with shader nodes to render and simulate cumulus cloud effects. It has no modifiers and contains one texture.
 
 The shader for the Clouds asset includes the following nodes:
 
