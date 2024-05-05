@@ -8,6 +8,8 @@ This document is aimed at the following audiences:
 
 * Readers familiar with Blender [modifiers](https://github.com/Ecanus/Crow/wiki/Glossary#modifiers).
 
+* Readers familiar with [shaders](https://github.com/Ecanus/Crow/wiki/Glossary#shaders).
+
 * Readers familiar with [Default to Us](https://github.com/Ecanus/Crow/wiki/Default-to-Us) social media posts.
 
 ## Table of contents
@@ -22,9 +24,15 @@ This document is aimed at the following audiences:
 
 # The Meadow
 
+> Caption: Picture of The Meadow.
+
 **_The Meadow_** is a scene in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears in all animated vignettes as the transitionary scene that houses the picture portal.
 
-> Caption: Picture of The Meadow.
+The scene skybox uses a gradient Color Ramp to blend between white and blue.
+
+## Additional info
+
+- [Starry Night Sky Tutorial by Kristof Dedene](https://www.youtube.com/watch?v=m4aOZm6auxQ&ab_channel=KristofDedene)
 
 # Assets
 
@@ -43,7 +51,7 @@ _The Meadow_ contains 6 assets, listed as follows:
 
 > Caption: The completed Fujifilm-based camera.
 
-The Fujifilm-based camera is low-poly rendition of a compact camera. It is based on older versions of the [Fujifilm X100V](https://fujifilm-x.com/en-ca/products/cameras/x100v/), and contains multiple sub-elements, listed as follows:
+The **Fujifilm-based camera** asset is low-poly rendition of a compact camera. It is based on older versions of the [Fujifilm X100V](https://fujifilm-x.com/en-ca/products/cameras/x100v/), and contains multiple sub-elements, listed as follows:
 
 1. Context Buttons
 2. Exposure Compensation Dial
@@ -188,3 +196,32 @@ The **Viewfinder Selector** asset is a circular element with an upper extrusion.
 3. One material for the indent of the upper extrusion.
 
 ## Clouds
+
+> Caption: Picture of Clouds.
+
+The **Clouds** asset uses a [plane](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with shader nodes to render and simulate cumulus clouds effects. It has no modifiers and contains one texture.
+
+The shader for the Clouds asset includes the following nodes:
+
+- Noise texture
+- Voronoi texture
+- Gradient texture
+
+Keyframes are inserted on the rotation of the X and Y coordinates of Voronoi textures to simulate the movement of clouds.
+
+## Grass
+
+> Caption: Picture of Grass.
+
+The **Grass* asset uses a [plane](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with a Particle System to simulate grass. It has a Particle System modifier and one material.
+
+The material for the Grass asset uses two separate Color Ramps to simulate grass blown in the wind. The nodes and desired effects are as follows:
+
+- Keyframes on the location of X and Y coordinates of a Noise texture, to replicate shadows on the grass.
+- Keyframes on the location of X coordinates of a Wave texture, to replicate waves of wind against the grass.
+
+A **Turbulence** object sways the blades of the Grass asset in random directions. A keyframe is inserted on the rotation of the Y coordinate of the Turbulence object.
+
+A **Wind** object sways the blades of the Grass asset in a specified direction.
+
+### 
