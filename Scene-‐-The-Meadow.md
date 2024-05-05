@@ -197,7 +197,7 @@ The **Viewfinder Selector** asset is a circular element with an upper extrusion.
 
 > Caption: Picture of Clouds.
 
-The **Clouds** asset uses a [plane](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with shader nodes to render and simulate cumulus clouds effects. It has no modifiers and contains one texture.
+The **Cloud** asset uses a [plane](https://github.com/Ecanus/Crow/wiki/Glossary#plane), with shader nodes to render and simulate cumulus clouds effects. It has no modifiers and contains one texture.
 
 The shader for the Clouds asset includes the following nodes:
 
@@ -207,9 +207,11 @@ The shader for the Clouds asset includes the following nodes:
 
 Keyframes are inserted on the rotation of the X and Y coordinates of Voronoi textures to simulate the movement of clouds.
 
+The Meadow scene contains three Cloud assets.
+
 ### Additional info
 
-[Clouds Tutorial by Kristof Dedene](https://www.youtube.com/watch?v=ZwhK51dSSbk&ab_channel=KristofDedene)
+* [Clouds Tutorial by Kristof Dedene](https://www.youtube.com/watch?v=ZwhK51dSSbk&ab_channel=KristofDedene)
 
 ## Grass
 
@@ -241,16 +243,29 @@ The **Picture portal** is a flat, low-poly asset. It resembles a Polaroid photo.
 
 Within compositing, the Cryptomatte uses the Portal_Mask material to render another Blender scene, other than The Meadow scene, atop the Portal_Mask.
 
+The Meadow scene contains one Picture portal. The Picture portal is the focal piece of the composition.
+
+### Additional info
+
+* [How to Make Portals by BlenderKid](https://www.youtube.com/watch?v=S8DoEQ83dXQ&ab_channel=BlenderKid)
 
 ## Polaroid-based photos
 
 > Caption: Picture of Polaroid-based photos.
 
-The **Polaroid-based photos* assets are flat, low-poly assets. These assets resemble Polaroid photos. They use planes as their base,  have an [Array](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) modifier, and contain one material.
+The **Polaroid-based photos** assets are flat, low-poly assets. These assets resemble Polaroid photos. They use planes as their base,  have an [Array](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) modifier, and contain one material.
+
+The Meadow scene contains a stack of Polaroid-based photos to the side of the Fujifilm-based camera.
 
 ## Rocks
 
 > Caption: Picture of Rocks.
 
 The **Rocks** assets are large, spherical objects. They use subdivided cube primitives as their base. They have a [Subdivision](https://github.com/Ecanus/Crow/wiki/Glossary#subdivision-modifier) modifier, and contain one material.
+
+The Meadow scene contains two rocks. The larger rock serves as the base for other assets to sit upon. The shape and position of the second, smaller rock, is used for variance and asymmetry in the composition.
+
+### Additional info
+
+* [Stylized Toon Shaders by Kevandram](https://www.youtube.com/watch?v=vRALvQSS1vw&t=99s&ab_channel=Kevandram)
 
