@@ -18,6 +18,8 @@ This document is aimed at the following audiences:
 
   * [Fujifilm-based camera](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-The-Meadow/#fujifilm-based-camera)
 
+  * [Clouds](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-The-Meadow/#clouds)
+
 # The Meadow
 
 **_The Meadow_** is a scene in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears in all animated vignettes as the transitionary scene that houses the picture portal.
@@ -31,15 +33,10 @@ An **asset** is an object, particle, or any other 2D/3D element in a Blender sce
 _The Meadow_ contains 6 assets, listed as follows:
 
 1. Fujifilm-based camera
-
 2. Clouds
-
 3. Grass
-
 4. Picture portal
-
 5. Polaroid-based photos
-
 6. Rocks
 
 ## Fujifilm-based camera
@@ -60,9 +57,8 @@ The Fujifilm-based camera is low-poly rendition of a compact camera. It is based
 10. Selector Buttons
 11. Shutter Button
 12. Shutter Speed Dial
-13. Spot Light
-14. Strap Eyelets
-15. Viewfinder Selector
+13. Strap Eyelets
+14. Viewfinder Selector
 
 ### Context Buttons
 
@@ -80,7 +76,7 @@ The **Exposure Compensation Dial** asset is a cylindrical wheel on the top right
 
 The Exposure Compensation Dial contains a sub-element called the **Exposure Compensation Dial Knurling**. The [knurling](https://en.wikipedia.org/wiki/Knurling) is situated along the outermost rim of the Exposure Compensation Dial. 
 
-The Exposure Compensation Dial Knurling is made from a cube primitive. The cube is reshaped into a four-sided pyramid, with its base placed against the outermost rim of the Exposure Compensation Dial. The Exposure Compensation Dial Knurling uses two [Array](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) modifiers to create several multiples of the four-sided pyramids around the dial. It contains one material.
+The Exposure Compensation Dial Knurling is made from a cube primitive. The cube is reshaped into a four-sided pyramid, with its base placed against the outermost rim of the Exposure Compensation Dial. The Exposure Compensation Dial Knurling uses two [Array](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) modifiers to create several multiples of the four-sided pyramids around the dial. The Exposure Compensation Dial Knurling contains one material.
 
 ### Exposure Compensation Dial Notch
 
@@ -144,4 +140,51 @@ Both the Aperture Ring Knurling and Focus Ring Knurling are made from a cube-pri
 
 > Caption: Picture of the camera Main Body.
 
-The **Main Body** asset is the largest sub-element of the Fujifilm-based camera. It is a box-like object made from a cube primitive.
+The **Main Body** asset is the largest sub-element of the Fujifilm-based camera. It is a box-like object made from a cube primitive. It uses no modifiers and contains six materials:
+
+1. One material for the darker mid-section.
+2. One material for the lighter outer sections.
+3. One material for the viewfinder window.
+4. One material for the darker lenses.
+5. One material for the clear lenses.
+6. One material for the dark dials.
+
+### Selector Buttons
+
+> Caption: Picture of Selector Buttons.
+
+The *Selector Buttons* asset is a group of four circular elements. The Selector Buttons are on the back face of the camera. Each element is made from a cylinder primitive. The Selector Buttons asset uses no modifier and contains one material.
+
+### Shutter Button
+
+> Caption: Picture of Shutter Button.
+
+The **Shutter Button* asset is a cylindrical button on the top right of the camera. It is made from a cylinder primitive. It uses no modifier and contains one material.
+
+### Shutter Speed Dial
+
+> Caption: Picture of Shutter Speed Dial
+
+The **Shutter Speed Dial** asset is a cylindrical wheel on the top right section of the camera. It is made from a cylinder primitive. It uses no modifiers and contains one material.
+
+The Shutter Speed Dial contains a sub-element called the **Shutter Speed Dial Knurling**. The [knurling](https://en.wikipedia.org/wiki/Knurling) is situated along the outermost rim of the Shutter Speed Dial. 
+
+The Shutter Speed Dial Knurling is made from a cube primitive. The cube is reshaped into a four-sided pyramid, with its base placed against the outermost rim of the Shutter Speed Dial. The Shutter Speed Dial Knurling uses two [Array](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) modifiers to create several multiples of the four-sided pyramids around the dial. The Shutter Speed Dial Knurling contains one material.
+
+### Strap Eyelets
+
+> Caption: Picture of Strap Eyelet.
+
+The **Strap Eyelet** asset is a ring-like projection on either side of the camera. There are two Strap Eyelet assets in the Fujifilm-based camera. Neither Strap Eyelet uses a modifier. Both Strap Eyelet assets contain one material.
+
+### Viewfinder Selector
+
+> Caption: Picture of Viewfinder Selector
+
+The **Viewfinder Selector** asset is a circular element with an upper extrusion. It is on the front face of the camera. It uses no modifiers and contains three materials:
+
+1. One material for the main element.
+2. One material for the inner circular face.
+3. One material for the indent of the upper extrusion.
+
+## Clouds
