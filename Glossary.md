@@ -34,6 +34,12 @@ Placeholder text.
 
 An **editor** in Blender is a window that displays data corresponding to a particular subset of information. For example, the 3D Viewport editor displays 3D objects, and the Timeline editor displays keyframes used in animation.
 
+## G
+
+### Geometry node
+
+Placeholder text.
+
 ## H
 
 ### Hotkey
@@ -78,10 +84,20 @@ Placeholder text.
 
 Placeholder text.
 
+### Slice string geometry node
+
+Placeholder text.
+
 ### Solidify modifier
 
 Placeholder text.
 
 ### Subdivision modifier
+
+Placeholder text.
+
+## T
+
+### Timeline
 
 Placeholder text.
