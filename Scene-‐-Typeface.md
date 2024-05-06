@@ -15,6 +15,15 @@ This document is aimed at the following audiences:
 * [Assets](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-Typeface/#assets)
   
   * [Book](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-Typeface/#book)
+  * [Coaster](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-Typeface#coaster)
+  * [Desk](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-Typeface#desk)
+  * [Desk mat](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-Typeface#desk-mat)
+  * [Fountain pen](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-Typeface#fountain-pen)
+  * [Mechanical pencil](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-Typeface#mechanical-pencil)
+  * [Numpad](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-Typeface#numpad)
+  * [Room](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-Typeface#room)
+  * [Stool](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-Typeface#stool)
+  * [Teacup](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-Typeface#teacup)
 
 # Typeface
 
