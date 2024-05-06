@@ -59,8 +59,6 @@ To learn more about the tools for creating _Default to Us_ posts:
 
 * [Hotkeys](https://github.com/Ecanus/Crow/wiki/Hotkeys)
 
-* [Location-Rotation-Scale Cache](https://github.com/Ecanus/Crow/wiki/Location%E2%80%90Rotation%E2%80%90Scale-Cache)
-
 To learn more about Blender:
 
 * [Blender Manual](https://docs.blender.org/manual/en/latest/index.html)
