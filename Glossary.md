@@ -23,7 +23,7 @@ This document lists definitions of terms used throughout the wiki.
 
 ### Asset
 
-An asset is an object, particle, or any other 2D/3D element in a Blender scene.
+An asset is an object, particle, or any other 2D/ or 3D element in a Blender scene.
 
 ### Array modifier
 
