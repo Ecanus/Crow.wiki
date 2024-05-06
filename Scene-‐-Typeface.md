@@ -172,6 +172,9 @@ The **Numpad** asset is a box-like object resembling a numeric keypad. It contai
 3. Numpad knob
 4. Numpad text
 
+### Additional info
+
+* [Keyframing string of text object (BlenderArtists.org)](https://blenderartists.org/t/keyframing-string-of-text-object/1356227/10)
 ### Numpad body
 
 The **Numpad body** the largest part of the Numpad asset. It is a box-like object with a cube as its base. It has no modifiers and uses two materials. The two materials are as follows:
