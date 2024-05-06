@@ -18,6 +18,12 @@ Placeholder text.
 
 Placeholder text.
 
+## B
+
+### Bevel modifier
+
+Placeholder text.
+
 ## E
 
 ### Edit mode
@@ -37,6 +43,10 @@ A **hotkey** is a key, or combination of keys, that performs an action within ce
 In Blender, hotkeys perform different actions based on the editor that the mouse pointer is currently in.
 
 ## M
+
+### Mirror modifier
+
+Placeholder text.
 
 ### Modifiers
 
