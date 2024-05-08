@@ -1,6 +1,6 @@
 # Outline
 
-This document lists definitions of terms used throughout the wiki. 
+This document lists the definitions of terms and vocabulary used in the wiki. 
 
 ## Table of contents
 
@@ -23,17 +23,17 @@ This document lists definitions of terms used throughout the wiki.
 
 ### Asset
 
-An asset is an object, particle, or any other 2D/ or 3D element in a Blender scene.
+An asset is an object, particle, or any other 2D or 3D element in a Blender scene.
 
 ### Array modifier
 
-A modifier that creates multiple copies of a base object. The copies can be offset from the original in a number of ways.
+A [modifier](https://github.com/Ecanus/Crow/wiki/Glossary/#modifiers) that creates multiple copies of a base object. The copies can be offset from the original.
 
 ## B
 
 ### Bevel modifier
 
-A modifier that bevels the edges of the base object that it is applied to. The shape of the bevel can be adjusted. This is a non-destructive means of applying bevels to an object.
+A [modifier](https://github.com/Ecanus/Crow/wiki/Glossary/#modifiers) that bevels the edges of the corresponding base object. The shape of the bevel can be adjusted.
 
 ## E
 
@@ -43,11 +43,11 @@ The connection of two [vertices](https://github.com/Ecanus/Crow/wiki/Glossary#ve
 
 ### Edit mode
 
-A workspace in Blender that allows for the modification of meshes of an object.
+A workspace in Blender that allows for the modification of [meshes](https://github.com/Ecanus/Crow/wiki/Glossary/#mesh) of an object.
 
 ### Editor
 
-An **editor** in Blender is a window that displays data corresponding to a particular subset of information. For example, the 3D Viewport editor displays 3D objects, and the Timeline editor displays keyframes used in animation.
+An **editor** in Blender is a window that displays data corresponding to a particular subset of information. For example, the 3D Viewport editor displays 3D objects, and the Timeline editor displays [keyframes](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) used in animation.
 
 ## F
 
@@ -65,9 +65,15 @@ A system for modifying the geometry of an object using node-based operations.
 
 ### Hotkey
 
-A **hotkey** is a key, or combination of keys, that performs an action within certain software. The purpose of a hotkey is to make certain actions in a program easier, or faster, to perform. 
+A **hotkey** is a key, or combination of keys, that performs an action. The purpose of a hotkey is to make certain actions easier, or faster, to perform. 
 
-In Blender, hotkeys perform different actions based on the editor that the mouse pointer is currently in.
+In Blender, hotkeys perform different actions based on the [editor](https://github.com/Ecanus/Crow/wiki/Glossary#editor) that the mouse pointer is currently in.
+
+## K
+
+### Keyframe
+
+A keyframe is a marker in time that stores object properties.
 
 ## M
 
@@ -77,7 +83,7 @@ An object consisting of [vertices](https://github.com/Ecanus/Crow/wiki/Glossary#
 
 ### Mirror modifier
 
-A modifier that reflects the geometric properties of an object along a specified local axis (X, Y, or Z) across the object's [origin](https://github.com/Ecanus/Crow/wiki/Glossary#object-origin).
+A [modifier](https://github.com/Ecanus/Crow/wiki/Glossary/#modifiers) that reflects the geometric properties of an object along a specified local axis (X, Y, or Z) across the object's [origin](https://github.com/Ecanus/Crow/wiki/Glossary#object-origin).
 
 ### Modifiers
 
@@ -111,29 +117,29 @@ A blue vertical line in the [Timeline](https://github.com/Ecanus/Crow/wiki/Gloss
 
 ### Scene
 
-Where data, such as objects and materials, are stored in Blender. Blender files can have multiple scenes.
+A scene is where data, such as objects and materials, are stored in Blender. Blender files can have multiple scenes.
 
 ### Shaders
 
-A program that tells the GPU (Graphical Processing Unit) how to render on object on the screen.
+A program that tells the GPU (Graphical Processing Unit) how to render an object on the screen.
 
 ### Slice string geometry node
 
-A geometry node that extracts a string segment from a specified string.
+A [geometry node](https://github.com/Ecanus/Crow/wiki/Glossary#geometry-node) that extracts a string segment from a specified string.
 
 ### Solidify modifier
 
-A modifier that adds thickness to a specified mesh.
+A [modifier](https://github.com/Ecanus/Crow/wiki/Glossary/#modifiers) that adds thickness to a specified mesh.
 
 ### Subdivision surface modifier
 
-A modifier that splits the faces of a mesh into smaller faces.
+A [modifier](https://github.com/Ecanus/Crow/wiki/Glossary/#modifiers) that splits the faces of a mesh into smaller faces.
 
 ## T
 
 ### Timeline
 
-An editor used for manipulating keyframes and scrubbing the [Playhead](https://github.com/Ecanus/Crow/wiki/Glossary#playhead).
+An [editor](https://github.com/Ecanus/Crow/wiki/Glossary#editor) used for manipulating keyframes and scrubbing the [Playhead](https://github.com/Ecanus/Crow/wiki/Glossary#playhead).
 
 ### Topology
 
