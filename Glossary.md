@@ -99,7 +99,7 @@ A workspace in Blender that allows for transforming an object along any axis.
 
 Different workspaces in Blender that allow editing various aspects of an object.
 
-## Object origin
+### Object origin
 
 The point of an object that stores its location in 3D space.
 
