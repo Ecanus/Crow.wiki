@@ -1,6 +1,6 @@
 # Scope
 
-This document describes the narrative-based project, _Default to Us_. It explains the services of the project, as well as how social media posts are designed to promote the project. This document does not cover any business or marketing information.
+This document describes the narrative-based project, _Default to Us_. This document explains the services of the project, as well as how social media posts are designed to promote the project. This document does not cover any business or marketing information.
 
 This document is aimed at the following audiences:
 
@@ -18,11 +18,13 @@ This document is aimed at the following audiences:
 * [Additional info](https://github.com/Ecanus/Crow/wiki/Default-to-Us/#additional-info)
 
 # Default to Us
-**_Default to Us_** is a freelance writing service for custom wedding vows, wedding vow reviews, and wedding speech reviews.
+**_Default to Us_** is a freelance writing service for:
+
+* Custom wedding vows
+* Wedding vow reviews
+* Wedding speech reviews
 
 To promote services, _Default to Us_ posts poems on social media. Posts are a combination of poetry and 3D animation, and last between 30-50 seconds. 
-
-Within a post, an original poem is recited while an animated vignette plays. The original poem is written to a particular theme or topic. The animated vignette is made entirely in [Blender](https://www.blender.org/), a free, open-source 3D creation suite.
 
 _Default to Us_ posts comprise of:
 
@@ -30,22 +32,24 @@ _Default to Us_ posts comprise of:
 
 * An original, fully animated, 3D vignette
 
+The original poem is written to a particular theme or topic. The animated vignette is made entirely in [Blender](https://www.blender.org/), a free, open-source 3D creation suite. The original poem is recited while the animated vignette plays. 
+
 ## Original poem
 
-The **original poem** is a mid-length poem based on a chosen theme. Original poems do not have required themes, and can be about love or anything else. The poem is generally shorter than the full length of the post. All posts have captions of the poem recital as part of the post. 
+The **original poem** is a mid-length poem based on a chosen theme. Original poems do not have required themes. The poem is generally shorter than the full length of the post. All posts have captions of the poem recital embedded within the animated vignette. 
 
 
 ## Animated 3D vignette
 
-The **animated 3D vignette** is a small-scale 3D accompaniment to the poem. It consists of two separate scenes that transition between each other during the vignette. All 3D assets in the vignette complement the theme of the original poem.
+The **animated 3D vignette** is a small-scale 3D animation that accompanies the poem. It consists of two separate scenes that transition between each other during the vignette. All 3D assets in the vignette complement the theme of the original poem.
 
 For consistency, all _Default to Us_ animated vignettes follow the same design specifications:
 
 * Resolution: _1080 x 1920_
 
-* Length: Between 30-50 seconds
+* Length: _between 30-50 seconds_
 
-* Number of Scenes: 2 scenes
+* Number of scenes: _2 scenes_
 
 # Additional info
 
