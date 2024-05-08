@@ -1,6 +1,6 @@
 # Scope
 
-This document covers the design and development of all assets used in the scene _The Meadow_ for _Default to Us_' social media posts. This document is not a tutorial, and assumes basic competence in Blender.
+This document lists the designs of all assets used in the scene _The Meadow_ for _Default to Us_' social media posts. This document is not a tutorial, and assumes basic competence in Blender.
 
 This document is aimed at the following audiences:
 
@@ -29,7 +29,7 @@ This document is aimed at the following audiences:
 
 > Caption: Picture of The Meadow.
 
-**_The Meadow_** is a scene in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears in all animated vignettes as the transitionary scene that houses the picture portal.
+**_The Meadow_** is a scene in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears in animated vignettes as the transitionary scene that houses the picture portal.
 
 The scene skybox uses a gradient Color Ramp to blend between white and blue.
 
@@ -56,75 +56,90 @@ _The Meadow_ contains 6 assets, listed as follows:
 
 The **Fujifilm-based camera** asset is low-poly rendition of a compact camera. It is based on older versions of the [Fujifilm X100V](https://fujifilm-x.com/en-ca/products/cameras/x100v/), and contains multiple sub-elements, listed as follows:
 
-1. Context Buttons
-2. Exposure Compensation Dial
-3. Exposure Compensation Dial Notch
-4. FN Button
-5. Hot Shoe
-6. Indicator Lamp
-7. LCD Monitor
+1. Context buttons
+2. Exposure compensation dial
+3. Exposure compensation dial notch
+4. FN button
+5. Hot shoe
+6. Indicator lamp
+7. LCD monitor
 8. Lens
-9. Main Body
-10. Selector Buttons
-11. Shutter Button
-12. Shutter Speed Dial
-13. Strap Eyelets
-14. Viewfinder Selector
+9. Main body
+10. Selector buttons
+11. Shutter button
+12. Shutter speed dial
+13. Strap eyelets
+14. Viewfinder selector
 
-### Context Buttons
+
+### Additional info
+
+* [Parts of a Fujifilm X100T](https://fujifilm-dsc.com/en/manual/x100t/parts/parts_camera/index.html)
+
+### Context buttons
 
 > Caption: Picture of Context Buttons.
 
-The **Context Buttons** asset is a small panel on the back face of the camera. It uses a cube primitive as its base, uses no modifiers, and contains one material.
+The **Context buttons** asset is a small panel on the back face of the camera. It uses a cube primitive as its base, has no modifiers, and contains one material.
 
-### Exposure Compensation Dial
+### Exposure compensation dial
 
-> Caption: Picture of the Exposure Compensation Dial and the Exposure Compensation Dial Knurling.
+> Caption: Picture of the Exposure compensation dial and the Exposure compensation dial knurling.
 
-The **Exposure Compensation Dial** asset is a cylindrical wheel on the top right section of the camera. It uses a cylinder primitive as its base. It has no modifiers and contains one material.
+The **Exposure compensation dial** asset is a wheel-like element on the top right part of the camera. It uses a cylinder primitive as its base. It has no modifiers and contains one material.
 
-The Exposure Compensation Dial contains a sub-element called the **Exposure Compensation Dial Knurling**. The [knurling](https://en.wikipedia.org/wiki/Knurling) sits along the outermost rim of the Exposure Compensation Dial. 
+The Exposure compensation dial contains a sub-element called the **Exposure compensation dial knurling**. The [knurling](https://en.wikipedia.org/wiki/Knurling) sits along the outermost rim of the Exposure compensation dial. 
 
-The Exposure Compensation Dial Knurling is made from a cube primitive. The cube is reshaped into a four-sided pyramid, with its base placed against the outermost rim of the Exposure Compensation Dial. The Exposure Compensation Dial Knurling uses two [Array](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) modifiers to create several multiples of the four-sided pyramids around the dial. The Exposure Compensation Dial Knurling contains one material.
+#### Exposure compensation dial knurling
 
-### Exposure Compensation Dial Notch
+The Exposure compensation dial knurling is made from a cube primitive. The cube is reshaped into a four-sided pyramid, with its base placed against the outermost rim of the Exposure Compensation Dial. The Exposure compensation dial knurling contains one material.
 
-> Caption: Picture of the Exposure Compensation Dial Notch.
+The Exposure compensation dial knurling combines two [Array](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) modifiers to create several copies of the four-sided pyramids around the dial.
 
-The **Exposure Compensation Dial Notch** asset is a small, box-shaped artifact adjacent to the Exposure Compensation Dial. It uses a cube primitive as its base. It has no modifiers and contains two materials. One material outer surface, and the other material for the inner section of the notch.
+### Exposure compensation dial notch
 
-### FN Button
+> Caption: Picture of the Exposure compensation dial notch.
 
-> Caption: Picture of the FN Button.
+The **Exposure compensation dial notch** asset is a small, box-shaped element adjacent to the Exposure compensation dial. It uses a cube primitive as its base. It has no modifiers and contains two materials:
 
-The **FN Button** asset is a cylindrical button on the top right of the camera. It uses a cylinder primitive as its base. It has no modifiers and contains one material.
+* One material for the outer surface.
+* One material for the inner section of the notch.
 
-### Hot Shoe
+### FN button
 
-> Caption: Picture of the camera Hot Shoe.
+> Caption: Picture of the FN button.
 
-The **Hot Shoe** asset is box-shaped slot on top of the camera. It uses a cube primitive as its base. It has a [Solidify](https://github.com/Ecanus/Crow/wiki/Glossary#solidify-modifier) modifier and contains one material.
+The **FN button** asset is a cylindrical button on the top right of the camera. It uses a cylinder primitive as its base. It has no modifiers and contains one material.
+
+### Hot shoe
+
+> Caption: Picture of the camera Hot shoe.
+
+The **Hot shoe** asset is box-shaped slot on top of the camera. It uses a cube primitive as its base. It has a [Solidify](https://github.com/Ecanus/Crow/wiki/Glossary#solidify-modifier) modifier and contains one material.
 
 The Hot Shoe consists of two sub-elements:
 
-1. Hot Shoe Rings
-2. Hot Shoe Inner
+1. Hot shoe rings
+2. Hot shoe inner
 
-The **Hot Shoe Rings** are four separate circular detailings. Each of the four circular detailings is made from a cylinder primitive. This asset uses no modifiers and contains one material.
+The **Hot shoe rings** are four separate circular detailings. Each of the four circular detailings is made from a cylinder primitive. This asset uses no modifiers and contains one material.
 
-The **Hot Shoe Inner** is an elongated semi-circle shaped object. The Hot Shoe Inner uses a cube primitive as its base. It has no modifiers and contains one material.
+The **Hot shoe inner** is an elongated semi-circle shaped object. The Hot shoe inner uses a cube primitive as its base. It has no modifiers and contains one material.
 
-### Indicator Lamp
+### Indicator lamp
 
-> Caption: Picture of the Indicator Lamp.
+> Caption: Picture of the Indicator lamp.
 
-The **Indicator Lamp** asset is a small, circular element on the back face of the camera. It uses a cylinder primitive as its base. It uses no modifiers and contains one material.
+The **Indicator lamp** asset is a small, circular element on the back face of the camera. It uses a cylinder primitive as its base. It has no modifiers and contains one material.
 
-### LCD Monitor
+### LCD monitor
 
-> Caption: Picture of the LCD Monitor.
+> Caption: Picture of the LCD monitor.
 
-The **LCD Monitor** asset is a large, rectangular element on the back face of the camera. It is made from a cube primitive. It uses no modifiers and contains two materials. One material for the outer border, and the other material for the screen.
+The **LCD monitor** asset is a large, rectangular element on the back face of the camera. It is made from a cube primitive. It uses no modifiers and contains two materials:
+
+* One material for the monitor's outer border.
+* One material for the monitor's screen.
 
 ### Lens
 
@@ -132,75 +147,77 @@ The **LCD Monitor** asset is a large, rectangular element on the back face of th
 
 The **Lens** asset is a cylindrical extrusion on the front face of the camera. It uses a cylinder primitive as its base. The Lens asset uses no modifiers and contains three materials:
 
-1. One material for the lens body.
-2. One material for the lens glass.
-3. One material for the inner lens elements.
+* One material for the lens body.
+* One material for the lens glass.
+* One material for the inner lens elements.
 
 The Lens contains two further sub-elements:
 
-1. The Aperture Ring Knurling
-2. The Focus Ring Knurling
+* The Aperture ring knurling
+* The Focus ring knurling
 
-Both the **Aperture Ring Knurling** and **Focus Ring Knurling** are elongated box-like elements. The Aperture Ring Knurling is situated on the handles of the camera's aperture ring. The Focus Ring Knurling is situated along the rim of the camera's focus ring.
+Both the **Aperture ring knurling** and **Focus ring knurling** are elongated box-like elements. The Aperture ring knurling is situated on the handles of the camera's aperture ring. The Focus ring knurling is situated along the rim of the camera's focus ring.
 
-Both the Aperture Ring Knurling and Focus Ring Knurling use a cube-primitive as a base. Both the Aperture Ring Knurling and Focus Ring Knurling use an Array Modifier to create several multiples of an elongated cube on surface of the aperture ring handles and focus ring rim, respectively. Both knurling assets contain one material.
+Both the Aperture ring knurling and Focus ring knurling use a cube-primitive as a base. Both the Aperture ring knurling and Focus ring knurling use an [Array modifier](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) to create several copies of an elongated cube on surface of the aperture ring handles and the focus ring rim, respectively. Both knurling assets contain one material.
 
-### Main Body
+### Main body
 
-> Caption: Picture of the camera Main Body.
+> Caption: Picture of the Main body of the camera.
 
-The **Main Body** asset is the largest sub-element of the Fujifilm-based camera. It is a box-like object made from a cube primitive. It uses no modifiers and contains six materials:
+The **Main body** asset is the largest sub-element of the Fujifilm-based camera. It is a box-like object made from a cube primitive. It uses no modifiers and contains six materials:
 
-1. One material for the darker mid-section.
-2. One material for the lighter outer sections.
-3. One material for the viewfinder window.
-4. One material for the darker lenses.
-5. One material for the clear lenses.
-6. One material for the dark dials.
+* One material for the darker mid-section.
+* One material for the lighter outer sections.
+* One material for the viewfinder window.
+* One material for the darker lenses.
+* One material for the clear lenses.
+* One material for the dark dials.
 
-### Selector Buttons
+### Selector buttons
 
-> Caption: Picture of Selector Buttons.
+> Caption: Picture of Selector buttons.
 
-The *Selector Buttons* asset is a group of four circular elements. The Selector Buttons are on the back face of the camera. Each element uses a cylinder primitive as its base. The Selector Buttons asset uses no modifier and contains one material.
+The *Selector buttons* asset is a group of four circular elements. The Selector buttons are on the back face of the camera. Each element uses a cylinder primitive as its base. The Selector buttons asset has no modifier and contains one material.
 
-### Shutter Button
+### Shutter button
 
-> Caption: Picture of Shutter Button.
+> Caption: Picture of Shutter button.
 
-The **Shutter Button* asset is a cylindrical button on the top right of the camera. It uses a cylinder primitive as its base. It has no modifier and contains one material.
+The **Shutter button* asset is a cylindrical button on the top right of the camera. It uses a cylinder primitive as its base. It has no modifier and contains one material.
 
-### Shutter Speed Dial
+### Shutter speed dial
 
-> Caption: Picture of Shutter Speed Dial
+> Caption: Picture of Shutter speed dial
 
-The **Shutter Speed Dial** asset is a cylindrical wheel on the top right section of the camera. It uses a cylinder primitive as its base. The Shutter Speed Dial has no modifiers and contains one material.
+The **Shutter speed dial** asset is a cylindrical wheel on the top right part of the camera. It uses a cylinder primitive as its base. The Shutter speed dial has no modifiers and contains one material.
 
-The Shutter Speed Dial contains a sub-element called the **Shutter Speed Dial Knurling**. The [knurling](https://en.wikipedia.org/wiki/Knurling) is situated along the outermost rim of the Shutter Speed Dial. 
+The Shutter speed dial contains a sub-element called the **Shutter speed dial knurling**. The [knurling](https://en.wikipedia.org/wiki/Knurling) is situated along the outermost rim of the Shutter Speed Dial. 
 
-The Shutter Speed Dial Knurling is made from a cube primitive. The cube is reshaped into a four-sided pyramid, with its base placed against the outermost rim of the Shutter Speed Dial. The Shutter Speed Dial Knurling uses two [Array](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) modifiers to create several multiples of the four-sided pyramids around the dial. The Shutter Speed Dial Knurling contains one material.
+#### Shutter speed dial knurling
 
-### Strap Eyelets
+The Shutter speed dial knurling is made from a cube primitive. The cube is reshaped into a four-sided pyramid, with its base placed against the outermost rim of the Shutter speed dial. The Shutter speed dial knurling combines two [Array modifiers](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) to create several copies of the four-sided pyramids around the Shutter speed dial. The Shutter Speed Dial Knurling contains one material.
 
-> Caption: Picture of Strap Eyelet.
+### Strap eyelets
 
-The **Strap Eyelet** asset is a ring-like projection on either side of the camera. There are two Strap Eyelet assets in the Fujifilm-based camera. Neither Strap Eyelet uses a modifier. Both Strap Eyelet assets contain one material.
+> Caption: Picture of Strap eyelet.
 
-### Viewfinder Selector
+The **Strap eyelet** asset is a ring-like projection on either side of the camera. There are two Strap Eyelet assets in the Fujifilm-based camera. Neither Strap eyelet uses a modifier. Both Strap Eyelet assets contain one material.
 
-> Caption: Picture of Viewfinder Selector
+### Viewfinder selector
 
-The **Viewfinder Selector** asset is a circular element with an upper extrusion. It is on the front face of the camera. It uses no modifiers and contains three materials:
+> Caption: Picture of Viewfinder selector
 
-1. One material for the main element.
-2. One material for the inner circular face.
-3. One material for the indent of the upper extrusion.
+The **Viewfinder selector** asset is a circular element with an upper extrusion. The Viewfinder selector sits on the front face of the camera. It uses no modifiers and contains three materials:
+
+* One material for the main element.
+* One material for the inner circular face.
+* One material for the indent of the upper extrusion.
 
 ## Clouds
 
 > Caption: Picture of Clouds.
 
-The **Cloud** asset uses a [plane](https://github.com/Ecanus/Crow/wiki/Glossary#plane), with shader nodes to render and simulate cumulus cloud effects. It has no modifiers and contains one texture.
+The **Clouds** asset uses [planes](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with [shader](https://github.com/Ecanus/Crow/wiki/Glossary#shaders) nodes to render and simulate cumulus cloud effects. It has no modifiers and contains one material.
 
 The shader for the Clouds asset includes the following nodes:
 
