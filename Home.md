@@ -1,8 +1,11 @@
-Welcome to **Crow**, a living wiki covering the design and documentation of ongoing narrative-based projects.
+Welcome to **Crow**, a living wiki outlining the design and documentation of various narrative-based projects.
 
-A **narrative-based project** is a service, long-form story, or self-directed learning opportunity. Narrative-based projects incorporate multiple forms of storytelling, such as poetry, 3D animation, or web-based media, but focus on one primary form of storytelling at a time.
+A **narrative-based project** is a:
+* Service
+* Long-form story
+* Self-directed learning opportunity
 
-The narrative-based projects covered in Crow are:
+Narrative-based projects incorporate multiple forms of storytelling, such as poetry, 3D animation, or web-based media, but focus on one primary form of storytelling at a time. The narrative-based projects covered in Crow are:
 
 * Default to Us
 
@@ -18,13 +21,13 @@ The narrative-based projects covered in Crow are:
 
 Custom wedding vows are written as short-form poems, with a maximum of 150 words. Wedding vow reviews and wedding speech reviews have no required format.
 
-Promotion for _Default to Us_ uses a mixed-media approach of poems and 3D animation. Poems are published as Reels on Instagram and are recited within an animated vignette that ranges between 30-50 seconds in length. All animated vignettes are made entirely in [Blender](https://www.blender.org/), a free, open-source 3D creation suite.
+Promotion for _Default to Us_ uses a mixed-media approach of poems and 3D animation. Instagram reels are the main form of promotion for the project. The Instagram reels are animated vignettes that range between 30-50 seconds in length. All animated vignettes are made entirely in [Blender](https://www.blender.org/), a free, open-source 3D creation suite.
 
 To learn more about _Default to Us_, please see:
 
-* [Home Page](https://www.wedefault.com/)
+* [Home page](https://www.wedefault.com/)
 
-* [Instagram Page](https://www.instagram.com/wedefault/)
+* [Instagram page](https://www.instagram.com/wedefault/)
 
 * [Documentation](https://github.com/Ecanus/Crow/wiki/Default-to-Us)
  
