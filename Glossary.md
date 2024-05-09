@@ -10,6 +10,7 @@ This document lists the definitions of terms and vocabulary used in the wiki.
 * [F](https://github.com/Ecanus/Crow/wiki/Glossary#f)
 * [G](https://github.com/Ecanus/Crow/wiki/Glossary#g)
 * [H](https://github.com/Ecanus/Crow/wiki/Glossary#h)
+* [K](https://github.com/Ecanus/Crow/wiki/Glossary#k)
 * [M](https://github.com/Ecanus/Crow/wiki/Glossary#m)
 * [O](https://github.com/Ecanus/Crow/wiki/Glossary#o)
 * [P](https://github.com/Ecanus/Crow/wiki/Glossary#p)
