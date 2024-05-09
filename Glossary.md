@@ -105,6 +105,10 @@ The point of an object that stores its location in 3D space.
 
 ## P
 
+### Particle
+
+Particle are assets, generally in the thousands, emitted from mesh objects. Particles typically render elements like fire, dust or mist.
+
 ### Plane
 
 A plane is a single face consisting of four [vertices](https://github.com/Ecanus/Crow/wiki/Glossary#vertex), four [edges](https://github.com/Ecanus/Crow/wiki/Glossary#edge) and one [face](https://github.com/Ecanus/Crow/wiki/Glossary#face).
