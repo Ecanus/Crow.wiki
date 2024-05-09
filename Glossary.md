@@ -105,9 +105,9 @@ The point of an object that stores its location in 3D space.
 
 ## P
 
-### Particle
+### Particles
 
-Particle are assets, generally in the thousands, emitted from mesh objects. Particles typically render elements like fire, dust or mist.
+Particles are assets, generally in the thousands, emitted from mesh objects. Particles typically render elements like fire, dust or mist.
 
 ### Plane
 
