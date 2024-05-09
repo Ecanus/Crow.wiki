@@ -76,6 +76,8 @@ The **Fujifilm-based camera** asset is low-poly rendition of a compact camera. I
 
 * [Parts of a Fujifilm X100T](https://fujifilm-dsc.com/en/manual/x100t/parts/parts_camera/index.html)
 
+---
+
 ### Context buttons
 
 > Caption: Picture of Context Buttons.
@@ -88,13 +90,13 @@ The **Context buttons** asset is a small panel on the back face of the camera. I
 
 The **Exposure compensation dial** asset is a wheel-like element on the top right part of the camera. It uses a cylinder primitive as its base. It has no modifiers and contains one material.
 
-The Exposure compensation dial contains a sub-element called the **Exposure compensation dial knurling**. The [knurling](https://en.wikipedia.org/wiki/Knurling) sits along the outermost rim of the Exposure compensation dial. 
+The Exposure compensation dial contains a sub-element called the Exposure compensation dial knurling. The [knurling](https://en.wikipedia.org/wiki/Knurling) sits along the outermost rim of the Exposure compensation dial. 
 
 #### Exposure compensation dial knurling
 
-The Exposure compensation dial knurling is made from a cube primitive. The cube is reshaped into a four-sided pyramid, with its base placed against the outermost rim of the Exposure Compensation Dial. The Exposure compensation dial knurling contains one material.
+The **Exposure compensation dial knurling** is made from a cube primitive. The cube is reshaped into a four-sided pyramid, with its base placed against the outermost rim of the Exposure Compensation Dial. The Exposure compensation dial knurling contains one material.
 
-The Exposure compensation dial knurling combines two [Array](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) modifiers to create several copies of the four-sided pyramids around the dial.
+The Exposure compensation dial knurling combines two [Array modifiers](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) to create several copies of the four-sided pyramids around the dial.
 
 ### Exposure compensation dial notch
 
@@ -115,7 +117,7 @@ The **FN button** asset is a cylindrical button on the top right of the camera. 
 
 > Caption: Picture of the camera Hot shoe.
 
-The **Hot shoe** asset is box-shaped slot on top of the camera. It uses a cube primitive as its base. It has a [Solidify](https://github.com/Ecanus/Crow/wiki/Glossary#solidify-modifier) modifier and contains one material.
+The **Hot shoe** asset is box-shaped slot on top of the camera. It uses a cube primitive as its base. It has a [Solidify modifier](https://github.com/Ecanus/Crow/wiki/Glossary#solidify-modifier) and contains one material.
 
 The Hot Shoe consists of two sub-elements:
 
@@ -177,13 +179,13 @@ The **Main body** asset is the largest sub-element of the Fujifilm-based camera.
 
 > Caption: Picture of Selector buttons.
 
-The *Selector buttons* asset is a group of four circular elements. The Selector buttons are on the back face of the camera. Each element uses a cylinder primitive as its base. The Selector buttons asset has no modifier and contains one material.
+The **Selector buttons** asset is a group of four circular elements. The Selector buttons are on the back face of the camera. Each element uses a cylinder primitive as its base. The Selector buttons asset has no modifier and contains one material.
 
 ### Shutter button
 
 > Caption: Picture of Shutter button.
 
-The **Shutter button* asset is a cylindrical button on the top right of the camera. It uses a cylinder primitive as its base. It has no modifier and contains one material.
+The **Shutter button** asset is a cylindrical button on the top right of the camera. It uses a cylinder primitive as its base. It has no modifier and contains one material.
 
 ### Shutter speed dial
 
@@ -201,7 +203,7 @@ The Shutter speed dial knurling is made from a cube primitive. The cube is resha
 
 > Caption: Picture of Strap eyelet.
 
-The **Strap eyelet** asset is a ring-like projection on either side of the camera. There are two Strap Eyelet assets in the Fujifilm-based camera. Neither Strap eyelet uses a modifier. Both Strap Eyelet assets contain one material.
+The **Strap eyelet** asset is a ring-like projection on either side of the camera. There are two Strap eyelet assets in the Fujifilm-based camera. Neither Strap eyelet uses a modifier. Both Strap Eyelet assets contain one material.
 
 ### Viewfinder selector
 
@@ -217,7 +219,7 @@ The **Viewfinder selector** asset is a circular element with an upper extrusion.
 
 > Caption: Picture of Clouds.
 
-The **Clouds** asset uses [planes](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with [shader](https://github.com/Ecanus/Crow/wiki/Glossary#shaders) nodes to render and simulate cumulus cloud effects. It has no modifiers and contains one material.
+The **Clouds** asset uses [planes](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with [shader](https://github.com/Ecanus/Crow/wiki/Glossary#shaders) nodes to render and simulate cumulus cloud effects. It has no modifier and contains one material.
 
 The shader for the Clouds asset includes the following nodes:
 
@@ -225,7 +227,7 @@ The shader for the Clouds asset includes the following nodes:
 - Voronoi texture
 - Gradient texture
 
-Keyframes are inserted on the rotation of the X and Y coordinates of Voronoi textures to simulate the movement of clouds.
+[Keyframes](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) are inserted on the rotation of the X and Y coordinates of Voronoi textures to simulate the movement of clouds.
 
 The Meadow scene contains three Cloud assets.
 
@@ -237,14 +239,14 @@ The Meadow scene contains three Cloud assets.
 
 > Caption: Picture of Grass.
 
-The **Grass** asset uses a [plane](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with a Particle System to simulate grass. The Grass asset has a Particle System modifier and one material.
+The **Grass** asset uses a [plane](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with a [particle](https://github.com/Ecanus/Crow/wiki/Glossary#particles) system to simulate grass. The Grass asset uses a particle system modifier and one material.
 
-The material for the Grass asset uses two separate Color Ramps to simulate grass blown in the wind. The nodes and desired effects are as follows:
+The material for the Grass asset has two separate color ramps to simulate grass blown in the wind. The nodes and desired effects are as follows:
 
 - Keyframes on the location of X and Y coordinates of a Noise texture, to replicate shadows on the grass.
 - Keyframes on the location of X coordinates of a Wave texture, to replicate waves of wind against the grass.
 
-A **Turbulence** object sways the blades of the Grass asset in random directions. A keyframe is inserted on the rotation of the Y coordinate of the Turbulence object.
+A **Turbulence** object sways the blades of the Grass asset in random directions. A [keyframe](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) is inserted on the rotation of the Y coordinate of the Turbulence object.
 
 A **Wind** object sways the blades of the Grass asset in a specified direction.
 
@@ -254,26 +256,27 @@ A **Wind** object sways the blades of the Grass asset in a specified direction.
 
 ## Picture portal
 
-> Caption: Picture of the Picture Portal.
+> Caption: Picture of the Picture portal.
 
-The **Picture portal** is a flat, low-poly asset. It resembles a Polaroid photo. The Picture portal asset is made from a plane, uses no modifiers and contains two materials:
+The **Picture portal** is a flat, low-poly asset. It resembles a Polaroid photograph. The Picture portal asset is made from a plane, uses no modifiers and contains two materials:
 
 - A material for the white border.
 - A material for the portal (called, **Portal_Mask**)
 
-Within compositing, the Cryptomatte uses the Portal_Mask material to render another Blender scene, other than The Meadow scene, atop the Portal_Mask.
+The Portal_Mask material uses a cryptomatte node to render a Blender scene on top of itself. 
 
-The Meadow scene contains one Picture portal. The Picture portal is the focal piece of the composition.
+**Cryptomatte** is an open-source software that can create image masks in a scene.
 
 ### Additional info
 
 * [How to Make Portals by BlenderKid](https://www.youtube.com/watch?v=S8DoEQ83dXQ&ab_channel=BlenderKid)
+* [Cryptomatte GitHub](https://github.com/Psyop/Cryptomatte)
 
 ## Polaroid-based photos
 
 > Caption: Picture of Polaroid-based photos.
 
-The **Polaroid-based photos** assets are flat, low-poly assets. These assets resemble Polaroid photos. They use planes as their base,  have an [Array](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) modifier, and contain one material.
+The **Polaroid-based photos** assets are flat, low-poly assets. These assets resemble Polaroid photographs. They use planes as their base,  have an [Array modifier](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) and contain one material.
 
 The Meadow scene contains a stack of Polaroid-based photos to the side of the Fujifilm-based camera.
 
@@ -281,9 +284,7 @@ The Meadow scene contains a stack of Polaroid-based photos to the side of the Fu
 
 > Caption: Picture of Rocks.
 
-The **Rocks** assets are large, spherical objects. They use subdivided cube primitives as their base. They have a [Subdivision](https://github.com/Ecanus/Crow/wiki/Glossary#subdivision-modifier) modifier, and contain one material.
-
-The Meadow scene contains two rocks. The larger rock serves as the base for other assets to sit upon. The shape and position of the second, smaller rock, is used for variance and asymmetry in the composition.
+The **Rocks** assets are large, spherical objects. They use subdivided cube primitives as their base. They have a [Subdivision modifier](https://github.com/Ecanus/Crow/wiki/Glossary#subdivision-modifier) and contain one material.
 
 ### Additional info
 
