@@ -43,12 +43,12 @@ An **asset** is an object, particle, or any other 2D/3D element in a Blender sce
 
 _The Meadow_ contains 6 assets, listed as follows:
 
-1. Fujifilm-based camera
-2. Clouds
-3. Grass
-4. Picture portal
-5. Polaroid-based photos
-6. Rocks
+* Fujifilm-based camera
+* Clouds
+* Grass
+* Picture portal
+* Polaroid-based photos
+* Rocks
 
 ## Fujifilm-based camera
 
@@ -56,20 +56,20 @@ _The Meadow_ contains 6 assets, listed as follows:
 
 The **Fujifilm-based camera** asset is low-poly rendition of a compact camera. It is based on older versions of the [Fujifilm X100V](https://fujifilm-x.com/en-ca/products/cameras/x100v/), and contains multiple sub-elements, listed as follows:
 
-1. Context buttons
-2. Exposure compensation dial
-3. Exposure compensation dial notch
-4. FN button
-5. Hot shoe
-6. Indicator lamp
-7. LCD monitor
-8. Lens
-9. Main body
-10. Selector buttons
-11. Shutter button
-12. Shutter speed dial
-13. Strap eyelets
-14. Viewfinder selector
+* Context buttons
+* Exposure compensation dial
+* Exposure compensation dial notch
+* FN button
+* Hot shoe
+* Indicator lamp
+* LCD monitor
+* Lens
+* Main body
+* Selector buttons
+* Shutter button
+* Shutter speed dial
+* Strap eyelets
+* Viewfinder selector
 
 
 ### Additional info
@@ -121,8 +121,8 @@ The **Hot shoe** asset is box-shaped slot on top of the camera. It uses a cube p
 
 The Hot Shoe consists of two sub-elements:
 
-1. Hot shoe rings
-2. Hot shoe inner
+* Hot shoe rings
+* Hot shoe inner
 
 The **Hot shoe rings** are four separate circular detailings. Each of the four circular detailings is made from a cylinder primitive. This asset uses no modifiers and contains one material.
 
@@ -223,9 +223,9 @@ The **Clouds** asset uses [planes](https://github.com/Ecanus/Crow/wiki/Glossary#
 
 The shader for the Clouds asset includes the following nodes:
 
-- Noise texture
-- Voronoi texture
-- Gradient texture
+* Noise texture
+* Voronoi texture
+* Gradient texture
 
 [Keyframes](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) are inserted on the rotation of the X and Y coordinates of Voronoi textures to simulate the movement of clouds.
 
@@ -243,8 +243,8 @@ The **Grass** asset uses a [plane](https://github.com/Ecanus/Crow/wiki/Glossary#
 
 The material for the Grass asset has two separate color ramps to simulate grass blown in the wind. The nodes and desired effects are as follows:
 
-- Keyframes on the location of X and Y coordinates of a Noise texture, to replicate shadows on the grass.
-- Keyframes on the location of X coordinates of a Wave texture, to replicate waves of wind against the grass.
+* Keyframes on the location of X and Y coordinates of a Noise texture, to replicate shadows on the grass.
+* Keyframes on the location of X coordinates of a Wave texture, to replicate waves of wind against the grass.
 
 A **Turbulence** object sways the blades of the Grass asset in random directions. A [keyframe](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) is inserted on the rotation of the Y coordinate of the Turbulence object.
 
@@ -252,7 +252,7 @@ A **Wind** object sways the blades of the Grass asset in a specified direction.
 
 ### Additional info
 
-- [Procedural Grass by TadayoshiCG](https://www.youtube.com/watch?v=n93w5DfUzpo&ab_channel=TadayoshiCG)
+* [Procedural Grass by TadayoshiCG](https://www.youtube.com/watch?v=n93w5DfUzpo&ab_channel=TadayoshiCG)
 
 ## Picture portal
 
@@ -260,8 +260,8 @@ A **Wind** object sways the blades of the Grass asset in a specified direction.
 
 The **Picture portal** is a flat, low-poly asset. It resembles a Polaroid photograph. The Picture portal asset is made from a plane, uses no modifiers and contains two materials:
 
-- A material for the white border.
-- A material for the portal (called, **Portal_Mask**)
+* A material for the white border.
+* A material for the portal (called, **Portal_Mask**)
 
 The Portal_Mask material uses a cryptomatte node to render a Blender scene on top of itself. 
 
