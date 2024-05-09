@@ -1,6 +1,6 @@
 # Scope
 
-This document covers the design and development of all assets used in the scene _Typeface_ for _Default to Us_' social media posts. This document is not a tutorial, and assumes basic competence in Blender.
+This document lists the designs of all assets used in the scene _Typeface_ for _Default to Us_' social media posts. This document is not a tutorial, and assumes basic competence in Blender.
 
 This document is aimed at the following audiences:
 
@@ -33,8 +33,8 @@ This document is aimed at the following audiences:
 
 Below are the specifications for this scene:
 
-* Total Length (frames): _1440 frames_
-* Total Length (seconds): _48 seconds_
+* Total length (frames): _1440 frames_
+* Total length (seconds): _48 seconds_
 
 # Assets
 
@@ -42,16 +42,16 @@ An **asset** is an object, particle, or any other 2D/3D element in a Blender sce
 
 _Typeface_ contains 10 assets, listed as follows:
 
-1. Book
-2. Coaster
-3. Desk
-4. Desk mat
-5. Fountain pen
-6. Mechanical pencil
-7. Numpad
-8. Room
-9. Stool
-10. Teacup
+* Book
+* Coaster
+* Desk
+* Desk mat
+* Fountain pen
+* Mechanical pencil
+* Numpad
+* Room
+* Stool
+* Teacup
 
 ## Book
 
@@ -59,10 +59,10 @@ _Typeface_ contains 10 assets, listed as follows:
 
 The **Book** asset is a low-poly object rendered as an open book. It contains four sub-elements, listed as follows:
 
-1. Base pages
-2. Binding
-3. Book cover
-4. Page
+* Base pages
+* Binding
+* Book cover
+* Page
 
 ### Additional info
 
@@ -70,7 +70,7 @@ The **Book** asset is a low-poly object rendered as an open book. It contains fo
 
 ### Base pages
 
-> Caption: Picture of Base Pages.
+> Caption: Picture of Base pages.
 
 The **Base pages** asset is a box-like object resembling multiple pages in a book. It uses a cube primitive as its base. It has one material, and three modifiers. The modifiers are as follows:
 
@@ -117,12 +117,12 @@ The **Desk** asset is a box-like object with braces beneath it. It uses a cube a
 
 ## Desk mat
 
-The **Desk mat** asset is a flat, rectangular object placed atop the Desk asset. The Desk mat asset uses a cube as its base. It has four materials and uses a [Solidify](https://github.com/Ecanus/Crow/wiki/Glossary#solidify-modifier) modifier. The materials are as follows:
+The **Desk mat** asset is a flat, rectangular object placed on the Desk asset. The Desk mat asset uses a cube as its base. It has four materials and uses a [Solidify modifier](https://github.com/Ecanus/Crow/wiki/Glossary#solidify-modifier). The materials are as follows:
 
-1. A light green material.
-2. A medium green material.
-3. A dark green material.
-4. A beige material.
+* A light green material.
+* A medium green material.
+* A dark green material.
+* A beige material.
 
 ## Fountain pen
 
@@ -130,23 +130,23 @@ The **Desk mat** asset is a flat, rectangular object placed atop the Desk asset.
 
 The **Fountain pen** asset is a cylindrical object resembling a fountain pen. It contains three sub-elements, listed as follows:
 
-1. Pen body
-2. Pen cover
-3. Pen nib
+* Pen body
+* Pen cover
+* Pen nib
 
 ### Pen body
 
 The **Pen body** asset is a baton-like object shaped like the body of a fountain pen. It uses a cube as its base. It has no modifiers and contains two materials. The materials are as follows:
 
-1. A black material for the main body.
-2. A gold material for the highlights.
+* A black material for the main body.
+* A gold material for the highlights.
 
 ### Pen cover
 
 The **Pen cover** is a cylindrical object placed beside the Pen body asset. The Pen cover asset uses a cube as its base, has no modifiers, and contains two materials. The materials are:
 
-1. A black material for the main Pen Cover.
-2. A gold material for the highlights.
+* A black material for the main Pen Cover.
+* A gold material for the highlights.
 
 ### Pen nib
 
@@ -158,8 +158,8 @@ The **Pen nib** is a diamond-shaped object appended to the Pen body asset. It us
 
 The **Mechanical pencil** asset is a cylindrical object modelled in the shape of a mechanical pencil. It uses a cube as its base. It has no modifiers and contains two materials. The materials are as follows:
 
-1. A black material for the base of the mechanical pencil.
-2. A silver material for the highlights of the mechanical pencil.
+* A black material for the base of the mechanical pencil.
+* A silver material for the highlights of the mechanical pencil.
 
 ## Numpad
 
@@ -167,39 +167,40 @@ The **Mechanical pencil** asset is a cylindrical object modelled in the shape of
 
 The **Numpad** asset is a box-like object resembling a numeric keypad. It contains four sub-elements, listed as follows:
 
-1. Numpad body
-2. Numpad keycaps
-3. Numpad knob
-4. Numpad text
+* Numpad body
+* Numpad keycaps
+* Numpad knob
+* Numpad text
 
 ### Additional info
 
 * [Keyframing string of text object (BlenderArtists.org)](https://blenderartists.org/t/keyframing-string-of-text-object/1356227/10)
+
 ### Numpad body
 
 The **Numpad body** the largest part of the Numpad asset. It is a box-like object with a cube as its base. It has no modifiers and uses two materials. The two materials are as follows:
 
-1. A green material for the main body.
-2. A black material for the interior of indents.
+* A green material for the main body.
+* A black material for the interior of indents.
 
 ### Numpad keycaps
 
 The **Numpad keycaps** asset is multiple box-like objects contained within the Numpad body asset. The Numpad keycaps asset uses a cube as its base. It has no modifiers, and contains three materials. The materials are as follows:
 
-1. A material for green keycaps.
-2. A material for beige keycaps.
-3. A material for brown keycaps.
+* A material for green keycaps.
+* A material for beige keycaps.
+* A material for brown keycaps.
 
 ### Numpad knob
 
 The **Numpad knob** asset is a cylindrical dial-like object in the top-right corner of the Numpad asset. The Numpad knob asset uses a cylinder as its base. It has no modifier, and contains two materials. The materials are as follows:
 
-1. A light green material for the knob's interior.
-2. An olive green material for the knob's exterior.
+* A light green material for the knob's interior.
+* An olive green material for the knob's exterior.
 
 ### Numpad text
 
-The **Numpad text** asset is a collection of text objects in Blender. Each text object has multiple keyframes on a [Slice String](https://github.com/Ecanus/Crow/wiki/Glossary#slice-string-geometry-node) [geometry node](https://github.com/Ecanus/Crow/wiki/Glossary#geometry-node). These keyframes allow the text value to change in the [Timeline](https://github.com/Ecanus/Crow/wiki/Glossary#timeline).
+The **Numpad text** asset is a collection of text objects in Blender. Each text object has multiple [keyframes](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) on a [Slice String geometry node](https://github.com/Ecanus/Crow/wiki/Glossary#slice-string-geometry-node). These keyframes allow the text value to change in the [Timeline](https://github.com/Ecanus/Crow/wiki/Glossary#timeline).
 
 ## Room
 
@@ -207,9 +208,9 @@ The **Numpad text** asset is a collection of text objects in Blender. Each text 
 
 The **Room** asset is the approximation of a bedroom, used as the main setting for the Typeface scene. It uses a plane as its base. It has two faces joined at ninety-degrees. One face represents the wall; the other face represents the floor. The Room asset has no modifier and contains three materials. The three materials are as follows:
 
-1. One material for the floor.
-2. One material for the wall.
-3. On material for the wall baseboard.
+* One material for the floor.
+* One material for the wall.
+* On material for the wall baseboard.
 
 ## Stool
 
@@ -217,13 +218,13 @@ The **Room** asset is the approximation of a bedroom, used as the main setting f
 
 The **Stool** asset is an object based on a sitting stool. It contains three sub-elements, listed as follows:
 
-1. Stool cushion
-2. Stool cushion buttons
-3. Stool legs
+* Stool cushion
+* Stool cushion buttons
+* Stool legs
 
 ### Stool cushion
 
-The **Stool cushion** asset is a cylindrical object seated atop the Stool legs asset. The Stool cushion asset uses a cube as its base. It has no modifier and uses one material.
+The **Stool cushion** asset is a cylindrical object place on the Stool legs asset. The Stool cushion asset uses a cube as its base. It has no modifier and uses one material.
 
 ### Stool cushion buttons
 
@@ -237,10 +238,10 @@ The **Stool legs** asset is a conjoined unit of four box-like objects. It stands
 
 > Caption: Picture of Teacup.
 
-The **Teacup** asset is a cylindrical object rendering a cup. It uses a circle as its base. It has a Subdivision modifier, and contains one material. The Teacup asset contains two other sub-elements, listed as follows:
+The **Teacup** asset is a cylindrical object rendering a cup. It uses a circle as its base. It has a [Subdivision modifier](https://github.com/Ecanus/Crow/wiki/Glossary#subdivision-surface-modifier), and contains one material. The Teacup asset contains two other sub-elements, listed as follows:
 
-1. Tea
-2. Steam
+* Tea
+* Steam
 
 ### Additional info
 
