@@ -2,15 +2,15 @@
 
 This document lists the designs of all assets used in the scene _The Meadow_ for _Default to Us_' social media posts. This document is not a tutorial, and assumes basic competence in Blender.
 
-for readers with the following knowledge:
+This page assumes the following knowledge:
 
-* Readers familiar with [Blender](https://www.blender.org/), or other 3D software.
+* Familiarity with [Blender](https://www.blender.org/), or other 3D software.
 
-* Readers familiar with Blender [modifiers](https://github.com/Ecanus/Crow/wiki/Glossary#modifiers).
+* Familiarity with Blender [modifiers](https://github.com/Ecanus/Crow/wiki/Glossary#modifiers).
 
-* Readers familiar with [shaders](https://github.com/Ecanus/Crow/wiki/Glossary#shaders).
+* Familiarity with [shaders](https://github.com/Ecanus/Crow/wiki/Glossary#shaders).
 
-* Readers familiar with [Default to Us](https://github.com/Ecanus/Crow/wiki/Default-to-Us) social media posts.
+* Familiarity with [Default to Us](https://github.com/Ecanus/Crow/wiki/Default-to-Us) social media posts.
 
 ## Table of contents
 
