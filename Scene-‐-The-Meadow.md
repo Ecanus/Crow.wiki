@@ -135,13 +135,15 @@ The **Hot shoe inner** is an elongated semi-circle shaped object. The Hot shoe i
 
 ### Indicator lamp
 
-> Caption: Picture of the Indicator lamp.
+![The indicator lamp on the back face of the camera asset. It sits on the right side of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Indicator_Lamp.png)
+> The Indicator lamp, highlighted in orange.
 
 The **Indicator lamp** asset is a small, circular element on the back face of the camera. It uses a cylinder primitive as its base. It has no modifiers and contains one material.
 
 ### LCD monitor
 
-> Caption: Picture of the LCD monitor.
+![The LCD Monitor on the back face of the camera asset. It sits in the center of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/LCD_Monitor.png)
+> The LCD monitor.
 
 The **LCD monitor** asset is a large, rectangular element on the back face of the camera. It is made from a cube primitive. It uses no modifiers and contains two materials:
 
@@ -150,7 +152,8 @@ The **LCD monitor** asset is a large, rectangular element on the back face of th
 
 ### Lens
 
-> Caption: Picture of the camera lens.
+![The lens for the camera asset, on the front of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Lens.png)
+> The camera lens.
 
 The **Lens** asset is a cylindrical extrusion on the front face of the camera. It uses a cylinder primitive as its base. The Lens asset uses no modifiers and contains three materials:
 
@@ -169,7 +172,8 @@ Both the Aperture ring knurling and Focus ring knurling use a cube-primitive as 
 
 ### Main body
 
-> Caption: Picture of the Main body of the camera.
+![The main body asset. The base of the Fujifilm-based camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Main_Body.png)
+> The Main body of the camera.
 
 The **Main body** asset is the largest sub-element of the Fujifilm-based camera. It is a box-like object made from a cube primitive. It uses no modifiers and contains six materials:
 
@@ -182,7 +186,8 @@ The **Main body** asset is the largest sub-element of the Fujifilm-based camera.
 
 ### Selector buttons
 
-> Caption: Picture of Selector buttons.
+![The Selector buttons asset on the back face of the camera. It sits in the bottom right corner.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Selector_Buttons.png)
+> The Selector buttons.
 
 The **Selector buttons** asset is a group of four circular elements. The Selector buttons are on the back face of the camera. Each element uses a cylinder primitive as its base. The Selector buttons asset has no modifier and contains one material.
 
