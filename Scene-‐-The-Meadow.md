@@ -192,7 +192,7 @@ Both the Aperture ring knurling and Focus ring knurling use a cube-primitive as 
 ### Main body
 
 ![The main body asset. It is the base of the entire Fujifilm-based camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Main_Body.png)
-> The Main body of the camera.
+> The Main body of the camera, highlighted in orange.
 
 The **Main body** asset is the largest sub-element of the Fujifilm-based camera. It is a box-like object made from a cube primitive. It uses no modifiers and contains six materials:
 
@@ -206,7 +206,7 @@ The **Main body** asset is the largest sub-element of the Fujifilm-based camera.
 ### Selector buttons
 
 ![The Selector buttons asset on the back face of the camera. It sits in the bottom right corner.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Selector_Buttons.png)
-> The Selector buttons.
+> The Selector buttons, highlighted in orange.
 
 The **Selector buttons** asset is a group of four circular elements. The Selector buttons are on the back face of the camera. Each element uses a cylinder primitive as its base. The Selector buttons asset has no modifier and contains one material.
 
@@ -271,7 +271,7 @@ A **Wind** object sways the blades of the Grass asset in a specified direction.
 ## Picture portal
 
 ![The Picture portal asset is the focal-point of The Meadow scene.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Picture_Portal.png)
-> The Picture portal.
+> The Picture portal. The inner material is the Portal_Mask material.
 
 The **Picture portal** is a flat, low-poly asset. It resembles a Polaroid photograph. The Picture portal asset is made from a plane, uses no modifiers and contains two materials:
 
