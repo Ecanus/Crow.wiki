@@ -2,15 +2,15 @@
 
 This document lists hotkeys used in Blender in the 3D Viewport editor. Not all hotkeys are listed, only those used during development of _Default to Us_ social media posts.
 
-This document is aimed at the following audiences:
+This page assumes the following knowledge:
 
-* Readers familiar with Blender, or other 3D software.
+* Familiarity with Blender, or other 3D software.
 
-* Readers familiar with [hotkeys](https://github.com/Ecanus/Crow/wiki/Glossary#hotkey) in Blender.
+* Familiarity with [hotkeys](https://github.com/Ecanus/Crow/wiki/Glossary#hotkey) in Blender.
 
-* Readers familiar with [editors](https://github.com/Ecanus/Crow/wiki/Glossary#editor) in Blender.
+* Familiarity with [editors](https://github.com/Ecanus/Crow/wiki/Glossary#editor) in Blender.
 
-* Readers familiar with [scenes](https://github.com/Ecanus/Crow/wiki/Glossary#scene) in Blender.
+* Familiarity with [scenes](https://github.com/Ecanus/Crow/wiki/Glossary#scene) in Blender.
 
 ## Table of contents
 
