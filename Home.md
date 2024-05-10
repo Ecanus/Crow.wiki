@@ -1,9 +1,9 @@
 Welcome to **Crow**, a living wiki outlining the design and documentation of various narrative-based projects.
 
-A **narrative-based project** is a:
-* Service
-* Long-form story
-* Self-directed learning opportunity
+A **narrative-based project** is:
+* A service
+* A long-form story
+* A self-directed learning opportunity
 
 Narrative-based projects incorporate multiple forms of storytelling, such as poetry, 3D animation, or web-based media, but focus on one primary form of storytelling at a time. The narrative-based projects covered in Crow are:
 
