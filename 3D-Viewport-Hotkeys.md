@@ -48,7 +48,7 @@ This page assumes the following knowledge:
 
 The 3D Viewport editor displays, and allows for editing and manipulation of, 3D objects in a scene. The 3D Viewport editor contains multiple different object modes. 
 
-**Object modes** in Blender are predefined user interface layouts that enable editing different aspects of a 3D object. The list of object modes is:
+**Object modes** in Blender are predefined user interface layouts that enable the editing of different aspects of a 3D object. The list of object modes is:
 
 * Object Mode
 
