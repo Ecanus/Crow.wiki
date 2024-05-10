@@ -29,9 +29,7 @@ This document is aimed at the following audiences:
 
 > Caption: Picture of The Meadow.
 
-**_The Meadow_** is a scene in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears in animated vignettes as the transitionary scene that houses the picture portal.
-
-The scene skybox uses a gradient Color Ramp to blend between white and blue.
+**_The Meadow_** is a scene in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears in animated vignettes as the transitionary scene that houses the Picture portal.
 
 ## Additional info
 
