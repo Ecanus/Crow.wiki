@@ -2,7 +2,7 @@
 
 This document lists the designs of all assets used in the scene _The Meadow_ for _Default to Us_' social media posts. This document is not a tutorial, and assumes basic competence in Blender.
 
-This document is aimed at the following audiences:
+The information in this page is aimed at the following audiences:
 
 * Readers familiar with [Blender](https://www.blender.org/), or other 3D software.
 
@@ -30,7 +30,7 @@ This document is aimed at the following audiences:
 ![Picture of The Meadow scene. Two large stones sit in the middle of a meadow. A camera and picture rest on the rocks.](https://github.com/Ecanus/Crow/blob/901e54bcef5f172f9516cc99626a374bbc34a54c/Images/Default_to_Us/Scene_The_Meadow/The_Meadow.png)
 > The Meadow scene.
 
-**_The Meadow_** is a scene in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears in animated vignettes as the transitionary scene that houses the Picture portal.
+**_The Meadow_** is a scene used in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears towards the end of animated vignettes as both a transitionary scene and establishing shot.
 
 ## Additional info
 
@@ -54,15 +54,15 @@ _The Meadow_ contains 6 assets, listed as follows:
 ![The Clouds assets. They use planes as their base and shaders to emulate cloud effects.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Clouds.png)
 > The Clouds.
 
-The **Clouds** asset uses [planes](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with [shader](https://github.com/Ecanus/Crow/wiki/Glossary#shaders) nodes to render and simulate cumulus cloud effects. It has no modifier and contains one material.
+The **Clouds** asset uses [planes](https://github.com/Ecanus/Crow/wiki/Glossary#plane) and [shader](https://github.com/Ecanus/Crow/wiki/Glossary#shaders) nodes to render and simulate cumulus cloud effects. This asset has no modifier and contains one material.
 
-The shader for the Clouds asset includes the following nodes:
+The shader for the Clouds asset includes the following shader nodes:
 
 * Noise texture
 * Voronoi texture
 * Gradient texture
 
-[Keyframes](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) are inserted on the rotation of the X and Y coordinates of Voronoi textures to simulate the movement of clouds.
+The Clouds asset uses [keyframes](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) on the rotation of the X and Y coordinates of Voronoi textures to simulate movement.
 
 ### Additional info
 
@@ -73,7 +73,7 @@ The shader for the Clouds asset includes the following nodes:
 ![The completed Fujifilm-based camera asset, based on a Fujifilm X100V camera.](https://github.com/Ecanus/Crow/blob/6b7fc646ee90ff461139fc123496dacb1cf9f511/Images/Default_to_Us/Scene_The_Meadow/Fujifilm_Based_Camera.png)
 > The completed Fujifilm-based camera.
 
-The **Fujifilm-based camera** asset is low-poly rendition of a compact camera. It is based on older versions of the [Fujifilm X100V](https://fujifilm-x.com/en-ca/products/cameras/x100v/), and contains multiple sub-elements, listed as follows:
+The **Fujifilm-based camera** asset is a low-poly rendition of a compact camera. It is based on older versions of the [Fujifilm X100V](https://fujifilm-x.com/en-ca/products/cameras/x100v/), and contains multiple sub-elements, listed as follows:
 
 * Context buttons
 * Exposure compensation dial
@@ -115,7 +115,10 @@ The Exposure compensation dial contains a sub-element called the Exposure compen
 
 #### Exposure compensation dial knurling
 
-The **Exposure compensation dial knurling** is made from a cube primitive. The cube is reshaped into a four-sided pyramid, with its base placed against the outermost rim of the Exposure Compensation Dial. The Exposure compensation dial knurling contains one material.
+![The Exposure compensation dial knurling around the corresponding dial.](https://github.com/Ecanus/Crow/blob/3084d5ac76b6e6939e2adc4bca339dcf67461138/Images/Default_to_Us/Scene_The_Meadow/Exposure_Compensation_Dial_Knurling.png)
+> The Exposure compensation dial knurling, highlighted in orange.
+
+The **Exposure compensation dial knurling** is made from a cube primitive. The cube is reshaped into a four-sided pyramid, with its base placed against the outermost rim of the Exposure compensation dial. The Exposure compensation dial knurling contains one material.
 
 The Exposure compensation dial knurling combines two [Array modifiers](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) to create several copies of the four-sided pyramids around the dial.
 
@@ -141,7 +144,7 @@ The **FN button** asset is a cylindrical button on the top right of the camera. 
 ![The Hot shoe of the camera, located on the top middle part of the asset.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Hot_Shoe.png)
 > The camera Hot shoe, highlighted in dark and light orange.
 
-The **Hot shoe** asset is box-shaped slot on top of the camera. It uses a cube primitive as its base. It has a [Solidify modifier](https://github.com/Ecanus/Crow/wiki/Glossary#solidify-modifier) and contains one material.
+The **Hot shoe** asset is a box-shaped slot on top of the camera. It uses a cube primitive as its base. It has a [Solidify modifier](https://github.com/Ecanus/Crow/wiki/Glossary#solidify-modifier) and contains one material.
 
 The Hot Shoe consists of two sub-elements:
 
@@ -174,7 +177,7 @@ The **LCD monitor** asset is a large, rectangular element on the back face of th
 ![The lens for the camera asset, on the front of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Lens.png)
 > The camera lens, highlighted in orange.
 
-The **Lens** asset is a cylindrical extrusion on the front face of the camera. It uses a cylinder primitive as its base. The Lens asset uses no modifiers and contains three materials:
+The **Lens** asset is a cylindrical extrusion on the front face of the camera. It uses a cylinder primitive as its base. The Lens asset has no modifiers and contains three materials:
 
 * One material for the lens body.
 * One material for the lens glass.
@@ -185,9 +188,12 @@ The Lens contains two further sub-elements:
 * The Aperture ring knurling
 * The Focus ring knurling
 
-Both the **Aperture ring knurling** and **Focus ring knurling** are elongated box-like elements. The Aperture ring knurling is situated on the handles of the camera's aperture ring. The Focus ring knurling is situated along the rim of the camera's focus ring.
+![The knurling for both the Aperture ring and the Focus ring.](https://github.com/Ecanus/Crow/blob/28fe39abc44b343e8c58eb141da84b55250a9f35/Images/Default_to_Us/Scene_The_Meadow/Lens_Knurling.png)
+> The Focus ring knurling highlighted in light orange. Both the Aperture ring knurling highlighted in dark orange.
 
-Both the Aperture ring knurling and Focus ring knurling use a cube-primitive as a base. Both the Aperture ring knurling and Focus ring knurling use an [Array modifier](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) to create several copies of an elongated cube on surface of the aperture ring handles and the focus ring rim, respectively. Both knurling assets contain one material.
+Both the **Aperture ring knurling** and **Focus ring knurling** assets are elongated box-like elements. The Aperture ring knurling is situated on the handles of the camera's aperture ring. The Focus ring knurling is situated along the rim of the camera's focus ring.
+
+The two knurling assets use a cube-primitive as a base, and both contain one material. Both the Aperture ring knurling asset and the Focus ring knurling asset use an [Array modifier](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) to create several copies of an elongated cube on the surface of the aperture ring handles and the focus ring rim, respectively.
 
 ### Main body
 
@@ -228,6 +234,9 @@ The Shutter speed dial contains a sub-element called the **Shutter speed dial kn
 
 #### Shutter speed dial knurling
 
+![The Shutter speed dial knurling around the Shutter speed dial.](https://github.com/Ecanus/Crow/blob/ade6890f8a3de0e2121c2298e2f73987862899c6/Images/Default_to_Us/Scene_The_Meadow/Shutter_Speed_Dial_Knurling.png)
+> The Shutter speed dial knurling, highlighted in orange.
+
 The Shutter speed dial knurling is made from a cube primitive. The cube is reshaped into a four-sided pyramid, with its base placed against the outermost rim of the Shutter speed dial. The Shutter speed dial knurling combines two [Array modifiers](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) to create several copies of the four-sided pyramids around the Shutter speed dial. The Shutter Speed Dial Knurling contains one material.
 
 ### Strap eyelets
@@ -253,14 +262,14 @@ The **Viewfinder selector** asset is a circular element with an upper extrusion.
 ![The Grass for the scene. Uses a plane as its base and a particle system to render the blades of grass.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Grass.png)
 > The Grass.
 
-The **Grass** asset uses a [plane](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with a [particle](https://github.com/Ecanus/Crow/wiki/Glossary#particles) system to simulate grass. The Grass asset uses a particle system modifier and one material.
+The **Grass** asset uses a [plane](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with a [particle](https://github.com/Ecanus/Crow/wiki/Glossary#particles) system to simulate grass. The Grass asset contains a particle system modifier, and one material.
 
-The material for the Grass asset has two separate color ramps to simulate grass blown in the wind. The nodes and desired effects are as follows:
+The material for the Grass asset has two separate color ramps to simulate grass blown in the wind. The shader nodes of the Grass asset are animated are as follows:
 
-* [Keyframes](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) on the location of X and Y coordinates of a Noise texture, to replicate shadows on the grass.
-* Keyframes on the location of X coordinates of a Wave texture, to replicate waves of wind against the grass.
+* _Noise texture shader node:_ [keyframes](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) on the X and Y coordinates of the location attribute, to replicate shadows on the grass.
+* _Wave texture shader node:_ keyframes on the X coordinates of the location attribute, to replicate waves of wind against the grass.
 
-A **Turbulence** object sways the blades of the Grass asset in random directions. A [keyframe](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) is inserted on the rotation of the Y coordinate of the Turbulence object.
+A **Turbulence** object sways the blades of the Grass asset in random directions. Keyframes on the Y coordinate of the Turbulence object's rotation moves the object throughout the animated vignette.
 
 A **Wind** object sways the blades of the Grass asset in a specified direction.
 
@@ -292,16 +301,19 @@ The Portal_Mask material uses a cryptomatte node to render a Blender scene on to
 ![The Polaroid-based photo. Multiple copies of this asset are used in The Meadow scene.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Polaroid_Based_Photo.png)
 > The Polaroid-based photos.
 
-The **Polaroid-based photos** assets are flat, low-poly assets. These assets resemble Polaroid photographs. They use planes as their base,  have an [Array modifier](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) and contain one material.
+The **Polaroid-based photos** assets are flat, low-poly assets. These assets resemble Polaroid photographs. They use planes as their base,  have an [Array modifier](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) and contain two materials:
 
-The Meadow scene contains a stack of Polaroid-based photos to the side of the Fujifilm-based camera.
+* A material for the white border.
+* A material for the inner, blue square.
+
+The Meadow scene contains a stack of Polaroid-based photos beside the Fujifilm-based camera.
 
 ## Rocks
 
 ![The two Rock assets. The large one gives a base. The smaller one adds asymmetry to the composition.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Rocks.png)
 > The Rocks.
 
-The **Rocks** assets are large, spherical objects. They use subdivided cube primitives as their base. They have a [Subdivision modifier](https://github.com/Ecanus/Crow/wiki/Glossary#subdivision-modifier) and contain one material.
+The **Rocks** assets are large, chunky objects. They use subdivided cube primitives as their base. They have a [Subdivision modifier](https://github.com/Ecanus/Crow/wiki/Glossary#subdivision-modifier) and contain one material.
 
 ### Additional info
 
