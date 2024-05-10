@@ -27,7 +27,7 @@ This document is aimed at the following audiences:
 
 # Typeface
 
-![Picture of Typeface scene. In view is a numpad, cup of tea, pen, pencil, book and desk mat.](https://github.com/Ecanus/Crow/blob/0b9489790dd14526fb4ea4c82fe8db73efb03739/Images/Default_to_Us/Scene_Typeface/Typeface.png)
+![Picture of Typeface scene. In view is a numpad, cup of tea, pen, pencil, book and desk mat.](https://github.com/Ecanus/Crow/blob/901e54bcef5f172f9516cc99626a374bbc34a54c/Images/Default_to_Us/Scene_Typeface/Typeface.png)
 > Typeface scene.
 
 **_Typeface_** is a scene in an animated 3D vignette for _Default to Us'_ social media promotion. This scene appears in a vignette with the same name. 
