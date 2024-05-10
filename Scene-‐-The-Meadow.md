@@ -28,7 +28,7 @@ This document is aimed at the following audiences:
 # The Meadow
 
 ![Picture of The Meadow scene. Two large stones sit in the middle of a meadow. A camera and picture rest on the rocks.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/The_Meadow.png)
-> Screenshot of The Meadow scene.
+> The Meadow scene.
 
 **_The Meadow_** is a scene in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears in animated vignettes as the transitionary scene that houses the Picture portal.
 
@@ -52,7 +52,7 @@ _The Meadow_ contains 6 assets, listed as follows:
 ## Fujifilm-based camera
 
 ![The completed Fujifilm-based camera asset, based on a Fujifilm X100V camera.](https://github.com/Ecanus/Crow/blob/6b7fc646ee90ff461139fc123496dacb1cf9f511/Images/Default_to_Us/Scene_The_Meadow/Fujifilm_Based_Camera.png)
-> Screenshot of the completed Fujifilm-based camera.
+> The completed Fujifilm-based camera.
 
 The **Fujifilm-based camera** asset is low-poly rendition of a compact camera. It is based on older versions of the [Fujifilm X100V](https://fujifilm-x.com/en-ca/products/cameras/x100v/), and contains multiple sub-elements, listed as follows:
 
@@ -81,14 +81,14 @@ The **Fujifilm-based camera** asset is low-poly rendition of a compact camera. I
 ### Context buttons
 
 ![The Context buttons asset located on the back face of the camera asset.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Context_Buttons.png)
-> Screenshot of the Context Buttons, highlighted in orange.
+> The Context Buttons, highlighted in orange.
 
 The **Context buttons** asset is a small panel on the back face of the camera. It uses a cube primitive as its base, has no modifiers, and contains one material.
 
 ### Exposure compensation dial
 
 ![The Exposure compensation dial and its knurling on the top right part of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Exposure_Compensation_Dial.png)
-> Screenshot of the Exposure compensation dial and the Exposure compensation dial knurling, highlighted in orange.
+> The Exposure compensation dial, highlighted in orange. With the Exposure compensation dial knurling around it.
 
 The **Exposure compensation dial** asset is a wheel-like element on the top right part of the camera. It uses a cylinder primitive as its base. It has no modifiers and contains one material.
 
@@ -103,7 +103,7 @@ The Exposure compensation dial knurling combines two [Array modifiers](https://g
 ### Exposure compensation dial notch
 
 ![The Exposure compensation dial notch on the top right of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Exposure_Compensation_Dial_Notch.png)
-> Screenshot of the Exposure compensation dial notch, highlighted in orange.
+> The Exposure compensation dial notch, highlighted in orange.
 
 The **Exposure compensation dial notch** asset is a small, box-shaped element adjacent to the Exposure compensation dial. It uses a cube primitive as its base. It has no modifiers and contains two materials:
 
@@ -113,14 +113,14 @@ The **Exposure compensation dial notch** asset is a small, box-shaped element ad
 ### FN button
 
 ![The FN button on the top right part of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/FN_Button.png)
-> Screenshot of the FN button, highlighted in orange.
+> The FN button, highlighted in orange.
 
 The **FN button** asset is a cylindrical button on the top right of the camera. It uses a cylinder primitive as its base. It has no modifiers and contains one material.
 
 ### Hot shoe
 
 ![The Hot shoe of the camera, located on the top middle part of the asset.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Hot_Shoe.png)
-> Screenshot of the camera Hot shoe, highlighted in dark and light orange.
+> The camera Hot shoe, highlighted in dark and light orange.
 
 The **Hot shoe** asset is box-shaped slot on top of the camera. It uses a cube primitive as its base. It has a [Solidify modifier](https://github.com/Ecanus/Crow/wiki/Glossary#solidify-modifier) and contains one material.
 
@@ -143,7 +143,7 @@ The **Indicator lamp** asset is a small, circular element on the back face of th
 ### LCD monitor
 
 ![The LCD Monitor on the back face of the camera asset. It sits in the center of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/LCD_Monitor.png)
-> The LCD monitor.
+> The LCD monitor, highlighted in orange.
 
 The **LCD monitor** asset is a large, rectangular element on the back face of the camera. It is made from a cube primitive. It uses no modifiers and contains two materials:
 
@@ -153,7 +153,7 @@ The **LCD monitor** asset is a large, rectangular element on the back face of th
 ### Lens
 
 ![The lens for the camera asset, on the front of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Lens.png)
-> The camera lens.
+> The camera lens, highlighted in orange.
 
 The **Lens** asset is a cylindrical extrusion on the front face of the camera. It uses a cylinder primitive as its base. The Lens asset uses no modifiers and contains three materials:
 
@@ -172,7 +172,7 @@ Both the Aperture ring knurling and Focus ring knurling use a cube-primitive as 
 
 ### Main body
 
-![The main body asset. The base of the Fujifilm-based camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Main_Body.png)
+![The main body asset. It is the base of the entire Fujifilm-based camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Main_Body.png)
 > The Main body of the camera.
 
 The **Main body** asset is the largest sub-element of the Fujifilm-based camera. It is a box-like object made from a cube primitive. It uses no modifiers and contains six materials:
@@ -193,13 +193,15 @@ The **Selector buttons** asset is a group of four circular elements. The Selecto
 
 ### Shutter button
 
-> Caption: Picture of Shutter button.
+![The Shutter button asset on the top right corner of the camera. The button sits towards the front of the button layout.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Shutter_Button.png)
+> The Shutter button, highlighted in orange.
 
 The **Shutter button** asset is a cylindrical button on the top right of the camera. It uses a cylinder primitive as its base. It has no modifier and contains one material.
 
 ### Shutter speed dial
 
-> Caption: Picture of Shutter speed dial
+![The Shutter speed dial on the top right corner of the camera. The dial is the largest asset on the top right corner of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Shutter_Speed_Dial.png)
+> The Shutter speed dial, highlighted in orange.
 
 The **Shutter speed dial** asset is a cylindrical wheel on the top right part of the camera. It uses a cylinder primitive as its base. The Shutter speed dial has no modifiers and contains one material.
 
@@ -211,13 +213,15 @@ The Shutter speed dial knurling is made from a cube primitive. The cube is resha
 
 ### Strap eyelets
 
-> Caption: Picture of Strap eyelet.
+![Two strap eyelets sit on either side of the camera, on the top half of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Strap_Eyelet.png)
+> The camera Strap eyelets, highlighted in dark orange and light orange.
 
 The **Strap eyelet** asset is a ring-like projection on either side of the camera. There are two Strap eyelet assets in the Fujifilm-based camera. Neither Strap eyelet uses a modifier. Both Strap Eyelet assets contain one material.
 
 ### Viewfinder selector
 
-> Caption: Picture of Viewfinder selector
+![The Viewfinder selector asset sits on the front face of the camera, near the top of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Viewfinder_Selector.png)
+> The Viewfinder selector, highlighted in orange.
 
 The **Viewfinder selector** asset is a circular element with an upper extrusion. The Viewfinder selector sits on the front face of the camera. It uses no modifiers and contains three materials:
 
@@ -227,7 +231,8 @@ The **Viewfinder selector** asset is a circular element with an upper extrusion.
 
 ## Clouds
 
-> Caption: Picture of Clouds.
+![The Clouds assets. They use planes as their base and shaders to emulate cloud effects.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Clouds.png)
+> The Clouds. Three planes in total.
 
 The **Clouds** asset uses [planes](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with [shader](https://github.com/Ecanus/Crow/wiki/Glossary#shaders) nodes to render and simulate cumulus cloud effects. It has no modifier and contains one material.
 
