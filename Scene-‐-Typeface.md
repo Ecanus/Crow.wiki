@@ -27,7 +27,8 @@ This document is aimed at the following audiences:
 
 # Typeface
 
-> Caption: Picture of Typeface.
+![Picture of Typeface scene. In view is a numpad, cup of tea, pen, pencil, book and desk mat.](https://github.com/Ecanus/Crow/blob/0b9489790dd14526fb4ea4c82fe8db73efb03739/Images/Default_to_Us/Scene_Typeface/Typeface.png)
+> Typeface scene.
 
 **_Typeface_** is a scene in an animated 3D vignette for _Default to Us'_ social media promotion. This scene appears in a vignette with the same name. 
 
@@ -55,7 +56,8 @@ _Typeface_ contains 10 assets, listed as follows:
 
 ## Book
 
-> Caption: Picture of Book.
+![The Book asset. A render of an open book with one page being turned.](https://github.com/Ecanus/Crow/blob/0b9489790dd14526fb4ea4c82fe8db73efb03739/Images/Default_to_Us/Scene_Typeface/Book.png)
+> The Book.
 
 The **Book** asset is a low-poly object rendered as an open book. It contains four sub-elements, listed as follows:
 
@@ -70,8 +72,6 @@ The **Book** asset is a low-poly object rendered as an open book. It contains fo
 
 ### Base pages
 
-> Caption: Picture of Base pages.
-
 The **Base pages** asset is a box-like object resembling multiple pages in a book. It uses a cube primitive as its base. It has one material, and three modifiers. The modifiers are as follows:
 
 1. [Mirror](https://github.com/Ecanus/Crow/wiki/Glossary#mirror-modifier) modifier
@@ -80,19 +80,13 @@ The **Base pages** asset is a box-like object resembling multiple pages in a boo
 
 ### Binding
 
-> Caption: Picture of Binding.
-
 The **Binding** asset is a rectangular object resembling a book binding. It uses a cube primitive as its base. It has no modifiers and contains one material.
 
 ### Book cover
 
-> Caption: Picture of Book cover.
-
 The **Book cover** asset is a rectangular object in the shape of a book cover. It uses a cube primitive as its base, has no modifiers, and contains one material.
 
 ### Page
-
-> Caption: Picture of Page.
 
 The **Page** asset is a rectangular object resembling a turned page in a book. It uses a cube primitive as its base. It contains one material and has two modifiers. The modifiers are as follows:
 
@@ -101,13 +95,15 @@ The **Page** asset is a rectangular object resembling a turned page in a book. I
 
 ## Coaster
 
-> Caption: Picture of Coaster.
+![The coaster asset. A disk-like object.](https://github.com/Ecanus/Crow/blob/0b9489790dd14526fb4ea4c82fe8db73efb03739/Images/Default_to_Us/Scene_Typeface/Coaster.png)
+> The Coaster.
 
-The **Coaster** asset is a disc-like object. It uses a circle as its base. It has no modifiers and contains one material.
+The **Coaster** asset is a disk-like object. It uses a circle as its base. It has no modifiers and contains one material.
 
 ## Desk
 
-> Caption: Picture of Desk.
+![The Desk asset. A hanging desk mounted to the wall of the room in the Typeface scene.](https://github.com/Ecanus/Crow/blob/0b9489790dd14526fb4ea4c82fe8db73efb03739/Images/Default_to_Us/Scene_Typeface/Desk.png)
+> The Desk.
 
 The **Desk** asset is a box-like object with braces beneath it. It uses a cube as its base. It has no modifiers, and contains one material.
 
@@ -116,6 +112,9 @@ The **Desk** asset is a box-like object with braces beneath it. It uses a cube a
 * [Procedural Wood Material by Lachlan Sarv](https://www.youtube.com/watch?v=jDEijCwz6to&ab_channel=LachlanSarv)
 
 ## Desk mat
+
+![The Desk mat asset. A large mousepad-based element for the Typeface scene.](https://github.com/Ecanus/Crow/blob/0b9489790dd14526fb4ea4c82fe8db73efb03739/Images/Default_to_Us/Scene_Typeface/Desk_Mat.png)
+> The Desk mat.
 
 The **Desk mat** asset is a flat, rectangular object placed on the Desk asset. The Desk mat asset uses a cube as its base. It has four materials and uses a [Solidify modifier](https://github.com/Ecanus/Crow/wiki/Glossary#solidify-modifier). The materials are as follows:
 
@@ -126,7 +125,8 @@ The **Desk mat** asset is a flat, rectangular object placed on the Desk asset. T
 
 ## Fountain pen
 
-> Caption: Picture of Fountain pen.
+![The Fountain pen asset and pen cover. This object sits on the Desk asset in the Typeface scene.](https://github.com/Ecanus/Crow/blob/0b9489790dd14526fb4ea4c82fe8db73efb03739/Images/Default_to_Us/Scene_Typeface/Fountain_Pen.png)
+> The Fountain pen.
 
 The **Fountain pen** asset is a cylindrical object resembling a fountain pen. It contains three sub-elements, listed as follows:
 
@@ -154,7 +154,8 @@ The **Pen nib** is a diamond-shaped object appended to the Pen body asset. It us
 
 ## Mechanical pencil
 
-> Caption: Picture of Mechanical pencil.
+![The Mechanical pencil asset. This object sits on the Desk asset in the Typeface scene.](https://github.com/Ecanus/Crow/blob/0b9489790dd14526fb4ea4c82fe8db73efb03739/Images/Default_to_Us/Scene_Typeface/Mechanical_Pencil.png)
+> The Mechanical pencil.
 
 The **Mechanical pencil** asset is a cylindrical object modelled in the shape of a mechanical pencil. It uses a cube as its base. It has no modifiers and contains two materials. The materials are as follows:
 
@@ -163,7 +164,8 @@ The **Mechanical pencil** asset is a cylindrical object modelled in the shape of
 
 ## Numpad
 
-> Caption: Picture of Numpad.
+![The Numpad asset. It sits on the Desk asset. It uses text assets during the animation vignette.](https://github.com/Ecanus/Crow/blob/0b9489790dd14526fb4ea4c82fe8db73efb03739/Images/Default_to_Us/Scene_Typeface/Numpad.png)
+> The Numpad.
 
 The **Numpad** asset is a box-like object resembling a numeric keypad. It contains four sub-elements, listed as follows:
 
@@ -204,7 +206,8 @@ The **Numpad text** asset is a collection of text objects in Blender. Each text 
 
 ## Room
 
-> Caption: Picture of Room.
+![The Room asset where the Typeface scene takes place.](https://github.com/Ecanus/Crow/blob/0b9489790dd14526fb4ea4c82fe8db73efb03739/Images/Default_to_Us/Scene_Typeface/Room.png)
+> The Room.
 
 The **Room** asset is the approximation of a bedroom, used as the main setting for the Typeface scene. It uses a plane as its base. It has two faces joined at ninety-degrees. One face represents the wall; the other face represents the floor. The Room asset has no modifier and contains three materials. The three materials are as follows:
 
@@ -214,7 +217,8 @@ The **Room** asset is the approximation of a bedroom, used as the main setting f
 
 ## Stool
 
-> Caption: Picture of Stool.
+![The Stool asset. It stands beneath the Table asset in the Typeface scene.](https://github.com/Ecanus/Crow/blob/0b9489790dd14526fb4ea4c82fe8db73efb03739/Images/Default_to_Us/Scene_Typeface/Stool.png)
+> The Stool.
 
 The **Stool** asset is an object based on a sitting stool. It contains three sub-elements, listed as follows:
 
@@ -228,7 +232,7 @@ The **Stool cushion** asset is a cylindrical object place on the Stool legs asse
 
 ### Stool cushion buttons
 
-The **Stool cushion buttons** asset is group of disc-like objects place on the Stool cushion asset. The Stool cushion button asset uses a cube as its base. It has no modifier and uses one material.
+The **Stool cushion buttons** asset is group of disk-like objects place on the Stool cushion asset. The Stool cushion button asset uses a cube as its base. It has no modifier and uses one material.
 
 ### Stool legs
 
@@ -236,7 +240,8 @@ The **Stool legs** asset is a conjoined unit of four box-like objects. It stands
 
 ## Teacup
 
-> Caption: Picture of Teacup.
+![The Tea asset. It sits on the Desk asset in the Typeface scene. Steam animates above the Tea.](https://github.com/Ecanus/Crow/blob/0b9489790dd14526fb4ea4c82fe8db73efb03739/Images/Default_to_Us/Scene_Typeface/Tea.png)
+> The Teacup.
 
 The **Teacup** asset is a cylindrical object rendering a cup. It uses a circle as its base. It has a [Subdivision modifier](https://github.com/Ecanus/Crow/wiki/Glossary#subdivision-surface-modifier), and contains one material. The Teacup asset contains two other sub-elements, listed as follows:
 
