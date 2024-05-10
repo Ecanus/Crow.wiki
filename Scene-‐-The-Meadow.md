@@ -2,7 +2,7 @@
 
 This document lists the designs of all assets used in the scene _The Meadow_ for _Default to Us_' social media posts. This document is not a tutorial, and assumes basic competence in Blender.
 
-The information in this page is aimed at the following audiences:
+for readers with the following knowledge:
 
 * Readers familiar with [Blender](https://www.blender.org/), or other 3D software.
 
@@ -30,7 +30,7 @@ The information in this page is aimed at the following audiences:
 ![Picture of The Meadow scene. Two large stones sit in the middle of a meadow. A camera and picture rest on the rocks.](https://github.com/Ecanus/Crow/blob/901e54bcef5f172f9516cc99626a374bbc34a54c/Images/Default_to_Us/Scene_The_Meadow/The_Meadow.png)
 > The Meadow scene.
 
-**_The Meadow_** is a scene used in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears towards the end of animated vignettes as both a transitionary scene and establishing shot.
+**_The Meadow_** is a scene used in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears towards the end of animated vignettes as both a transitionary scene and an establishing shot.
 
 ## Additional info
 
@@ -54,7 +54,7 @@ _The Meadow_ contains 6 assets, listed as follows:
 ![The Clouds assets. They use planes as their base and shaders to emulate cloud effects.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Clouds.png)
 > The Clouds.
 
-The **Clouds** asset uses [planes](https://github.com/Ecanus/Crow/wiki/Glossary#plane) and [shader](https://github.com/Ecanus/Crow/wiki/Glossary#shaders) nodes to render and simulate cumulus cloud effects. This asset has no modifier and contains one material.
+The **Clouds** asset uses both [planes](https://github.com/Ecanus/Crow/wiki/Glossary#plane) and [shader](https://github.com/Ecanus/Crow/wiki/Glossary#shaders) nodes to render and simulate cumulus cloud effects. This asset has no modifier and contains one material.
 
 The shader for the Clouds asset includes the following shader nodes:
 
