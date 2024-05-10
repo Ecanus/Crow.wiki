@@ -2,9 +2,9 @@
 
 This document describes the narrative-based project, _Default to Us_. This document explains the services of the project, as well as how social media posts are designed to promote the project. This document does not cover any business or marketing information.
 
-This document is aimed at the following audiences:
+This page assumes the following knowledge:
 
-* Readers familiar with _Default to Us_ social media posts.
+* Familiarity with _Default to Us_ social media posts.
 
 
 ## Table of contents
