@@ -18,8 +18,8 @@ This document is aimed at the following audiences:
 
 * [Assets](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-The-Meadow#assets)
 
-  * [Fujifilm-based camera](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-The-Meadow/#fujifilm-based-camera)
   * [Clouds](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-The-Meadow/#clouds)
+  * [Fujifilm-based camera](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-The-Meadow/#fujifilm-based-camera)
   * [Grass](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-The-Meadow#grass)
   * [Picture portal](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-The-Meadow#picture-portal)
   * [Polaroid-based photos](https://github.com/Ecanus/Crow/wiki/Scene-%E2%80%90-The-Meadow#polaroid-based-photos)
@@ -42,12 +42,31 @@ An **asset** is an object, particle, or any other 2D/3D element in a Blender sce
 
 _The Meadow_ contains 6 assets, listed as follows:
 
-* Fujifilm-based camera
 * Clouds
+* Fujifilm-based camera
 * Grass
 * Picture portal
 * Polaroid-based photos
 * Rocks
+
+## Clouds
+
+![The Clouds assets. They use planes as their base and shaders to emulate cloud effects.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Clouds.png)
+> The Clouds.
+
+The **Clouds** asset uses [planes](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with [shader](https://github.com/Ecanus/Crow/wiki/Glossary#shaders) nodes to render and simulate cumulus cloud effects. It has no modifier and contains one material.
+
+The shader for the Clouds asset includes the following nodes:
+
+* Noise texture
+* Voronoi texture
+* Gradient texture
+
+[Keyframes](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) are inserted on the rotation of the X and Y coordinates of Voronoi textures to simulate the movement of clouds.
+
+### Additional info
+
+* [Clouds Tutorial by Kristof Dedene](https://www.youtube.com/watch?v=ZwhK51dSSbk&ab_channel=KristofDedene)
 
 ## Fujifilm-based camera
 
@@ -229,36 +248,16 @@ The **Viewfinder selector** asset is a circular element with an upper extrusion.
 * One material for the inner circular face.
 * One material for the indent of the upper extrusion.
 
-## Clouds
-
-![The Clouds assets. They use planes as their base and shaders to emulate cloud effects.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Clouds.png)
-> The Clouds. Three planes in total.
-
-The **Clouds** asset uses [planes](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with [shader](https://github.com/Ecanus/Crow/wiki/Glossary#shaders) nodes to render and simulate cumulus cloud effects. It has no modifier and contains one material.
-
-The shader for the Clouds asset includes the following nodes:
-
-* Noise texture
-* Voronoi texture
-* Gradient texture
-
-[Keyframes](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) are inserted on the rotation of the X and Y coordinates of Voronoi textures to simulate the movement of clouds.
-
-The Meadow scene contains three Cloud assets.
-
-### Additional info
-
-* [Clouds Tutorial by Kristof Dedene](https://www.youtube.com/watch?v=ZwhK51dSSbk&ab_channel=KristofDedene)
-
 ## Grass
 
-> Caption: Picture of Grass.
+![The Grass for the scene. Uses a plane as its base and a particle system to render the blades of grass.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Grass.png)
+> The Grass.
 
 The **Grass** asset uses a [plane](https://github.com/Ecanus/Crow/wiki/Glossary#plane) with a [particle](https://github.com/Ecanus/Crow/wiki/Glossary#particles) system to simulate grass. The Grass asset uses a particle system modifier and one material.
 
 The material for the Grass asset has two separate color ramps to simulate grass blown in the wind. The nodes and desired effects are as follows:
 
-* Keyframes on the location of X and Y coordinates of a Noise texture, to replicate shadows on the grass.
+* [Keyframes](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) on the location of X and Y coordinates of a Noise texture, to replicate shadows on the grass.
 * Keyframes on the location of X coordinates of a Wave texture, to replicate waves of wind against the grass.
 
 A **Turbulence** object sways the blades of the Grass asset in random directions. A [keyframe](https://github.com/Ecanus/Crow/wiki/Glossary#keyframe) is inserted on the rotation of the Y coordinate of the Turbulence object.
@@ -271,7 +270,8 @@ A **Wind** object sways the blades of the Grass asset in a specified direction.
 
 ## Picture portal
 
-> Caption: Picture of the Picture portal.
+![The Picture portal asset is the focal-point of The Meadow scene.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Picture_Portal.png)
+> The Picture portal.
 
 The **Picture portal** is a flat, low-poly asset. It resembles a Polaroid photograph. The Picture portal asset is made from a plane, uses no modifiers and contains two materials:
 
@@ -289,7 +289,8 @@ The Portal_Mask material uses a cryptomatte node to render a Blender scene on to
 
 ## Polaroid-based photos
 
-> Caption: Picture of Polaroid-based photos.
+![The Polaroid-based photo. Multiple copies of this asset are used in The Meadow scene.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Polaroid_Based_Photo.png)
+> The Polaroid-based photos.
 
 The **Polaroid-based photos** assets are flat, low-poly assets. These assets resemble Polaroid photographs. They use planes as their base,  have an [Array modifier](https://github.com/Ecanus/Crow/wiki/Glossary#array-modifier) and contain one material.
 
@@ -297,7 +298,8 @@ The Meadow scene contains a stack of Polaroid-based photos to the side of the Fu
 
 ## Rocks
 
-> Caption: Picture of Rocks.
+![The two Rock assets. The large one gives a base. The smaller one adds asymmetry to the composition.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Rocks.png)
+> The Rocks.
 
 The **Rocks** assets are large, spherical objects. They use subdivided cube primitives as their base. They have a [Subdivision modifier](https://github.com/Ecanus/Crow/wiki/Glossary#subdivision-modifier) and contain one material.
 
