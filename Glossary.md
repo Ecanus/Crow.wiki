@@ -44,7 +44,7 @@ The connection of two [vertices](https://github.com/Ecanus/Crow/wiki/Glossary#ve
 
 ### Edit mode
 
-A workspace in Blender that allows for the modification of [meshes](https://github.com/Ecanus/Crow/wiki/Glossary/#mesh) of an object.
+A predefined user interface layout in Blender that allows for the modification of [meshes](https://github.com/Ecanus/Crow/wiki/Glossary/#mesh) of an object.
 
 ### Editor
 
@@ -94,11 +94,11 @@ Modifiers are operations on an object that modify it in non-destructive ways, wi
 
 ### Object mode
 
-A workspace in Blender that allows for transforming an object along any axis.
+A predefined user interface layout in Blender that allows for transforming an object along any axis.
 
 ### Object modes
 
-Different workspaces in Blender that allow editing various aspects of an object.
+Different predefined user interface layouts in Blender that allow editing various aspects of an object.
 
 ### Object origin
 
