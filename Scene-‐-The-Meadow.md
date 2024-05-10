@@ -52,7 +52,7 @@ _The Meadow_ contains 6 assets, listed as follows:
 
 ## Fujifilm-based camera
 
-![The completed Fujifilm-based camera asset.](Images/Default_to_Us/Scene_The_Meadow/Fujifilm_Based_Camera.png)
+![The completed Fujifilm-based camera asset.](https://github.com/Ecanus/Crow/blob/6b7fc646ee90ff461139fc123496dacb1cf9f511/Images/Default_to_Us/Scene_The_Meadow/Fujifilm_Based_Camera.png)
 > Caption: The completed Fujifilm-based camera.
 
 The **Fujifilm-based camera** asset is low-poly rendition of a compact camera. It is based on older versions of the [Fujifilm X100V](https://fujifilm-x.com/en-ca/products/cameras/x100v/), and contains multiple sub-elements, listed as follows:
