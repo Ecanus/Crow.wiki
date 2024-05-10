@@ -2,11 +2,11 @@
 
 This document lists the designs of all assets used in the scene _Typeface_ for _Default to Us_' social media posts. This document is not a tutorial, and assumes basic competence in Blender.
 
-This document is aimed at the following audiences:
+This page assumes the following knowledge:
 
-* Readers familiar with [Blender](https://www.blender.org/), or other 3D software.
+* Familiarity with [Blender](https://www.blender.org/), or other 3D software.
 
-* Readers familiar with [Default to Us](https://github.com/Ecanus/Crow/wiki/Default-to-Us) social media posts.
+* Familiarity with [Default to Us](https://github.com/Ecanus/Crow/wiki/Default-to-Us) social media posts.
 
 ## Table of contents
 
@@ -34,8 +34,8 @@ This document is aimed at the following audiences:
 
 Below are the specifications for this scene:
 
-* Total length (frames): _1440 frames_
-* Total length (seconds): _48 seconds_
+* _Total length (frames)_: 1440 frames
+* _Total length (seconds)_: 48 seconds
 
 # Assets
 
@@ -70,13 +70,15 @@ The **Book** asset is a low-poly object rendered as an open book. It contains fo
 
 * [How to make a book by CBaileyFilm](https://www.youtube.com/watch?v=MWmFUOllWN8&t=723s&ab_channel=CBaileyFilm)
 
+---
+
 ### Base pages
 
 The **Base pages** asset is a box-like object resembling multiple pages in a book. It uses a cube primitive as its base. It has one material, and three modifiers. The modifiers are as follows:
 
-1. [Mirror](https://github.com/Ecanus/Crow/wiki/Glossary#mirror-modifier) modifier
-2. [Bevel](https://github.com/Ecanus/Crow/wiki/Glossary#bevel-modifier) modifier
-3. [Subdivision](https://github.com/Ecanus/Crow/wiki/Glossary#subdivision-modifier) modifier
+1. [Mirror modifier](https://github.com/Ecanus/Crow/wiki/Glossary#mirror-modifier)
+2. [Bevel modifier](https://github.com/Ecanus/Crow/wiki/Glossary#bevel-modifier)
+3. [Subdivision modifier](https://github.com/Ecanus/Crow/wiki/Glossary#subdivision-modifier)
 
 ### Binding
 
@@ -90,8 +92,8 @@ The **Book cover** asset is a rectangular object in the shape of a book cover. I
 
 The **Page** asset is a rectangular object resembling a turned page in a book. It uses a cube primitive as its base. It contains one material and has two modifiers. The modifiers are as follows:
 
-1. [Subdivision](https://github.com/Ecanus/Crow/wiki/Glossary#subdivision-modifier) modifier
-2. [Solidify](https://github.com/Ecanus/Crow/wiki/Glossary#solidify-modifier) modifier
+1. [Subdivision modifier](https://github.com/Ecanus/Crow/wiki/Glossary#subdivision-modifier)
+2. [Solidify modifier](https://github.com/Ecanus/Crow/wiki/Glossary#solidify-modifier)
 
 ## Coaster
 
@@ -136,16 +138,16 @@ The **Fountain pen** asset is a cylindrical object resembling a fountain pen. It
 
 ### Pen body
 
-The **Pen body** asset is a baton-like object shaped like the body of a fountain pen. It uses a cube as its base. It has no modifiers and contains two materials. The materials are as follows:
+The **Pen body** asset is a baton-like object in the shape of the body of a fountain pen. It uses a cube as its base. It has no modifiers and contains two materials. The materials are as follows:
 
 * A black material for the main body.
 * A gold material for the highlights.
 
 ### Pen cover
 
-The **Pen cover** is a cylindrical object placed beside the Pen body asset. The Pen cover asset uses a cube as its base, has no modifiers, and contains two materials. The materials are:
+The **Pen cover** is a cylindrical object placed beside the Pen body asset. The Pen cover asset uses a cube as its base, has no modifiers, and contains two materials. The materials are as follows:
 
-* A black material for the main Pen Cover.
+* A black material for the main Pen cover.
 * A gold material for the highlights.
 
 ### Pen nib
@@ -178,9 +180,11 @@ The **Numpad** asset is a box-like object resembling a numeric keypad. It contai
 
 * [Keyframing string of text object (BlenderArtists.org)](https://blenderartists.org/t/keyframing-string-of-text-object/1356227/10)
 
+---
+
 ### Numpad body
 
-The **Numpad body** the largest part of the Numpad asset. It is a box-like object with a cube as its base. It has no modifiers and uses two materials. The two materials are as follows:
+The **Numpad body** is the largest part of the Numpad asset. It is a box-like object with a cube as its base. It has no modifiers and uses two materials. The two materials are as follows:
 
 * A green material for the main body.
 * A black material for the interior of indents.
@@ -213,7 +217,7 @@ The **Room** asset is the approximation of a bedroom, used as the main setting f
 
 * One material for the floor.
 * One material for the wall.
-* On material for the wall baseboard.
+* One material for the wall's baseboard.
 
 ## Stool
 
@@ -228,11 +232,11 @@ The **Stool** asset is an object based on a sitting stool. It contains three sub
 
 ### Stool cushion
 
-The **Stool cushion** asset is a cylindrical object place on the Stool legs asset. The Stool cushion asset uses a cube as its base. It has no modifier and uses one material.
+The **Stool cushion** asset is a cylindrical object placed on top of the Stool legs asset. The Stool cushion asset uses a cube as its base. It has no modifier and uses one material.
 
 ### Stool cushion buttons
 
-The **Stool cushion buttons** asset is group of disk-like objects place on the Stool cushion asset. The Stool cushion button asset uses a cube as its base. It has no modifier and uses one material.
+The **Stool cushion buttons** asset is a group of disk-like objects placed on top of the Stool cushion asset. The Stool cushion buttons asset uses a cube as its base. It has no modifier and uses one material.
 
 ### Stool legs
 
@@ -253,10 +257,16 @@ The **Teacup** asset is a cylindrical object rendering a cup. It uses a circle a
 * [Anime Style Shader by Mario Liang](https://www.youtube.com/watch?v=0XWP4K0GwK0&ab_channel=MarioLiang)
 * [Simple Steam Animation by Fox Den](https://www.youtube.com/watch?v=Xn2o0TUiIpg&ab_channel=FoxDen)
 
+---
+
 ### Tea
 
 The **Tea** asset is a flat object within the Teacup asset. The Tea asset uses a circle as its base. It has no modifier and contains one material.
 
 ### Steam
 
-The **Steam** asset is a flat object above the Teacup asset. The Steam asset uses a plane as a base. It has one material, and renders steam effects using shader nodes. It has one Geometry Node modifier to subdivide the mesh. The subdivision prevents deformation of the steam effects when the Steam asset is scaled.
+The **Steam** asset is a flat object above the Teacup asset. It uses a plane as its base. It has one material, and renders steam effects using shader nodes. 
+
+A keyframe on a vector manipulates the noise texture of the Steam asset to simulate movement.
+
+The Steam asset has one Geometry Node modifier to subdivide its mesh. The subdivision prevents deformation of the steam effects when the Steam asset is scaled.
