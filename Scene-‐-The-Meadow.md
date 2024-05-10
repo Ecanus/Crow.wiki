@@ -27,7 +27,8 @@ This document is aimed at the following audiences:
 
 # The Meadow
 
-> Caption: Picture of The Meadow.
+![Picture of The Meadow scene. Two large stones sit in the middle of a meadow. A camera and picture rest on the rocks.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/The_Meadow.png)
+> Screenshot of The Meadow scene.
 
 **_The Meadow_** is a scene in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears in animated vignettes as the transitionary scene that houses the Picture portal.
 
@@ -50,8 +51,8 @@ _The Meadow_ contains 6 assets, listed as follows:
 
 ## Fujifilm-based camera
 
-![The completed Fujifilm-based camera asset.](https://github.com/Ecanus/Crow/blob/6b7fc646ee90ff461139fc123496dacb1cf9f511/Images/Default_to_Us/Scene_The_Meadow/Fujifilm_Based_Camera.png)
-> Caption: The completed Fujifilm-based camera.
+![The completed Fujifilm-based camera asset, based on a Fujifilm X100V camera.](https://github.com/Ecanus/Crow/blob/6b7fc646ee90ff461139fc123496dacb1cf9f511/Images/Default_to_Us/Scene_The_Meadow/Fujifilm_Based_Camera.png)
+> Screenshot of the completed Fujifilm-based camera.
 
 The **Fujifilm-based camera** asset is low-poly rendition of a compact camera. It is based on older versions of the [Fujifilm X100V](https://fujifilm-x.com/en-ca/products/cameras/x100v/), and contains multiple sub-elements, listed as follows:
 
@@ -79,13 +80,15 @@ The **Fujifilm-based camera** asset is low-poly rendition of a compact camera. I
 
 ### Context buttons
 
-> Caption: Picture of Context Buttons.
+![The Context buttons asset located on the back face of the camera asset.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Context_Buttons.png)
+> Screenshot of the Context Buttons, highlighted in orange.
 
 The **Context buttons** asset is a small panel on the back face of the camera. It uses a cube primitive as its base, has no modifiers, and contains one material.
 
 ### Exposure compensation dial
 
-> Caption: Picture of the Exposure compensation dial and the Exposure compensation dial knurling.
+![The Exposure compensation dial and its knurling on the top right part of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Exposure_Compensation_Dial.png)
+> Screenshot of the Exposure compensation dial and the Exposure compensation dial knurling, highlighted in orange.
 
 The **Exposure compensation dial** asset is a wheel-like element on the top right part of the camera. It uses a cylinder primitive as its base. It has no modifiers and contains one material.
 
@@ -99,7 +102,8 @@ The Exposure compensation dial knurling combines two [Array modifiers](https://g
 
 ### Exposure compensation dial notch
 
-> Caption: Picture of the Exposure compensation dial notch.
+![The Exposure compensation dial notch on the top right of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Exposure_Compensation_Dial_Notch.png)
+> Screenshot of the Exposure compensation dial notch, highlighted in orange.
 
 The **Exposure compensation dial notch** asset is a small, box-shaped element adjacent to the Exposure compensation dial. It uses a cube primitive as its base. It has no modifiers and contains two materials:
 
@@ -108,13 +112,15 @@ The **Exposure compensation dial notch** asset is a small, box-shaped element ad
 
 ### FN button
 
-> Caption: Picture of the FN button.
+![The FN button on the top right part of the camera.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/FN_Button.png)
+> Screenshot of the FN button, highlighted in orange.
 
 The **FN button** asset is a cylindrical button on the top right of the camera. It uses a cylinder primitive as its base. It has no modifiers and contains one material.
 
 ### Hot shoe
 
-> Caption: Picture of the camera Hot shoe.
+![The Hot shoe of the camera, located on the top middle part of the asset.](https://github.com/Ecanus/Crow/blob/6c94f83834a489d1359ca2286da3c168e9e864ec/Images/Default_to_Us/Scene_The_Meadow/Hot_Shoe.png)
+> Screenshot of the camera Hot shoe, highlighted in dark and light orange.
 
 The **Hot shoe** asset is box-shaped slot on top of the camera. It uses a cube primitive as its base. It has a [Solidify modifier](https://github.com/Ecanus/Crow/wiki/Glossary#solidify-modifier) and contains one material.
 
