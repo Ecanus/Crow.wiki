@@ -1,3 +1,5 @@
+**To Revise**
+
 ## Keyboard
 
 * _G_: Lowercase g; Same for all other letters
