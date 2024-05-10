@@ -2,13 +2,13 @@
 
 This document covers a subset of Blender hotkeys used for developing social media posts for _Default to Us_. Not all Blender hotkeys are covered, only those regularly used during development.
 
-This document is aimed at the following audiences:
+This page assumes the following knowledge:
 
-* Readers familiar with Blender, or other 3D software.
+* Familiarity with Blender, or other 3D software.
 
-* Readers familiar with [hotkeys](https://github.com/Ecanus/Crow/wiki/Glossary#hotkey) in Blender.
+* Familiarity with [hotkeys](https://github.com/Ecanus/Crow/wiki/Glossary#hotkey) in Blender.
 
-* Readers familiar with [editors](https://github.com/Ecanus/Crow/wiki/Glossary#editor) in Blender.
+* Familiarity with [editors](https://github.com/Ecanus/Crow/wiki/Glossary#editor) in Blender.
 
 ## List of hotkeys
 
