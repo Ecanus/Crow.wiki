@@ -27,7 +27,7 @@ This document is aimed at the following audiences:
 
 # The Meadow
 
-![Picture of The Meadow scene. Two large stones sit in the middle of a meadow. A camera and picture rest on the rocks.](https://github.com/Ecanus/Crow/blob/0b9489790dd14526fb4ea4c82fe8db73efb03739/Images/Default_to_Us/Scene_The_Meadow/The_Meadow.png)
+![Picture of The Meadow scene. Two large stones sit in the middle of a meadow. A camera and picture rest on the rocks.](https://github.com/Ecanus/Crow/blob/901e54bcef5f172f9516cc99626a374bbc34a54c/Images/Default_to_Us/Scene_The_Meadow/The_Meadow.png)
 > The Meadow scene.
 
 **_The Meadow_** is a scene in animated 3D vignettes for _Default to Us'_ social media promotion. _The Meadow_ appears in animated vignettes as the transitionary scene that houses the Picture portal.
