@@ -17,8 +17,8 @@ This page assumes the following knowledge:
 * [The 3D Viewport editor](https://github.com/Ecanus/Crow/wiki/3D-Viewport-Hotkeys/#the-3d-viewport-editor)
 
 * [Hotkeys](https://github.com/Ecanus/Crow/wiki/3D-Viewport-Hotkeys/#hotkeys)
-  * [3D cursor](https://github.com/Ecanus/Crow/wiki/Hotkeys/#3d-cursor)
-  * [Apply](https://github.com/Ecanus/Crow/wiki/Hotkeys/#apply)
+  * [3D cursor](https://github.com/Ecanus/Crow/wiki/3D-Viewport-Hotkeys#3d-cursor)
+  * [Apply](https://github.com/Ecanus/Crow/wiki/3D-Viewport-Hotkeys#apply)
   * [Bevel](https://github.com/Ecanus/Crow/wiki/Hotkeys/#bevel)
   * [Camera](https://github.com/Ecanus/Crow/wiki/Hotkeys/#camera)
   * [Clear transforms](https://github.com/Ecanus/Crow/wiki/Hotkeys/#clear-transforms)
